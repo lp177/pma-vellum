@@ -97,11 +97,11 @@
   color: var(--v-text);
 
   a:link, a:visited, a:active {
-    color: var(--v-primary);
+    color: var(--pv-ink-primary);
   }
 
   a:hover {
-    color: var(--v-primary-strong);
+    color: var(--pv-ink-primary-strong);
   }
 }
 
@@ -111,7 +111,7 @@
   --bs-alert-bg: color-mix(in srgb, var(--_c) 10%, var(--v-surface));
   --bs-alert-color: var(--v-text);
   --bs-alert-border-color: transparent;
-  --bs-alert-link-color: var(--v-primary);
+  --bs-alert-link-color: var(--pv-ink-primary);
   --bs-alert-padding-y: var(--v-space-3);
   --bs-alert-padding-x: var(--v-space-4);
   border: 0;
@@ -172,7 +172,7 @@
   --bs-dropdown-link-color: var(--v-text);
   --bs-dropdown-link-hover-color: var(--v-text);
   --bs-dropdown-link-hover-bg: var(--v-hover);
-  --bs-dropdown-link-active-color: var(--v-primary);
+  --bs-dropdown-link-active-color: var(--pv-ink-primary);
   --bs-dropdown-link-active-bg: var(--v-selected);
   --bs-dropdown-header-color: var(--v-text-2);
   --bs-dropdown-divider-bg: var(--v-divider);
@@ -189,7 +189,7 @@
   --bs-list-group-action-hover-bg: var(--v-hover);
   --bs-list-group-action-active-bg: var(--v-pressed);
   --bs-list-group-active-bg: var(--v-selected);
-  --bs-list-group-active-color: var(--v-primary);
+  --bs-list-group-active-color: var(--pv-ink-primary);
   --bs-list-group-active-border-color: var(--v-divider);
   --bs-list-group-item-padding-x: var(--v-space-4);
 }
@@ -204,7 +204,7 @@
   --bs-nav-tabs-border-width: 0;
   --bs-nav-tabs-border-color: transparent;
   --bs-nav-tabs-link-hover-border-color: transparent;
-  --bs-nav-tabs-link-active-color: var(--v-primary);
+  --bs-nav-tabs-link-active-color: var(--pv-ink-primary);
   --bs-nav-tabs-link-active-bg: transparent;
   --bs-nav-tabs-link-active-border-color: transparent;
   border-bottom: 1px solid var(--v-divider);
@@ -242,7 +242,7 @@
 .nav-pills {
   --bs-nav-pills-border-radius: var(--v-radius-button);
   --bs-nav-pills-link-active-bg: var(--v-selected);
-  --bs-nav-pills-link-active-color: var(--v-primary);
+  --bs-nav-pills-link-active-color: var(--pv-ink-primary);
   --bs-nav-link-color: var(--v-text-2);
   --bs-nav-link-hover-color: var(--v-text);
   --bs-nav-link-font-weight: 500;

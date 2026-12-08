@@ -11,10 +11,10 @@ body {
 }
 
 a {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 
   &:hover {
-    color: var(--v-primary-strong);
+    color: var(--pv-ink-primary-strong);
   }
 }
 

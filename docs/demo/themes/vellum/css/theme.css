@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! Vellum for phpMyAdmin 0.1.2, GPL-2.0-or-later, https://github.com/lp177/pma-vellum (see NOTICE). Includes Bootstrap v5.3.8 (https://getbootstrap.com/), Copyright 2011-2025 The Bootstrap Authors, MIT License. */
+/*! Vellum for phpMyAdmin 0.1.3, GPL-2.0-or-later, https://github.com/lp177/pma-vellum (see NOTICE). Includes Bootstrap v5.3.8 (https://getbootstrap.com/), Copyright 2011-2025 The Bootstrap Authors, MIT License. */
 :root,
 [data-bs-theme=light] {
   --bs-blue: #0d6efd;
@@ -10631,19 +10631,19 @@ textarea.form-control-lg {
 button.mult_submit,
 .checkall_box + label {
   text-decoration: none;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   cursor: pointer;
   outline: none;
 }
 
 button.mult_submit:hover, button.mult_submit:focus {
   text-decoration: underline;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 .checkall_box + label:hover {
   text-decoration: underline;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 #navbarDropdown > img {
@@ -10708,7 +10708,7 @@ div.tools {
   padding: 0.2em;
 }
 div.tools a {
-  color: var(--v-primary) !important;
+  color: var(--pv-ink-primary) !important;
 }
 div.tools {
   margin-top: 0;
@@ -10862,7 +10862,7 @@ td .icon {
 .tblcomment {
   font-size: 70%;
   font-weight: normal;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 .tblHeaders {
@@ -10879,21 +10879,21 @@ div.tools,
 }
 
 .tblHeaders a:link, .tblHeaders a:active, .tblHeaders a:visited {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 div.tools a:link, div.tools a:visited, div.tools a:active {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 .tblFooters a:link, .tblFooters a:active, .tblFooters a:visited {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 .tblHeaders a:hover,
 div.tools a:hover,
 .tblFooters a:hover {
-  color: var(--v-error);
+  color: var(--pv-ink-error);
 }
 
 .error {
@@ -11069,7 +11069,7 @@ div#tablestatistics table {
   overflow: visible;
   visibility: hidden;
   background-color: color-mix(in srgb, var(--v-warning) 14%, var(--v-surface));
-  color: var(--v-success);
+  color: var(--pv-ink-success);
   border: 0.1em solid var(--v-text-2);
   padding: 0.5em;
 }
@@ -11138,7 +11138,7 @@ div#tablestatistics table {
 
 .linkElem:hover {
   text-decoration: underline;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   cursor: pointer;
 }
 
@@ -11590,7 +11590,7 @@ table#index_columns select {
   margin-left: 0;
   padding: 0;
   list-style: none;
-  color: var(--v-error);
+  color: var(--pv-ink-error);
   font-size: small;
 }
 .config-form fieldset .doc {
@@ -11600,7 +11600,7 @@ table#index_columns select {
   margin-left: 1em;
   font-size: 80%;
   text-transform: uppercase;
-  color: var(--v-error);
+  color: var(--pv-ink-error);
   cursor: help;
 }
 .config-form fieldset th {
@@ -11665,14 +11665,14 @@ table#index_columns select {
 }
 .config-form .field-comment-mark {
   font-family: serif;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   cursor: help;
   padding: 0 0.2em;
   font-weight: bold;
   font-style: italic;
 }
 .config-form .field-comment-warning {
-  color: var(--v-error);
+  color: var(--pv-ink-error);
 }
 .config-form dd {
   margin-left: 0.5em;
@@ -12158,7 +12158,7 @@ body .ui-widget {
 }
 
 .ui-dialog .pma-fieldset legend a {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 .ui-draggable {
@@ -12341,7 +12341,7 @@ table.show_create td {
   resize: vertical;
 }
 #pma_console .message:hover::before {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   font-weight: bold;
 }
 #pma_console .message.expanded::before {
@@ -12352,7 +12352,7 @@ table.show_create td {
 }
 #pma_console .message.failed::before, #pma_console .message.failed.expanded::before, #pma_console .message.failed:hover::before {
   content: "=";
-  color: var(--v-error);
+  color: var(--pv-ink-error);
 }
 #pma_console .message.pending::before {
   opacity: 0.3;
@@ -12616,7 +12616,7 @@ table.show_create td {
 .pma_sql_import_status div li {
   padding: 8px 10px;
   border-bottom: 1px solid var(--v-divider);
-  color: var(--v-error);
+  color: var(--pv-ink-error);
   background: var(--v-surface);
 }
 .pma_sql_import_status div li .filesize {
@@ -12645,7 +12645,7 @@ table.show_create td {
 }
 
 .pma_drop_file_status {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 .pma_drop_file_status span.underline:hover {
   cursor: pointer;
@@ -12706,7 +12706,7 @@ meter[value="3"]::-webkit-meter-optimum-value {
 
 th.header {
   cursor: pointer;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 th.header:hover {
   text-decoration: underline;
@@ -13264,7 +13264,7 @@ li.fast_filter input {
 }
 li.fast_filter .searchClauseClear {
   font-weight: bold;
-  color: var(--v-error);
+  color: var(--pv-ink-error);
   font-size: 0.7em;
 }
 li.fast_filter.db_fast_filter {
@@ -13480,7 +13480,7 @@ canvas.designer * {
 
 .designer_Tabs {
   cursor: default;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   white-space: nowrap;
   text-decoration: none;
   text-indent: 3px;
@@ -13492,7 +13492,7 @@ canvas.designer * {
 }
 .designer_Tabs:hover {
   cursor: default;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   background: color-mix(in srgb, var(--v-warning) 14%, var(--v-surface));
   text-indent: 3px;
   font-weight: bold;
@@ -15222,6 +15222,38 @@ textarea#sqlquery {
   --pv-scheme-default: dark;
 }
 
+:root, [data-theme] {
+  --pv-canvas-filter: none;
+  --pv-canvas-blend: normal;
+  --v-text-2: #696969;
+  --pv-ink-primary: var(--v-primary);
+  --pv-ink-secondary: color-mix(in oklab, var(--v-secondary) 68%, var(--v-text));
+  --pv-ink-success: color-mix(in oklab, var(--v-success) 68%, var(--v-text));
+  --pv-ink-info: color-mix(in oklab, var(--v-info) 76%, var(--v-text));
+  --pv-ink-warning: color-mix(in oklab, var(--v-warning) 65%, var(--v-text));
+  --pv-ink-error: color-mix(in oklab, var(--v-error) 92%, var(--v-text));
+  --pv-fill-success: color-mix(in oklab, var(--v-success) 86%, black);
+  --pv-fill-info: color-mix(in oklab, var(--v-info) 91%, black);
+  --pv-fill-warning: color-mix(in oklab, var(--v-warning) 83%, black);
+  --pv-fill-error: var(--v-error);
+}
+
+[data-theme=dark] {
+  --pv-canvas-filter: invert(1) hue-rotate(180deg);
+  --pv-canvas-blend: screen;
+  --v-text-2: #bdbdbd;
+  --pv-ink-primary: color-mix(in oklab, var(--v-primary) 45%, var(--v-text));
+  --pv-ink-secondary: color-mix(in oklab, var(--v-secondary) 75%, var(--v-text));
+  --pv-ink-success: color-mix(in oklab, var(--v-success) 90%, var(--v-text));
+  --pv-ink-info: color-mix(in oklab, var(--v-info) 90%, var(--v-text));
+  --pv-ink-warning: var(--v-warning);
+  --pv-ink-error: color-mix(in oklab, var(--v-error) 54%, var(--v-text));
+  --pv-fill-success: var(--v-success);
+  --pv-fill-info: var(--v-info);
+  --pv-fill-warning: var(--v-warning);
+  --pv-fill-error: color-mix(in oklab, var(--v-error) 88%, black);
+}
+
 @media (prefers-color-scheme: dark) {
   [data-theme=auto] {
     --v-color-scheme: dark;
@@ -15255,6 +15287,19 @@ textarea#sqlquery {
     --v-shadow-umbra-alpha: 0.6;
     --v-scrim-alpha: 0.6;
     --v-ripple-alpha: 0.25;
+    --pv-canvas-filter: invert(1) hue-rotate(180deg);
+    --pv-canvas-blend: screen;
+    --v-text-2: #bdbdbd;
+    --pv-ink-primary: color-mix(in oklab, var(--v-primary) 45%, var(--v-text));
+    --pv-ink-secondary: color-mix(in oklab, var(--v-secondary) 75%, var(--v-text));
+    --pv-ink-success: color-mix(in oklab, var(--v-success) 90%, var(--v-text));
+    --pv-ink-info: color-mix(in oklab, var(--v-info) 90%, var(--v-text));
+    --pv-ink-warning: var(--v-warning);
+    --pv-ink-error: color-mix(in oklab, var(--v-error) 54%, var(--v-text));
+    --pv-fill-success: var(--v-success);
+    --pv-fill-info: var(--v-info);
+    --pv-fill-warning: var(--v-warning);
+    --pv-fill-error: color-mix(in oklab, var(--v-error) 88%, black);
   }
 }
 :root:not([data-theme]) {
@@ -15289,6 +15334,19 @@ textarea#sqlquery {
   --v-shadow-umbra-alpha: 0.6;
   --v-scrim-alpha: 0.6;
   --v-ripple-alpha: 0.25;
+  --pv-canvas-filter: invert(1) hue-rotate(180deg);
+  --pv-canvas-blend: screen;
+  --v-text-2: #bdbdbd;
+  --pv-ink-primary: color-mix(in oklab, var(--v-primary) 45%, var(--v-text));
+  --pv-ink-secondary: color-mix(in oklab, var(--v-secondary) 75%, var(--v-text));
+  --pv-ink-success: color-mix(in oklab, var(--v-success) 90%, var(--v-text));
+  --pv-ink-info: color-mix(in oklab, var(--v-info) 90%, var(--v-text));
+  --pv-ink-warning: var(--v-warning);
+  --pv-ink-error: color-mix(in oklab, var(--v-error) 54%, var(--v-text));
+  --pv-fill-success: var(--v-success);
+  --pv-fill-info: var(--v-info);
+  --pv-fill-warning: var(--v-warning);
+  --pv-fill-error: color-mix(in oklab, var(--v-error) 88%, black);
 }
 
 /* Vellum — ink ripple (see js/ripple.js). Color = currentColor of the host, or --v-ripple-color.
@@ -15957,6 +16015,7 @@ textarea#sqlquery {
   --pv-surface-3: color-mix(in srgb, var(--v-text) 9%, var(--v-surface));
   --pv-stripe: color-mix(in srgb, var(--v-text) 2.5%, transparent);
   --pv-toolbar-2: color-mix(in srgb, var(--v-toolbar) 88%, black);
+  --pv-ink-primary-strong: color-mix(in oklab, var(--pv-ink-primary) 75%, var(--v-text));
   --bs-body-bg: var(--v-bg);
   --bs-body-color: var(--v-text);
   --bs-body-font-family: var(--v-font);
@@ -15970,9 +16029,9 @@ textarea#sqlquery {
   --bs-tertiary-bg: var(--pv-surface-2);
   --bs-border-color: var(--v-divider);
   --bs-border-color-translucent: var(--v-divider);
-  --bs-link-color: var(--v-primary);
-  --bs-link-hover-color: var(--v-primary-strong);
-  --bs-code-color: var(--v-secondary);
+  --bs-link-color: var(--pv-ink-primary);
+  --bs-link-hover-color: var(--pv-ink-primary-strong);
+  --bs-code-color: var(--pv-ink-secondary);
   --bs-highlight-color: var(--v-text);
   --bs-highlight-bg: color-mix(in srgb, var(--v-warning) 25%, transparent);
   --bs-border-radius: var(--v-radius-surface);
@@ -15984,34 +16043,58 @@ textarea#sqlquery {
   --bs-box-shadow-sm: var(--v-elevation-1);
   --bs-box-shadow-lg: var(--v-elevation-5);
   --bs-focus-ring-color: var(--v-focus-ring);
-  --bs-form-valid-color: var(--v-success);
+  --bs-form-valid-color: var(--pv-ink-success);
   --bs-form-valid-border-color: var(--v-success);
-  --bs-form-invalid-color: var(--v-error);
+  --bs-form-invalid-color: var(--pv-ink-error);
   --bs-form-invalid-border-color: var(--v-error);
   --bs-primary: var(--v-primary);
-  --bs-primary-text-emphasis: color-mix(in srgb, var(--v-primary) 70%, var(--v-text));
+  --bs-primary-text-emphasis: var(--pv-ink-primary);
   --bs-primary-bg-subtle: color-mix(in srgb, var(--v-primary) 12%, var(--v-surface));
   --bs-primary-border-subtle: color-mix(in srgb, var(--v-primary) 35%, var(--v-surface));
   --bs-secondary: var(--v-text-2);
-  --bs-secondary-text-emphasis: color-mix(in srgb, var(--v-text-2) 70%, var(--v-text));
+  --bs-secondary-text-emphasis: var(--v-text-2);
   --bs-secondary-bg-subtle: color-mix(in srgb, var(--v-text-2) 12%, var(--v-surface));
   --bs-secondary-border-subtle: color-mix(in srgb, var(--v-text-2) 35%, var(--v-surface));
   --bs-success: var(--v-success);
-  --bs-success-text-emphasis: color-mix(in srgb, var(--v-success) 70%, var(--v-text));
+  --bs-success-text-emphasis: var(--pv-ink-success);
   --bs-success-bg-subtle: color-mix(in srgb, var(--v-success) 12%, var(--v-surface));
   --bs-success-border-subtle: color-mix(in srgb, var(--v-success) 35%, var(--v-surface));
   --bs-info: var(--v-info);
-  --bs-info-text-emphasis: color-mix(in srgb, var(--v-info) 70%, var(--v-text));
+  --bs-info-text-emphasis: var(--pv-ink-info);
   --bs-info-bg-subtle: color-mix(in srgb, var(--v-info) 12%, var(--v-surface));
   --bs-info-border-subtle: color-mix(in srgb, var(--v-info) 35%, var(--v-surface));
   --bs-warning: var(--v-warning);
-  --bs-warning-text-emphasis: color-mix(in srgb, var(--v-warning) 70%, var(--v-text));
+  --bs-warning-text-emphasis: var(--pv-ink-warning);
   --bs-warning-bg-subtle: color-mix(in srgb, var(--v-warning) 12%, var(--v-surface));
   --bs-warning-border-subtle: color-mix(in srgb, var(--v-warning) 35%, var(--v-surface));
   --bs-danger: var(--v-error);
-  --bs-danger-text-emphasis: color-mix(in srgb, var(--v-error) 70%, var(--v-text));
+  --bs-danger-text-emphasis: var(--pv-ink-error);
   --bs-danger-bg-subtle: color-mix(in srgb, var(--v-error) 12%, var(--v-surface));
   --bs-danger-border-subtle: color-mix(in srgb, var(--v-error) 35%, var(--v-surface));
+}
+
+.text-primary, .link-primary {
+  color: var(--pv-ink-primary) !important;
+}
+
+.text-secondary, .link-secondary {
+  color: var(--v-text-2) !important;
+}
+
+.text-success, .link-success {
+  color: var(--pv-ink-success) !important;
+}
+
+.text-info, .link-info {
+  color: var(--pv-ink-info) !important;
+}
+
+.text-warning, .link-warning {
+  color: var(--pv-ink-warning) !important;
+}
+
+.text-danger, .link-danger {
+  color: var(--pv-ink-error) !important;
 }
 
 html {
@@ -16027,10 +16110,10 @@ body {
 }
 
 a {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 a:hover {
-  color: var(--v-primary-strong);
+  color: var(--pv-ink-primary-strong);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -16166,7 +16249,7 @@ td.null, .null {
 }
 #pma_navigation_tree a:hover {
   text-decoration: none;
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 #pma_navigation_tree li,
 #pma_navigation_tree li.activePointer,
@@ -16184,7 +16267,7 @@ td.null, .null {
 }
 #pma_navigation_tree li.selected > a.hover_show_full {
   background-color: var(--v-selected);
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
   font-weight: 500;
 }
 #pma_navigation_tree div.block i,
@@ -16226,7 +16309,7 @@ td.null, .null {
   z-index: 801;
 }
 #pma_navigation_collapser:hover {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 #floating_menubar {
@@ -16264,7 +16347,7 @@ td.null, .null {
   opacity: 0.85;
 }
 .breadcrumb-navbar .breadcrumb-comment {
-  color: color-mix(in srgb, var(--v-on-toolbar) 70%, transparent);
+  color: color-mix(in srgb, var(--v-on-toolbar) 80%, transparent);
   font: var(--v-font-body1);
 }
 
@@ -16296,7 +16379,7 @@ td.null, .null {
   gap: 6px;
   height: 48px;
   padding: 0 var(--v-space-3);
-  color: color-mix(in srgb, var(--v-on-toolbar) 72%, transparent);
+  color: color-mix(in srgb, var(--v-on-toolbar) 80%, transparent);
   font: var(--v-font-button);
   letter-spacing: var(--v-letter-button);
   text-transform: uppercase;
@@ -16446,22 +16529,22 @@ td.null, .null {
 }
 
 .btn-danger {
-  --_bg: var(--v-error);
+  --_bg: var(--pv-fill-error);
   --_fg: var(--v-on-error);
 }
 
 .btn-success {
-  --_bg: var(--v-success);
+  --_bg: var(--pv-fill-success);
   --_fg: var(--v-on-success);
 }
 
 .btn-info {
-  --_bg: var(--v-info);
+  --_bg: var(--pv-fill-info);
   --_fg: var(--v-on-info);
 }
 
 .btn-warning {
-  --_bg: var(--v-warning);
+  --_bg: var(--pv-fill-warning);
   --_fg: var(--v-on-warning);
 }
 
@@ -16484,7 +16567,7 @@ td.null, .null {
 }
 
 .btn-outline-primary {
-  --_fg: var(--v-primary);
+  --_fg: var(--pv-ink-primary);
 }
 
 .btn-outline-secondary {
@@ -16492,16 +16575,16 @@ td.null, .null {
 }
 
 .btn-outline-danger {
-  --_fg: var(--v-error);
+  --_fg: var(--pv-ink-error);
 }
 
 .btn-outline-success {
-  --_fg: var(--v-success);
+  --_fg: var(--pv-ink-success);
 }
 
 .btn-link {
   --_bg: transparent;
-  --_fg: var(--v-primary);
+  --_fg: var(--pv-ink-primary);
   --bs-btn-padding-x: 4px;
   --bs-btn-padding-y: 2px;
   min-width: 0;
@@ -16657,7 +16740,7 @@ textarea {
   width: 18px;
   height: 18px;
   margin-block: 0;
-  vertical-align: -4px;
+  vertical-align: middle;
   border: 2px solid var(--v-control-off);
   border-radius: var(--v-radius-control);
   background: transparent;
@@ -16953,10 +17036,10 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   color: var(--v-text);
 }
 .tblHeaders a:link, .tblHeaders a:visited, .tblHeaders a:active, div.tools a:link, div.tools a:visited, div.tools a:active, .tblFooters a:link, .tblFooters a:visited, .tblFooters a:active {
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 .tblHeaders a:hover, div.tools a:hover, .tblFooters a:hover {
-  color: var(--v-primary-strong);
+  color: var(--pv-ink-primary-strong);
 }
 
 .alert {
@@ -16964,7 +17047,7 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   --bs-alert-bg: color-mix(in srgb, var(--_c) 10%, var(--v-surface));
   --bs-alert-color: var(--v-text);
   --bs-alert-border-color: transparent;
-  --bs-alert-link-color: var(--v-primary);
+  --bs-alert-link-color: var(--pv-ink-primary);
   --bs-alert-padding-y: var(--v-space-3);
   --bs-alert-padding-x: var(--v-space-4);
   border: 0;
@@ -17037,7 +17120,7 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   --bs-dropdown-link-color: var(--v-text);
   --bs-dropdown-link-hover-color: var(--v-text);
   --bs-dropdown-link-hover-bg: var(--v-hover);
-  --bs-dropdown-link-active-color: var(--v-primary);
+  --bs-dropdown-link-active-color: var(--pv-ink-primary);
   --bs-dropdown-link-active-bg: var(--v-selected);
   --bs-dropdown-header-color: var(--v-text-2);
   --bs-dropdown-divider-bg: var(--v-divider);
@@ -17054,7 +17137,7 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   --bs-list-group-action-hover-bg: var(--v-hover);
   --bs-list-group-action-active-bg: var(--v-pressed);
   --bs-list-group-active-bg: var(--v-selected);
-  --bs-list-group-active-color: var(--v-primary);
+  --bs-list-group-active-color: var(--pv-ink-primary);
   --bs-list-group-active-border-color: var(--v-divider);
   --bs-list-group-item-padding-x: var(--v-space-4);
 }
@@ -17068,7 +17151,7 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   --bs-nav-tabs-border-width: 0;
   --bs-nav-tabs-border-color: transparent;
   --bs-nav-tabs-link-hover-border-color: transparent;
-  --bs-nav-tabs-link-active-color: var(--v-primary);
+  --bs-nav-tabs-link-active-color: var(--pv-ink-primary);
   --bs-nav-tabs-link-active-bg: transparent;
   --bs-nav-tabs-link-active-border-color: transparent;
   border-bottom: 1px solid var(--v-divider);
@@ -17102,7 +17185,7 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
 .nav-pills {
   --bs-nav-pills-border-radius: var(--v-radius-button);
   --bs-nav-pills-link-active-bg: var(--v-selected);
-  --bs-nav-pills-link-active-color: var(--v-primary);
+  --bs-nav-pills-link-active-color: var(--pv-ink-primary);
   --bs-nav-link-color: var(--v-text-2);
   --bs-nav-link-hover-color: var(--v-text);
   --bs-nav-link-font-weight: 500;
@@ -17263,11 +17346,11 @@ table.pma-table {
 }
 
 :root, [data-theme] {
-  --pv-sql-keyword: var(--v-primary);
-  --pv-sql-builtin: var(--v-secondary);
-  --pv-sql-string: color-mix(in srgb, var(--v-success) 80%, var(--v-text));
-  --pv-sql-number: color-mix(in srgb, var(--v-warning) 85%, var(--v-text));
-  --pv-sql-identifier: color-mix(in srgb, var(--v-info) 80%, var(--v-text));
+  --pv-sql-keyword: var(--pv-ink-primary);
+  --pv-sql-builtin: var(--pv-ink-secondary);
+  --pv-sql-string: var(--pv-ink-success);
+  --pv-sql-number: var(--pv-ink-warning);
+  --pv-sql-identifier: var(--pv-ink-info);
   --pv-sql-comment: var(--v-text-2);
 }
 
@@ -17382,6 +17465,12 @@ body .ui-dialog .ui-dialog-buttonpane {
   background: transparent;
 }
 
+body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset button, body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset button:hover {
+  border-color: transparent;
+  background-color: var(--_bg, var(--v-surface-raised)) !important;
+  color: var(--_fg, var(--v-text));
+}
+
 body .ui-state-default,
 body .ui-widget-content .ui-state-default {
   border: 0;
@@ -17408,7 +17497,7 @@ body .ui-state-highlight,
 body .ui-widget-content .ui-state-highlight {
   border: 0;
   background: var(--v-selected);
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 body .ui-widget-overlay {
@@ -17427,6 +17516,85 @@ body .ui-menu, body .ui-autocomplete {
   border-radius: var(--v-radius-surface);
   background: var(--v-surface-raised);
   box-shadow: var(--v-elevation-2);
+}
+
+.config-form span.checkbox, .config-form span.checkbox.custom {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.config-form .custom {
+  background-color: transparent;
+}
+.config-form tr:has(.custom) > th {
+  box-shadow: inset 3px 0 0 var(--v-primary);
+}
+.config-form .restore-default {
+  color: var(--pv-ink-primary);
+}
+
+.jqplot-grid-canvas {
+  filter: var(--pv-canvas-filter);
+  mix-blend-mode: var(--pv-canvas-blend);
+}
+
+.jqplot-target {
+  color: var(--v-text);
+}
+
+.jqplot-axis, .jqplot-meterGauge-tick, .jqplot-meterGauge-label {
+  color: var(--v-text-2);
+}
+
+.jqplot-title {
+  color: var(--v-heading);
+}
+
+.jqplot-pie-series.jqplot-data-label {
+  color: #212121;
+}
+
+table.jqplot-table-legend, table.jqplot-cursor-legend {
+  border-color: var(--v-divider);
+  background-color: color-mix(in srgb, var(--v-surface-raised) 92%, transparent);
+  color: var(--v-text);
+}
+
+div.jqplot-table-legend-swatch-outline {
+  border-color: var(--v-divider);
+}
+
+#page_content :is(.jqplot-highlighter-tooltip, .jqplot-canvasOverlay-tooltip, table.jqplot-cursor-tooltip) {
+  border: 0;
+  border-radius: 2px;
+  background: var(--v-inverse);
+  color: var(--v-on-inverse);
+}
+
+div.jqplot-noData-container {
+  background-color: transparent;
+  color: var(--v-text-2);
+}
+
+div.jqplot-bubble-label {
+  color: var(--v-text);
+}
+div.jqplot-bubble-label.jqplot-bubble-label-highlight {
+  background: var(--v-surface-raised);
+}
+
+#chartGrid td > [id^=gridChartContainer] > div:not(.monitorChart) > .float-start {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-end: var(--v-space-4);
+}
+#chartGrid td > [id^=gridChartContainer] > div:not(.monitorChart) > .float-start > .float-start:first-child {
+  flex: none;
+  border-radius: 2px;
+}
+#chartGrid td > [id^=gridChartContainer] > div:not(.monitorChart) > .float-start > .clearfloat {
+  display: none;
 }
 
 .tooltip {

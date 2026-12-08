@@ -44,7 +44,7 @@ function foreground(c, darkBackground) {
     if (c.l >= 0.85) return darkBackground ? 'var(--v-on-inverse)' : null
     return withAlpha(c.l < 0.3 ? 'var(--v-text)' : 'var(--v-text-2)', c.a)
   }
-  return withAlpha(`var(--v-${hueToken(c)})`, c.a)
+  return withAlpha(`var(--pv-ink-${hueToken(c)})`, c.a)
 }
 
 function background(c) {

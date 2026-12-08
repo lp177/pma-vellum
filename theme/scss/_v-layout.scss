@@ -95,7 +95,7 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
 
     &:hover {
       text-decoration: none;
-      color: var(--v-primary);
+      color: var(--pv-ink-primary);
     }
   }
 
@@ -118,7 +118,7 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
 
   li.selected > a.hover_show_full {
     background-color: var(--v-selected);
-    color: var(--v-primary);
+    color: var(--pv-ink-primary);
     font-weight: 500;
   }
 
@@ -165,7 +165,7 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
   z-index: 801;
 
   &:hover {
-    color: var(--v-primary);
+    color: var(--pv-ink-primary);
   }
 }
 
@@ -209,7 +209,7 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
   }
 
   .breadcrumb-comment {
-    color: color-mix(in srgb, var(--v-on-toolbar) 70%, transparent);
+    color: color-mix(in srgb, var(--v-on-toolbar) 80%, transparent);
     font: var(--v-font-body1);
   }
 }
@@ -247,7 +247,7 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
     gap: 6px;
     height: 48px;
     padding: 0 var(--v-space-3);
-    color: color-mix(in srgb, var(--v-on-toolbar) 72%, transparent);
+    color: color-mix(in srgb, var(--v-on-toolbar) 80%, transparent);
     font: var(--v-font-button);
     letter-spacing: var(--v-letter-button);
     text-transform: uppercase;

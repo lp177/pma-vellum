@@ -40,11 +40,11 @@
 
 // ---------------------------------------------------------------- SQL editor and highlighted SQL (CodeMirror 5)
 :root, [data-theme] {
-  --pv-sql-keyword: var(--v-primary);
-  --pv-sql-builtin: var(--v-secondary);
-  --pv-sql-string: color-mix(in srgb, var(--v-success) 80%, var(--v-text));
-  --pv-sql-number: color-mix(in srgb, var(--v-warning) 85%, var(--v-text));
-  --pv-sql-identifier: color-mix(in srgb, var(--v-info) 80%, var(--v-text));
+  --pv-sql-keyword: var(--pv-ink-primary);
+  --pv-sql-builtin: var(--pv-ink-secondary);
+  --pv-sql-string: var(--pv-ink-success);
+  --pv-sql-number: var(--pv-ink-warning);
+  --pv-sql-identifier: var(--pv-ink-info);
   --pv-sql-comment: var(--v-text-2);
 }
 
@@ -148,6 +148,16 @@ body .ui-dialog {
   }
 }
 
+// Upstream paints every dialog button #fff on gray with !important, recolored to the inverse color: white on light gray
+// in the dark scheme. They take the Vellum button colors back: primary (Apply, Go), else a raised plain button.
+body .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset button {
+  &, &:hover {
+    border-color: transparent;
+    background-color: var(--_bg, var(--v-surface-raised)) !important;
+    color: var(--_fg, var(--v-text));
+  }
+}
+
 body .ui-state-default,
 body .ui-widget-content .ui-state-default {
   border: 0;
@@ -174,7 +184,7 @@ body .ui-state-highlight,
 body .ui-widget-content .ui-state-highlight {
   border: 0;
   background: var(--v-selected);
-  color: var(--v-primary);
+  color: var(--pv-ink-primary);
 }
 
 body .ui-widget-overlay {
@@ -193,6 +203,103 @@ body .ui-menu, body .ui-autocomplete {
   border-radius: var(--v-radius-surface);
   background: var(--v-surface-raised);
   box-shadow: var(--v-elevation-2);
+}
+
+// ---------------------------------------------------------------- settings forms
+// phpMyAdmin marks a setting that differs from its default value with .custom (upstream: a yellow box around the
+// field) and shows its "Restore default value" button: here a bar at the start of the row, as editors mark a modified
+// setting, and the button in the primary color.
+.config-form {
+  span.checkbox, span.checkbox.custom {
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .custom {
+    background-color: transparent;
+  }
+
+  tr:has(.custom) > th {
+    box-shadow: inset 3px 0 0 var(--v-primary);
+  }
+
+  .restore-default {
+    color: var(--pv-ink-primary);
+  }
+}
+
+// ---------------------------------------------------------------- charts (jqPlot)
+// jqPlot draws its grid (background, lines, border) in a canvas: in the dark scheme the canvas is inverted then screened
+// over the surface, so its cream background disappears and its lines turn light (--pv-canvas-*: build/_scheme.scss).
+.jqplot-grid-canvas {
+  filter: var(--pv-canvas-filter);
+  mix-blend-mode: var(--pv-canvas-blend);
+}
+
+.jqplot-target {
+  color: var(--v-text);
+}
+
+.jqplot-axis, .jqplot-meterGauge-tick, .jqplot-meterGauge-label {
+  color: var(--v-text-2);
+}
+
+.jqplot-title {
+  color: var(--v-heading);
+}
+
+// Labels on the slices stay dark: the series colors are light in both schemes.
+.jqplot-pie-series.jqplot-data-label {
+  color: #212121;
+}
+
+table.jqplot-table-legend, table.jqplot-cursor-legend {
+  border-color: var(--v-divider);
+  background-color: color-mix(in srgb, var(--v-surface-raised) 92%, transparent);
+  color: var(--v-text);
+}
+
+div.jqplot-table-legend-swatch-outline {
+  border-color: var(--v-divider);
+}
+
+#page_content :is(.jqplot-highlighter-tooltip, .jqplot-canvasOverlay-tooltip, table.jqplot-cursor-tooltip) {
+  border: 0;
+  border-radius: 2px;
+  background: var(--v-inverse);
+  color: var(--v-on-inverse);
+}
+
+div.jqplot-noData-container {
+  background-color: transparent;
+  color: var(--v-text-2);
+}
+
+div.jqplot-bubble-label {
+  color: var(--v-text);
+
+  &.jqplot-bubble-label-highlight {
+    background: var(--v-surface-raised);
+  }
+}
+
+// The server monitor writes its own legend under each chart, floated items without spacing: each swatch touched the
+// label before it ("Connections▮Processes").
+#chartGrid td > [id^="gridChartContainer"] > div:not(.monitorChart) > .float-start {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-end: var(--v-space-4);
+
+  > .float-start:first-child {
+    flex: none;
+    border-radius: 2px;
+  }
+
+  > .clearfloat {
+    display: none;
+  }
 }
 
 // ---------------------------------------------------------------- tooltips

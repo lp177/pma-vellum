@@ -60,10 +60,10 @@ $text-fields: "input:is([type=text], [type=password], [type=number], [type=email
 }
 
 .btn-primary { --_bg: var(--v-primary); --_fg: var(--v-on-primary); }
-.btn-danger { --_bg: var(--v-error); --_fg: var(--v-on-error); }
-.btn-success { --_bg: var(--v-success); --_fg: var(--v-on-success); }
-.btn-info { --_bg: var(--v-info); --_fg: var(--v-on-info); }
-.btn-warning { --_bg: var(--v-warning); --_fg: var(--v-on-warning); }
+.btn-danger { --_bg: var(--pv-fill-error); --_fg: var(--v-on-error); }
+.btn-success { --_bg: var(--pv-fill-success); --_fg: var(--v-on-success); }
+.btn-info { --_bg: var(--pv-fill-info); --_fg: var(--v-on-info); }
+.btn-warning { --_bg: var(--pv-fill-warning); --_fg: var(--v-on-warning); }
 .btn-light { --_bg: var(--v-surface-raised); --_fg: var(--v-text); }
 .btn-dark { --_bg: var(--v-inverse); --_fg: var(--v-on-inverse); }
 
@@ -75,14 +75,14 @@ $text-fields: "input:is([type=text], [type=password], [type=number], [type=email
     box-shadow: inset 0 0 0 1px var(--v-divider);
   }
 }
-.btn-outline-primary { --_fg: var(--v-primary); }
+.btn-outline-primary { --_fg: var(--pv-ink-primary); }
 .btn-outline-secondary { --_fg: var(--v-text); }
-.btn-outline-danger { --_fg: var(--v-error); }
-.btn-outline-success { --_fg: var(--v-success); }
+.btn-outline-danger { --_fg: var(--pv-ink-error); }
+.btn-outline-success { --_fg: var(--pv-ink-success); }
 
 .btn-link {
   --_bg: transparent;
-  --_fg: var(--v-primary);
+  --_fg: var(--pv-ink-primary);
   --bs-btn-padding-x: 4px;
   --bs-btn-padding-y: 2px;
   min-width: 0;
@@ -254,7 +254,8 @@ textarea {
   width: 18px;
   height: 18px;
   margin-block: 0;
-  vertical-align: -4px;
+  // Not a length: an inline-grid's baseline comes from its ::before check mark, which put the box ~5px low beside its label.
+  vertical-align: middle;
   border: 2px solid var(--v-control-off);
   border-radius: var(--v-radius-control);
   background: transparent;

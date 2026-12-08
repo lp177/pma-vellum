@@ -1,6 +1,6 @@
 {
   "name": "pma-theme-vellum",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Vellum (Material paper) theme for phpMyAdmin 5.2",
   "license": "GPL-2.0-or-later",

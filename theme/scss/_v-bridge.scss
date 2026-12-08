@@ -1,11 +1,14 @@
 // Bootstrap and theme-local variables expressed with the Vellum tokens, so every Vellum theme recolors the page.
 $v-colors: (primary: primary, secondary: text-2, success: success, info: info, warning: warning, danger: error);
+// The same roles as text: the ink tokens (scheme), secondary text already reads as text.
+$v-inks: (primary: --pv-ink-primary, secondary: --v-text-2, success: --pv-ink-success, info: --pv-ink-info, warning: --pv-ink-warning, danger: --pv-ink-error);
 
 :root, [data-theme] {
   --pv-surface-2: color-mix(in srgb, var(--v-text) 4%, var(--v-surface));
   --pv-surface-3: color-mix(in srgb, var(--v-text) 9%, var(--v-surface));
   --pv-stripe: color-mix(in srgb, var(--v-text) 2.5%, transparent);
   --pv-toolbar-2: color-mix(in srgb, var(--v-toolbar) 88%, black);
+  --pv-ink-primary-strong: color-mix(in oklab, var(--pv-ink-primary) 75%, var(--v-text));
 
   --bs-body-bg: var(--v-bg);
   --bs-body-color: var(--v-text);
@@ -20,9 +23,9 @@ $v-colors: (primary: primary, secondary: text-2, success: success, info: info, w
   --bs-tertiary-bg: var(--pv-surface-2);
   --bs-border-color: var(--v-divider);
   --bs-border-color-translucent: var(--v-divider);
-  --bs-link-color: var(--v-primary);
-  --bs-link-hover-color: var(--v-primary-strong);
-  --bs-code-color: var(--v-secondary);
+  --bs-link-color: var(--pv-ink-primary);
+  --bs-link-hover-color: var(--pv-ink-primary-strong);
+  --bs-code-color: var(--pv-ink-secondary);
   --bs-highlight-color: var(--v-text);
   --bs-highlight-bg: color-mix(in srgb, var(--v-warning) 25%, transparent);
   --bs-border-radius: var(--v-radius-surface);
@@ -34,15 +37,23 @@ $v-colors: (primary: primary, secondary: text-2, success: success, info: info, w
   --bs-box-shadow-sm: var(--v-elevation-1);
   --bs-box-shadow-lg: var(--v-elevation-5);
   --bs-focus-ring-color: var(--v-focus-ring);
-  --bs-form-valid-color: var(--v-success);
+  --bs-form-valid-color: var(--pv-ink-success);
   --bs-form-valid-border-color: var(--v-success);
-  --bs-form-invalid-color: var(--v-error);
+  --bs-form-invalid-color: var(--pv-ink-error);
   --bs-form-invalid-border-color: var(--v-error);
 
   @each $name, $token in $v-colors {
     --bs-#{$name}: var(--v-#{$token});
-    --bs-#{$name}-text-emphasis: color-mix(in srgb, var(--v-#{$token}) 70%, var(--v-text));
+    --bs-#{$name}-text-emphasis: var(#{map-get($v-inks, $name)});
     --bs-#{$name}-bg-subtle: color-mix(in srgb, var(--v-#{$token}) 12%, var(--v-surface));
     --bs-#{$name}-border-subtle: color-mix(in srgb, var(--v-#{$token}) 35%, var(--v-surface));
+  }
+}
+
+// Bootstrap's text and link utilities read compile-time RGB triplets: phpMyAdmin's .text-danger, .text-success... get
+// the ink of their role.
+@each $name, $ink in $v-inks {
+  .text-#{$name}, .link-#{$name} {
+    color: var(#{$ink}) !important;
   }
 }
