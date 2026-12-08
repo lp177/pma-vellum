@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="same-origin">
+  <meta name="robots" content="noindex,nofollow,notranslate">
+  <meta name="google" content="notranslate">
+  
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./themes/vellum/jquery/jquery-ui.css">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/lib/codemirror.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/hint/show-hint.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/lint/lint.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="./themes/vellum/css/theme.css?v=5.2.3">
+  <title>phpMyAdmin</title>
+    
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+<link rel="stylesheet" href="demo.css">
+<script>
+if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
+  try { const s = localStorage.getItem('pv-scheme'); if (s) document.documentElement.dataset.theme = s } catch (e) {}
+}
+</script>
+</head>
+<body id="loginform">
+  
+  <div id="pma_header" class="d-print-none">
+
+</div>
+  
+
+  
+  
+  
+  
+
+  <div id="page_content">
+    
+
+    <div class="container">
+<div class="row">
+<div class="col-12">
+<a href="https://www.phpmyadmin.net/" target="_blank" rel="noopener noreferrer" class="logo">
+<img src="./themes/vellum/img/logo_right.png" id="imLogo" name="imLogo" alt="phpMyAdmin" border="0">
+</a>
+<h1>Welcome to <bdo dir="ltr" lang="en">phpMyAdmin</bdo></h1>
+
+
+
+<div class="hide" id="js-https-mismatch">
+<div class="alert alert-danger" role="alert">
+  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_error"> There is a mismatch between HTTPS indicated on the server and client. This can lead to a non working phpMyAdmin or a security risk. Please fix your server configuration to indicate HTTPS properly.
+</div>
+
+</div>
+
+
+
+
+
+  <div class="hide js-show" style="display: block;">
+    <div class="card mb-4">
+      <div class="card-header">
+        <span id="languageSelectLabel">
+          Language                  </span>
+      </div>
+      <div class="card-body">
+        <form method="get" action="#" class="disableAjax" data-demo-off="">
+          <input type="hidden" name="lang" value="en">
+          <select name="lang" class="form-select autosubmit" lang="en" dir="ltr" id="languageSelect" aria-labelledby="languageSelectLabel">
+                          <option value="sq">Shqip - Albanian</option>
+                          <option value="ar">العربية - Arabic</option>
+                          <option value="hy">Հայերէն - Armenian</option>
+                          <option value="az">Azərbaycanca - Azerbaijani</option>
+                          <option value="bn">বাংলা - Bangla</option>
+                          <option value="be">Беларуская - Belarusian</option>
+                          <option value="bg">Български - Bulgarian</option>
+                          <option value="ca">Català - Catalan</option>
+                          <option value="zh_cn">中文 - Chinese simplified</option>
+                          <option value="zh_tw">中文 - Chinese traditional</option>
+                          <option value="cs">Čeština - Czech</option>
+                          <option value="da">Dansk - Danish</option>
+                          <option value="nl">Nederlands - Dutch</option>
+                          <option value="en" selected="">English</option>
+                          <option value="en_gb">English (United Kingdom)</option>
+                          <option value="et">Eesti - Estonian</option>
+                          <option value="fi">Suomi - Finnish</option>
+                          <option value="fr">Français - French</option>
+                          <option value="gl">Galego - Galician</option>
+                          <option value="ka">ქართული - Georgian</option>
+                          <option value="de">Deutsch - German</option>
+                          <option value="el">Ελληνικά - Greek</option>
+                          <option value="he">עברית - Hebrew</option>
+                          <option value="hu">Magyar - Hungarian</option>
+                          <option value="id">Bahasa Indonesia - Indonesian</option>
+                          <option value="ia">Interlingua</option>
+                          <option value="it">Italiano - Italian</option>
+                          <option value="ja">日本語 - Japanese</option>
+                          <option value="kk">Қазақ - Kazakh</option>
+                          <option value="ko">한국어 - Korean</option>
+                          <option value="nb">Norsk - Norwegian</option>
+                          <option value="pl">Polski - Polish</option>
+                          <option value="pt">Português - Portuguese</option>
+                          <option value="pt_br">Português (Brasil) - Portuguese (Brazil)</option>
+                          <option value="ro">Română - Romanian</option>
+                          <option value="ru">Русский - Russian</option>
+                          <option value="si">සිංහල - Sinhala</option>
+                          <option value="sk">Slovenčina - Slovak</option>
+                          <option value="sl">Slovenščina - Slovenian</option>
+                          <option value="es">Español - Spanish</option>
+                          <option value="sv">Svenska - Swedish</option>
+                          <option value="ta">தமிழ் - Tamil</option>
+                          <option value="tr">Türkçe - Turkish</option>
+                          <option value="uk">Українська - Ukrainian</option>
+                          <option value="ug">ئۇيغۇرچە - Uyghur</option>
+                          <option value="vi">Tiếng Việt - Vietnamese</option>
+                      </select>
+        </form>
+      </div>
+    </div>
+  </div>
+
+<form method="post" id="login_form" action="#" name="login_form" class="disableAjax hide js-show" style="display: block;" data-demo-off="" data-demo-to="index.html">
+    <input type="hidden" name="lang" value="en">
+  
+  
+  <div class="card mb-4">
+    <div class="card-header">
+      Log in      <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+    </div>
+    <div class="card-body">
+      
+      <div class="row mb-3">
+        <label for="input_username" class="col-sm-4 col-form-label">
+          Username:        </label>
+        <div class="col-sm-8">
+          <input type="text" name="pma_username" id="input_username" value="" class="form-control" autocomplete="username" spellcheck="false">
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="input_password" class="col-sm-4 col-form-label">
+          Password:        </label>
+        <div class="col-sm-8">
+          <input type="password" name="pma_password" id="input_password" value="" class="form-control" autocomplete="current-password" spellcheck="false">
+        </div>
+      </div>
+
+              <input type="hidden" name="server" value="1">
+          </div>
+    <div class="card-footer">
+              <input class="btn btn-primary" value="Log in" type="submit" id="input_go">
+          </div>
+  </div>
+</form>
+
+
+</div>
+
+
+
+  </div>
+  
+
+</div></div><a class="pv-demo-badge" href="../">Static demo · Vellum for phpMyAdmin 0.1.1</a>
+<div class="pv-demo-note" role="status"></div>
+<script type="module" src="themes/vellum/js/vellum-pma.js"></script>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

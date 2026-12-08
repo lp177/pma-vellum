@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellum for phpMyAdmin</title>
+<meta name="description" content="A Material paper theme for phpMyAdmin 5.2: dark by default, light and auto, paper cards, underlined fields, tinted icons in role colors. Live static demo, download, install.">
+<script>
+// The color scheme shared with the demo (key pv-scheme): absent = dark, "light", or "auto" (the system's).
+try { const s = localStorage.getItem('pv-scheme'); if (s !== 'auto') document.documentElement.dataset.theme = s || 'dark' } catch (e) { document.documentElement.dataset.theme = 'dark' }
+</script>
+<link rel="stylesheet" href="vellum/fonts.css">
+<link rel="stylesheet" href="vellum/vellum.css">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="demo/favicon.ico">
+<script type="module" src="site.js"></script>
+</head>
+<body class="v-app">
+<header class="v-toolbar v-toolbar--raised site-bar">
+  <span class="v-toolbar__title">Vellum for phpMyAdmin</span>
+  <a class="v-button site-bar__link" href="demo/index.html">Demo</a>
+  <a class="v-button site-bar__link" href="https://github.com/lp177/pma-vellum">GitHub</a>
+  <button type="button" class="v-icon-button site-scheme" aria-label="Color scheme: dark">
+    <svg class="v-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero__text">
+      <h1>Vellum for phpMyAdmin</h1>
+      <p class="v-subhead">A Material “paper” theme for phpMyAdmin 5.2: an app bar with tabs, paper cards, underlined
+        fields, paper checkboxes, radios and switches, icons in the colors of their action, and a dark scheme by default,
+        with light and auto.</p>
+      <p class="hero__actions">
+        <a class="v-button v-button--raised v-button--primary" href="demo/index.html">Open the demo</a>
+        <a class="v-button v-button--raised" href="vellum.zip" download>Download the theme</a>
+        <a class="v-button" href="https://github.com/lp177/pma-vellum">Source</a>
+      </p>
+      <p class="v-caption">phpMyAdmin 5.2 only · GPL-2.0-or-later · not an official phpMyAdmin project</p>
+    </div>
+    <a class="shot shot--hero" href="demo/structure.html">
+      <img src="img/structure-dark.webp" width="1440" height="900" fetchpriority="high"
+           alt="phpMyAdmin with Vellum, dark: the structure of a database, its tables listed in a paper card">
+    </a>
+  </section>
+
+  <section aria-labelledby="screens">
+    <h2 id="screens">Screens</h2>
+    <p>Every screen of the demo is phpMyAdmin's own page, frozen without its scripts: the links between the demo
+      pages work, the actions do not. The switch at the top right of each page changes the scheme.</p>
+    <div class="shots">
+      <figure><a class="shot" href="demo/structure.html"><img src="img/structure-light.webp" width="1440" height="900" loading="lazy" alt="The database structure, light scheme"></a>
+        <figcaption>Database structure, light</figcaption></figure>
+      <figure><a class="shot" href="demo/browse.html"><img src="img/browse-dark.webp" width="1440" height="900" loading="lazy" alt="Browsing a table, dark scheme, with edit, copy and delete actions in their colors"></a>
+        <figcaption>Browsing a table, dark</figcaption></figure>
+      <figure><a class="shot" href="demo/insert.html"><img src="img/insert-light.webp" width="1440" height="900" loading="lazy" alt="The insert form with underlined fields, light scheme"></a>
+        <figcaption>Insert form, light</figcaption></figure>
+      <figure><a class="shot" href="demo/login.html"><img src="img/login-dark.webp" width="1440" height="900" loading="lazy" alt="The login page in paper cards, dark scheme"></a>
+        <figcaption>Login page, dark</figcaption></figure>
+      <figure class="shots__phone"><a class="shot" href="demo/index.html"><img src="img/home-mobile.webp" width="780" height="1688" loading="lazy" alt="The home page on a phone, dark scheme"></a>
+        <figcaption>On a phone</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="what">
+    <h2 id="what">What it is</h2>
+    <div class="cards">
+      <div class="v-card"><div class="v-card__content">
+        <h3>The theme</h3>
+        <p>CSS only, like any phpMyAdmin theme: it works alone. phpMyAdmin's “bootstrap” theme recolored to the Vellum
+          tokens, with Vellum's paper surfaces, controls and elevation on top.</p>
+      </div></div>
+      <div class="v-card"><div class="v-card__content">
+        <h3>The enhancer</h3>
+        <p>Optional: a phpMyAdmin custom header that adds ink ripples (pointer and keyboard), a dark, light and auto
+          switch in the app bar, and sticky table headers under the app bar. It does nothing under another theme.</p>
+      </div></div>
+      <div class="v-card"><div class="v-card__content">
+        <h3>Colors that say the action</h3>
+        <p><span class="v-chip v-chip--small v-chip--error">Drop, empty, cancel</span>
+          <span class="v-chip v-chip--small v-chip--success">Insert, create</span>
+          <span class="v-chip v-chip--small v-chip--primary">Edit</span>
+          <span class="v-chip v-chip--small v-chip--info">Help</span>
+          <span class="v-chip v-chip--small v-chip--warning">Attention</span></p>
+        <p>The icons follow the text color and take the color of their role.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">Install</h2>
+    <ol class="steps">
+      <li>
+        <p><a href="vellum.zip" download>Download the theme</a> and unzip it in phpMyAdmin's <code>themes/</code>
+          folder, which then holds <code>themes/vellum/</code>. With the official Docker image, mount it:</p>
+        <div class="code"><pre><code id="code-volume">-v ./vellum:/var/www/html/themes/vellum:ro</code></pre>
+          <span class="copy"><button type="button" class="v-icon-button copy__button" command="--copy" commandfor="code-volume" aria-label="Copy the Docker volume option"><svg class="v-icon" data-v-icon="content_copy" aria-hidden="true"></svg></button><span class="copy__tip" role="status"></span></span></div>
+      </li>
+      <li>
+        <p>Make it the default theme in <code>config.inc.php</code> (Docker image:
+          <code>/etc/phpmyadmin/config.user.inc.php</code>):</p>
+        <div class="code"><pre><code id="code-default">$cfg['ThemeDefault'] = 'vellum';</code></pre>
+          <span class="copy"><button type="button" class="v-icon-button copy__button" command="--copy" commandfor="code-default" aria-label="Copy the default theme setting"><svg class="v-icon" data-v-icon="content_copy" aria-hidden="true"></svg></button><span class="copy__tip" role="status"></span></span></div>
+        <p>To move the users who already chose another theme, also set the line below: the theme cookie is renamed,
+          so every browser forgets its old choice once. With a phpMyAdmin configuration storage, also remove
+          <code>ThemeDefault</code> from the users' preferences (<code>pma__userconfig</code>).</p>
+        <div class="code"><pre><code id="code-per-server">$cfg['ThemePerServer'] = true;</code></pre>
+          <span class="copy"><button type="button" class="v-icon-button copy__button" command="--copy" commandfor="code-per-server" aria-label="Copy the ThemePerServer setting"><svg class="v-icon" data-v-icon="content_copy" aria-hidden="true"></svg></button><span class="copy__tip" role="status"></span></span></div>
+      </li>
+      <li>
+        <p>Optional, the enhancer: save
+          <a href="https://github.com/lp177/pma-vellum/blob/main/enhancer/config.header.inc.php"><code>config.header.inc.php</code></a>
+          in phpMyAdmin's root folder (Docker image: <code>/var/www/html/config.header.inc.php</code>).</p>
+      </li>
+    </ol>
+    <div class="v-notice v-notice--warning">
+      <p><strong>phpMyAdmin 5.2 only.</strong> phpMyAdmin lists a theme only for the versions it declares, and stops
+        every page with an error when <code>ThemeDefault</code> names a theme it does not list. Pin the image to
+        <code>phpmyadmin:5.2</code>, not <code>latest</code>, and change <code>ThemeDefault</code> before an upgrade to 6.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="build">
+    <h2 id="build">Build it yourself</h2>
+    <p>The sources, the build (Sass, Bootstrap 5.3.8, the upstream theme unchanged) and a local preview with sample
+      data are on <a href="https://github.com/lp177/pma-vellum">GitHub</a>. <code>DEFAULT_SCHEME=auto npm run build</code>
+      makes a theme that follows the system's scheme by default.</p>
+  </section>
+</main>
+
+<footer class="site-footer v-caption">
+  <p>Vellum for phpMyAdmin, GPL-2.0-or-later. Built on phpMyAdmin's “bootstrap” theme (GPL-2.0-or-later),
+    Bootstrap (MIT), <a href="https://github.com/lp177/vellum">Vellum</a> (BSD-3-Clause) and Roboto (OFL).
+    phpMyAdmin is a project of its own contributors; this theme is not part of it.</p>
+</footer>
+</body>
+</html>

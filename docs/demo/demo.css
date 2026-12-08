@@ -1,0 +1,29 @@
+/* Static demo: a badge back to the project, and a note for what needs a live phpMyAdmin. */
+.pv-demo-badge {
+  position: fixed; inset-inline-end: 16px; inset-block-end: 48px; z-index: 1000;
+  padding: 6px 14px; border-radius: 16px;
+  background: var(--v-primary); color: var(--v-on-primary) !important;
+  font: 500 12px/20px var(--v-font); text-decoration: none !important;
+  box-shadow: var(--v-elevation-2);
+}
+.pv-demo-badge:hover { filter: brightness(1.1); }
+.pv-demo-badge:focus-visible { outline: 2px solid var(--v-focus); outline-offset: 2px; }
+.pv-demo-note {
+  position: fixed; inset-inline-start: 50%; inset-block-end: 48px; z-index: 1001;
+  max-inline-size: min(560px, calc(100vw - 32px)); padding: 14px 24px; border-radius: 2px;
+  background: var(--v-inverse); color: var(--v-on-inverse);
+  font: 400 14px/20px var(--v-font); box-shadow: var(--v-elevation-3);
+  opacity: 0; pointer-events: none; translate: -50% 12px;
+  transition: opacity var(--v-dur-toast) var(--v-ease-standard), translate var(--v-dur-toast) var(--v-ease-standard);
+}
+.pv-demo-note[data-shown] { opacity: 1; translate: -50% 0; }
+@media (prefers-reduced-motion: reduce) {
+  .pv-demo-note { translate: -50% 0; transition: opacity 1ms; }
+}
+
+/* The navigation panel's collapser, which phpMyAdmin's scripts drive; hidden at first on narrow screens. */
+.pv-demo-nav-hidden { margin-left: 0 !important; }
+.pv-demo-nav-hidden :is(#pma_navigation, #pma_navigation_resizer) { display: none; }
+.pv-demo-nav-hidden :is(#floating_menubar, #pma_console) { margin-left: 0 !important; }
+.pv-demo-nav-hidden #pma_navigation_collapser { left: 0 !important; }
+.pv-demo-nav-hidden #pma_navigation_collapser { z-index: 100; }

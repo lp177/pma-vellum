@@ -1,0 +1,4075 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="same-origin">
+  <meta name="robots" content="noindex,nofollow,notranslate">
+  <meta name="google" content="notranslate">
+  
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./themes/vellum/jquery/jquery-ui.css">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/lib/codemirror.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/hint/show-hint.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/lint/lint.css?v=5.2.3">
+  <link rel="stylesheet" type="text/css" href="./themes/vellum/css/theme.css?v=5.2.3">
+  <title>demo / 127.0.0.1 / shop / products | phpMyAdmin 5.2.3</title>
+    
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+<link rel="stylesheet" href="demo.css">
+<script>
+if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
+  try { const s = localStorage.getItem('pv-scheme'); if (s) document.documentElement.dataset.theme = s } catch (e) {}
+}
+</script>
+</head>
+<body style="margin-bottom: 30.5625px; margin-left: 240px; padding-top: 84px;">
+    <div id="pma_navigation" class="d-print-none" data-config-navigation-width="240" style="width: 240px;">
+    <div id="pma_navigation_resizer" style="left: 240px; width: 3px;"></div>
+    <div id="pma_navigation_collapser" title="Hide panel" style="left: 240px;">←</div>
+    <div id="pma_navigation_content">
+      <div id="pma_navigation_header">
+
+                  <div id="pmalogo">
+                          <a href="index.html">
+                                      <img id="imgpmalogo" src="./themes/vellum/img/logo_left.png" alt="phpMyAdmin">
+                                      </a>
+                      </div>
+        
+        <div id="navipanellinks">
+          <a href="index.html" title="Home"><img src="themes/dot.gif" title="Home" alt="Home" class="icon ic_b_home"></a>
+
+                      <a class="logout disableAjax" href="#" title="Empty session data" data-demo-off=""><img src="themes/dot.gif" title="Empty session data" alt="Empty session data" class="icon ic_s_loggoff"></a>
+          
+          <a href="#" title="phpMyAdmin documentation" target="_blank" rel="noopener noreferrer" data-demo-off=""><img src="themes/dot.gif" title="phpMyAdmin documentation" alt="phpMyAdmin documentation" class="icon ic_b_docs"></a>
+
+          <a href="https://mariadb.com/kb/en/documentation/" title="MariaDB Documentation" target="_blank" rel="noopener noreferrer"><img src="themes/dot.gif" title="MariaDB Documentation" alt="MariaDB Documentation" class="icon ic_b_sqlhelp"></a>
+
+          <a id="pma_navigation_settings_icon" href="#" title="Navigation panel settings" data-demo-off=""><img src="themes/dot.gif" title="Navigation panel settings" alt="Navigation panel settings" class="icon ic_s_cog"></a>
+
+          <a id="pma_navigation_reload" href="#" title="Reload navigation panel" data-demo-off=""><img src="themes/dot.gif" title="Reload navigation panel" alt="Reload navigation panel" class="icon ic_s_reload"></a>
+        </div>
+
+        
+        <img src="themes/dot.gif" title="Loading…" alt="Loading…" style="visibility: hidden; display:none" class="icon ic_ajax_clock_small throbber">
+      </div>
+      <div id="pma_navigation_tree" class="list_container synced highlight autoexpand" style="height: 707px;">
+  <div class="pma_quick_warp">
+    <div class="drop_list"><button title="Recent tables" class="drop_button btn">Recent</button><ul id="pma_recent_list"><li class="warp_link">
+  <a href="#" data-demo-off="">
+    `shop`.`products`
+  </a>
+</li>
+</ul></div>    <div class="drop_list"><button title="Favorite tables" class="drop_button btn">Favorites</button><ul id="pma_favorite_list"><li class="warp_link">
+            There are no favorite tables.    </li>
+</ul></div>    <div class="clearfloat"></div>
+</div>
+
+
+<div class="clearfloat"></div>
+
+<ul>
+      <li class="fast_filter db_fast_filter">
+        <form class="ajax fast_filter" action="#" data-demo-off="">
+            <input type="hidden" name="pos" value="0">
+            <div class="input-group">
+              <input class="searchClause form-control" type="text" name="searchClause" accesskey="q" aria-label="Type to filter these, Enter to search all" placeholder="Type to filter these, Enter to search all">
+              <button class="btn btn-outline-secondary searchClauseClear" type="button" aria-label="Clear fast filter">X</button>
+            </div>
+        </form>
+    </li>
+
+  <!-- CONTROLS START -->
+<li id="navigation_controls_outer">
+    <div id="navigation_controls">
+        <a href="#" id="pma_navigation_collapse" title="Collapse all" data-demo-off=""><img src="themes/dot.gif" title="Collapse all" alt="Collapse all" class="icon ic_s_collapseall"></a>
+        <a href="#" id="pma_navigation_sync" title="Unlink from main panel" data-demo-off=""><img src="themes/dot.gif" title="Unlink from main panel" alt="Unlink from main panel" class="icon ic_s_link"></a>
+    </div>
+</li>
+<!-- CONTROLS ENDS -->
+
+</ul>
+
+
+
+<div id="pma_navigation_tree_content" style="height: 598px;">
+  <ul>
+      <li class="first new_database italics">
+    <div class="block">
+      <i class="first"></i>
+          </div>
+    
+          <div class="block second">
+                  <a href="databases.html"><img src="themes/dot.gif" title="New" alt="New" class="icon ic_b_newdb"></a>
+              </div>
+
+              <a class="hover_show_full" href="databases.html" title="New">New</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.YW5hbHl0aWNz" data-vpath="cm9vdA==.YW5hbHl0aWNz" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="Structure" data-demo-off="">analytics</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.aW5mb3JtYXRpb25fc2NoZW1h" data-vpath="cm9vdA==.aW5mb3JtYXRpb25fc2NoZW1h" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="Structure" data-demo-off="">information_schema</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.bXlzcWw=" data-vpath="cm9vdA==.bXlzcWw=" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="Structure" data-demo-off="">mysql</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.cGVyZm9ybWFuY2Vfc2NoZW1h" data-vpath="cm9vdA==.cGVyZm9ybWFuY2Vfc2NoZW1h" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="Structure" data-demo-off="">performance_schema</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander loaded" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==" data-vpath="cm9vdA==.c2hvcA==" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="" alt="" class="icon ic_b_minus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="structure.html" title="Structure">shop</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+  <div class="list_container">
+    <ul>
+  <li class="tableContainer subContainer tableContainer subContainer">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander loaded container" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dGFibGVz" data-vpath="cm9vdA==.c2hvcA==.VGFibGVz" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+                    <img src="themes/dot.gif" title="" alt="" class="icon ic_b_minus">
+        </a>
+          </div>
+          <div class="fst-italic">
+    
+          <div class="block second">
+                  <a href="structure.html"><img src="themes/dot.gif" title="Tables" alt="Tables" class="icon ic_b_browse"></a>
+              </div>
+
+              &nbsp;<a class="hover_show_full" href="structure.html">Tables</a>
+          
+    
+
+          </div>
+    
+    <div class="clearfloat"></div>
+
+  <div class="list_container">
+    <ul>
+    <li class="fast_filter">
+        <form class="ajax fast_filter" action="#" data-demo-off="">
+            <input type="hidden" name="pos" value="0"><input type="hidden" name="aPath" value="cm9vdA==.c2hvcA==.dGFibGVz"><input type="hidden" name="vPath" value="cm9vdA==.c2hvcA==.VGFibGVz"><input type="hidden" name="pos2_name" value="tables"><input type="hidden" name="pos2_value" value="0">
+            <div class="input-group">
+              <input class="searchClause form-control" type="text" name="searchClause2" accesskey="q" aria-label="Type to filter these, Enter to search all" placeholder="Type to filter these, Enter to search all">
+              <button class="btn btn-outline-secondary searchClauseClear" type="button" aria-label="Clear fast filter">X</button>
+            </div>
+        </form>
+    </li>
+  <li class="new_table italics new_table italics">
+    <div class="block">
+      <i></i>
+              <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="New" alt="New" class="icon ic_b_table_add"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="New" data-demo-off="">New</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="nav_node_table nav_node_table">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dGFibGVz.Y3VzdG9tZXJz" data-vpath="cm9vdA==.c2hvcA==.VGFibGVz.Y3VzdG9tZXJz" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Structure" alt="Structure" class="icon ic_b_props"></a>
+              </div>
+
+              <a class="hover_show_full" href="browse-customers.html" title="Browse">customers</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="nav_node_table nav_node_table">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dGFibGVz.b3JkZXJz" data-vpath="cm9vdA==.c2hvcA==.VGFibGVz.b3JkZXJz" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Structure" alt="Structure" class="icon ic_b_props"></a>
+              </div>
+
+              <a class="hover_show_full" href="browse-orders.html" title="Browse">orders</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="nav_node_table nav_node_table">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dGFibGVz.b3JkZXJfaXRlbXM=" data-vpath="cm9vdA==.c2hvcA==.VGFibGVz.b3JkZXJfaXRlbXM=" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Structure" alt="Structure" class="icon ic_b_props"></a>
+              </div>
+
+              <a class="hover_show_full" href="browse-order_items.html" title="Browse">order_items</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="nav_node_table last nav_node_table selected">
+    <div class="block">
+      <i></i>
+              
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dGFibGVz.cHJvZHVjdHM=" data-vpath="cm9vdA==.c2hvcA==.VGFibGVz.cHJvZHVjdHM=" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="tables" data-value="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="columns.html"><img src="themes/dot.gif" title="Structure" alt="Structure" class="icon ic_b_props"></a>
+              </div>
+
+              <a class="hover_show_full" href="browse.html" title="Browse">products</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+
+    </ul>
+  </div>
+
+  </li>
+  <li class="viewContainer subContainer last viewContainer subContainer">
+    <div class="block">
+      <i></i>
+              
+        <a class="expander container" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c2hvcA==.dmlld3M=" data-vpath="cm9vdA==.c2hvcA==.Vmlld3M=" data-pos="0"></span>
+                      <span class="hide pos2_nav" data-name="views" data-value="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+          <div class="fst-italic">
+    
+          <div class="block second">
+                  <a href="structure.html"><img src="themes/dot.gif" title="Views" alt="Views" class="icon ic_b_views"></a>
+              </div>
+
+              &nbsp;<a class="hover_show_full" href="structure.html">Views</a>
+          
+    
+
+          </div>
+    
+    <div class="clearfloat"></div>
+
+  <div class="list_container" style="display: none;">
+    <ul>
+    <li class="fast_filter">
+        <form class="ajax fast_filter" action="#" data-demo-off="">
+            <input type="hidden" name="pos" value="0"><input type="hidden" name="aPath" value="cm9vdA==.c2hvcA==.dmlld3M="><input type="hidden" name="vPath" value="cm9vdA==.c2hvcA==.Vmlld3M="><input type="hidden" name="pos2_name" value="views"><input type="hidden" name="pos2_value" value="0">
+            <div class="input-group">
+              <input class="searchClause form-control" type="text" name="searchClause2" accesskey="q" aria-label="Type to filter these, Enter to search all" placeholder="Type to filter these, Enter to search all">
+              <button class="btn btn-outline-secondary searchClauseClear" type="button" aria-label="Clear fast filter">X</button>
+            </div>
+        </form>
+    </li>
+  <li class="new_view italics last new_view italics">
+    <div class="block">
+      <i></i>
+              <span class="hide pos2_nav" data-name="views" data-value="0"></span>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" class="ajax" data-demo-off=""><img src="themes/dot.gif" title="New" alt="New" class="icon ic_b_view_add"></a>
+              </div>
+
+              <a class="hover_show_full ajax" href="#" title="New" data-demo-off="">New</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+
+    </ul>
+  </div>
+
+  </li>
+
+    </ul>
+  </div>
+
+  </li>
+  <li class="last database">
+    <div class="block">
+      <i></i>
+              
+        <a class="expander" href="#" data-demo-off="">
+          <span class="hide paths_nav" data-apath="cm9vdA==.c3lz" data-vpath="cm9vdA==.c3lz" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expand/Collapse" alt="Expand/Collapse" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="#" data-demo-off=""><img src="themes/dot.gif" title="Database operations" alt="Database operations" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="#" title="Structure" data-demo-off="">sys</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+
+  </ul>
+</div>
+
+
+</div>
+
+      <div id="pma_navi_settings_container">
+                  <div id="pma_navigation_settings"><div class="page_settings"><form method="post" action="#" class="config-form disableAjax" data-demo-off="">
+  <input type="hidden" name="tab_hash" value="">
+      <input type="hidden" name="check_page_refresh" id="check_page_refresh" value="1">
+    
+  <input type="hidden" name="submit_save" value="Navi">
+
+  <ul class="nav nav-tabs" id="configFormDisplayTab" role="tablist">
+          <li class="nav-item" role="presentation">
+        <a class="nav-link active" id="Navi_panel-tab" href="#Navi_panel" data-bs-toggle="tab" role="tab" aria-controls="Navi_panel" aria-selected="true">Navigation panel</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_tree-tab" href="#Navi_tree" data-bs-toggle="tab" role="tab" aria-controls="Navi_tree" aria-selected="false" tabindex="-1">Navigation tree</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_servers-tab" href="#Navi_servers" data-bs-toggle="tab" role="tab" aria-controls="Navi_servers" aria-selected="false" tabindex="-1">Servers</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_databases-tab" href="#Navi_databases" data-bs-toggle="tab" role="tab" aria-controls="Navi_databases" aria-selected="false" tabindex="-1">Databases</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_tables-tab" href="#Navi_tables" data-bs-toggle="tab" role="tab" aria-controls="Navi_tables" aria-selected="false" tabindex="-1">Tables</a>
+      </li>
+      </ul>
+  <div class="tab-content">
+          <div class="tab-pane fade show active" id="Navi_panel" role="tabpanel" aria-labelledby="Navi_panel-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Navigation panel</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize appearance of the navigation panel.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Navigation panel</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="ShowDatabasesNavigationAsTree">Show databases navigation as tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>In the navigation panel, replaces the database tree with a selector</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="ShowDatabasesNavigationAsTree" id="ShowDatabasesNavigationAsTree" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#ShowDatabasesNavigationAsTree" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLinkWithMainPanel">Link with main panel</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Link with main panel by highlighting the current database or table.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationLinkWithMainPanel" id="NavigationLinkWithMainPanel" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLinkWithMainPanel" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationDisplayLogo">Display logo</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Show logo in navigation panel.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationDisplayLogo" id="NavigationDisplayLogo" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationDisplayLogo" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLogoLink">Logo link URL</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>URL where logo in the navigation panel will point to.</small>
+      </th>
+
+  <td>
+          <input type="text" name="NavigationLogoLink" id="NavigationLogoLink" value="index.php" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLogoLink" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLogoLinkWindow">Logo link target</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Open the linked page in the main window (<code>main</code>) or in a new one (<code>new</code>).</small>
+      </th>
+
+  <td>
+          <select name="NavigationLogoLinkWindow" id="NavigationLogoLinkWindow" class="w-75">
+                            <option value="main" selected="">main</option>
+                            <option value="new">new</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLogoLinkWindow" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreePointerEnable">Enable highlighting</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Highlight server under the mouse cursor.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreePointerEnable" id="NavigationTreePointerEnable" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreePointerEnable" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="FirstLevelNavigationItems">Maximum items on first level</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>The number of items that can be displayed on each page on the first level of the navigation tree.</small>
+      </th>
+
+  <td>
+          <input type="number" name="FirstLevelNavigationItems" id="FirstLevelNavigationItems" value="100" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#FirstLevelNavigationItems" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDisplayItemFilterMinimum">Minimum number of items to display the filter box</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Defines the minimum number of items (tables, views, routines and events) to display a filter box.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeDisplayItemFilterMinimum" id="NavigationTreeDisplayItemFilterMinimum" value="1" class="custom">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDisplayItemFilterMinimum" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NumRecentTables">Recently used tables</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Maximum number of recently used tables; set 0 to disable.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NumRecentTables" id="NumRecentTables" value="10" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NumRecentTables" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NumFavoriteTables">Favorite tables</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Maximum number of favorite tables; set 0 to disable.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NumFavoriteTables" id="NumFavoriteTables" value="10" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NumFavoriteTables" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationWidth">Navigation panel width</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Set to 0 to collapse navigation panel.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NavigationWidth" id="NavigationWidth" value="240" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationWidth" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_tree" role="tabpanel" aria-labelledby="Navi_tree-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Navigation tree</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize the navigation tree.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Navigation tree</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="MaxNavigationItems">Maximum items in branch</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>The number of items that can be displayed on each page of the navigation tree.</small>
+      </th>
+
+  <td>
+          <input type="number" name="MaxNavigationItems" id="MaxNavigationItems" value="50" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#MaxNavigationItems" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeEnableGrouping">Group items in the tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Group items in the navigation tree (determined by the separator defined in the Databases and Tables tabs above).</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeEnableGrouping" id="NavigationTreeEnableGrouping" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeEnableGrouping" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeEnableExpansion">Enable navigation tree expansion</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to offer the possibility of tree expansion in the navigation panel.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeEnableExpansion" id="NavigationTreeEnableExpansion" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeEnableExpansion" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowTables">Show tables in tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to show tables under database in the navigation tree</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowTables" id="NavigationTreeShowTables" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowTables" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowViews">Show views in tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to show views under database in the navigation tree</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowViews" id="NavigationTreeShowViews" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowViews" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowFunctions">Show functions in tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to show functions under database in the navigation tree</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowFunctions" id="NavigationTreeShowFunctions" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowFunctions" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowProcedures">Show procedures in tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to show procedures under database in the navigation tree</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowProcedures" id="NavigationTreeShowProcedures" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowProcedures" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowEvents">Show events in tree</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to show events under database in the navigation tree</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowEvents" id="NavigationTreeShowEvents" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowEvents" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeAutoexpandSingleDb">Expand single database</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Whether to expand single database in the navigation tree automatically.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeAutoexpandSingleDb" id="NavigationTreeAutoexpandSingleDb" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeAutoexpandSingleDb" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_servers" role="tabpanel" aria-labelledby="Navi_servers-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Servers</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Servers display options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Servers</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="NavigationDisplayServers">Display servers selection</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Display server choice at the top of the navigation panel.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationDisplayServers" id="NavigationDisplayServers" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationDisplayServers" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="DisplayServersList">Display servers as a list</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Show server listing as a list instead of a drop down.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="DisplayServersList" id="DisplayServersList">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#DisplayServersList" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_databases" role="tabpanel" aria-labelledby="Navi_databases-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Databases</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Databases display options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Databases</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="NavigationTreeDisplayDbFilterMinimum">Minimum number of databases to display the database filter box</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeDisplayDbFilterMinimum" id="NavigationTreeDisplayDbFilterMinimum" value="1" class="custom">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDisplayDbFilterMinimum" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDbSeparator">Database tree separator</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>String that separates databases into different tree levels.</small>
+      </th>
+
+  <td>
+                <input type="text" size="25" name="NavigationTreeDbSeparator" id="NavigationTreeDbSeparator" value="_" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDbSeparator" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_tables" role="tabpanel" aria-labelledby="Navi_tables-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Tables</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Tables display options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Tables</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="NavigationTreeDefaultTabTable">Target for quick access icon</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <select name="NavigationTreeDefaultTabTable" id="NavigationTreeDefaultTabTable" class="w-75">
+                            <option value="structure" selected="">Structure</option>
+                            <option value="sql">SQL</option>
+                            <option value="search">Search</option>
+                            <option value="insert">Insert</option>
+                            <option value="browse">Browse</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDefaultTabTable" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDefaultTabTable2">Target for second quick access icon</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <select name="NavigationTreeDefaultTabTable2" id="NavigationTreeDefaultTabTable2" class="w-75">
+                            <option value="" selected=""></option>
+                            <option value="structure">Structure</option>
+                            <option value="sql">SQL</option>
+                            <option value="search">Search</option>
+                            <option value="insert">Insert</option>
+                            <option value="browse">Browse</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDefaultTabTable2" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeTableSeparator">Table tree separator</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>String that separates tables into different tree levels.</small>
+      </th>
+
+  <td>
+                <input type="text" size="25" name="NavigationTreeTableSeparator" id="NavigationTreeTableSeparator" value="__" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeTableSeparator" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeTableLevel">Maximum table tree depth</label>
+
+          <span class="doc">
+        <a href="#" target="documentation" data-demo-off=""><img src="themes/dot.gif" title="Documentation" alt="Documentation" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeTableLevel" id="NavigationTreeTableLevel" value="1" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeTableLevel" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+      </div>
+</form>
+
+
+</div></div>
+              </div>
+    </div>
+
+          <div class="pma_drop_handler">
+        Drop files here      </div>
+      <div class="pma_sql_import_status">
+        <h2>
+          SQL upload          ( <span class="pma_import_count">0</span> )
+          <span class="close">x</span>
+          <span class="minimize">-</span>
+        </h2>
+        <div></div>
+      </div>
+      </div>
+  <div class="modal fade" id="unhideNavItemModal" tabindex="-1" aria-labelledby="unhideNavItemModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="unhideNavItemModalLabel">Show hidden navigation tree items.</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="modal fade" id="createViewModal" tabindex="-1" aria-labelledby="createViewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" id="createViewModalDialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="createViewModalLabel">Create view</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="createViewModalGoButton">Go</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div id="pma_header" class="d-print-none">
+
+</div>
+  <div id="prefs_autoload" class="alert alert-primary d-print-none hide" role="alert">
+    <form action="#" method="post" class="disableAjax" data-demo-off="">
+        
+        <input type="hidden" name="json" value="">
+        <input type="hidden" name="submit_import" value="1">
+        <input type="hidden" name="return_url" value="index.php?route=%2Ftable%2Fexport&amp;db=shop&amp;table=products">
+        Your browser has phpMyAdmin configuration for this domain. Would you like to import it for current session?        <br>
+        <a href="#yes">Yes</a>
+        / <a href="#no">No</a>
+        / <a href="#delete">Delete settings</a>
+    </form>
+</div>
+
+
+  
+      
+  
+      <div id="floating_menubar" class="d-print-none" style="margin-left: 241px; left: 0px; position: fixed; top: 0px; width: 100%; z-index: 99;"><nav id="server-breadcrumb" aria-label="breadcrumb">
+  <ol class="breadcrumb breadcrumb-navbar">
+    <li class="breadcrumb-item">
+      <img src="themes/dot.gif" title="" alt="" class="icon ic_s_host">
+      <a href="index.html" data-raw-text="127.0.0.1" draggable="false">
+        Server:        127.0.0.1
+      </a>
+    </li>
+
+          <li class="breadcrumb-item">
+        <img src="themes/dot.gif" title="" alt="" class="icon ic_s_db">
+        <a href="structure.html" data-raw-text="shop" draggable="false">
+          Database:          shop
+        </a>
+      </li>
+
+              <li class="breadcrumb-item">
+          <img src="themes/dot.gif" title="" alt="" class="icon ic_s_tbl">
+          <a href="browse.html" data-raw-text="products" draggable="false">
+                                          Table:                                      products
+          </a>
+        </li>
+
+                    </ol>
+</nav><div id="topmenucontainer" class="menucontainer">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation" aria-controls="navbarNav" aria-expanded="false">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav" style="width: auto; overflow: visible;">
+      <ul id="topmenu" class="navbar-nav">
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="browse.html">
+              <img src="themes/dot.gif" title="Browse" alt="Browse" class="icon ic_b_browse">&nbsp;Browse
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="columns.html">
+              <img src="themes/dot.gif" title="Structure" alt="Structure" class="icon ic_b_props">&nbsp;Structure
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="sql.html">
+              <img src="themes/dot.gif" title="SQL" alt="SQL" class="icon ic_b_sql">&nbsp;SQL
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="search.html">
+              <img src="themes/dot.gif" title="Search" alt="Search" class="icon ic_b_search">&nbsp;Search
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="insert.html">
+              <img src="themes/dot.gif" title="Insert" alt="Insert" class="icon ic_b_insrow">&nbsp;Insert
+                          </a>
+          </li>
+                  <li class="nav-item active">
+            <a class="nav-link text-nowrap disableAjax" href="export.html">
+              <img src="themes/dot.gif" title="Export" alt="Export" class="icon ic_b_tblexport">&nbsp;Export
+                              <span class="visually-hidden">(current)</span>
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="import.html">
+              <img src="themes/dot.gif" title="Import" alt="Import" class="icon ic_b_tblimport">&nbsp;Import
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="#" data-demo-off="">
+              <img src="themes/dot.gif" title="Privileges" alt="Privileges" class="icon ic_s_rights">&nbsp;Privileges
+                          </a>
+          </li>
+                  
+                  
+              <li class="nav-item">
+            <a class="nav-link text-nowrap disableAjax" href="operations.html">
+              <img src="themes/dot.gif" title="Operations" alt="Operations" class="icon ic_b_tblops">&nbsp;Operations
+                          </a>
+          </li><li class="nav-item dropdown" style=""><a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-demo-off=""><img alt="" title="" src="themes/dot.gif" class="icon ic_b_more">More</a><ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown"><li class="dropdown-item">
+            <a class="nav-link text-nowrap disableAjax" href="#" data-demo-off="">
+              <img src="themes/dot.gif" title="Triggers" alt="Triggers" class="icon ic_b_triggers">&nbsp;Triggers
+                          </a>
+          </li></ul></li></ul>
+    </div>
+  </nav>
+</div></div>
+
+
+
+    <span id="page_nav_icons" class="d-print-none">
+      <span id="lock_page_icon"></span>
+      <span id="page_settings_icon" style="display: inline;">
+        <img src="themes/dot.gif" title="Page-related settings" alt="Page-related settings" class="icon ic_s_cog">
+      </span>
+      <a id="goto_pagetop" href="#" data-demo-off=""><img src="themes/dot.gif" title="Click on the bar to scroll to top of page" alt="Click on the bar to scroll to top of page" class="icon ic_s_top"></a>
+    </span>
+  
+  <div id="pma_console_container" class="d-print-none">
+    <div id="pma_console" style="margin-left: 241px;">
+                <div class="toolbar collapsed">
+                    <div class="switch_button console_switch">
+            <img src="themes/dot.gif" title="SQL Query Console" alt="SQL Query Console" class="icon ic_console">
+            <span>Console</span>
+        </div>
+                            <div class="button clear">
+            
+            <span>Clear</span>
+        </div>
+                            <div class="button history">
+            
+            <span>History</span>
+        </div>
+                            <div class="button options">
+            
+            <span>Options</span>
+        </div>
+                                        <div class="button debug hide">
+            
+            <span>Debug SQL</span>
+        </div>
+            </div>
+                <div class="content" style="height: 98.6px; margin-bottom: -98.5938px; display: none;">
+            <div class="console_message_container">
+                <div class="message welcome binded">
+                    <span id="instructions-0">
+                        Press Ctrl+Enter to execute query                    </span>
+                    <span class="hide" id="instructions-1">
+                        Press Enter to execute query                    </span>
+                </div>
+                            </div><!-- console_message_container -->
+            <div class="query_input">
+                <span class="console_query_input"><div class="CodeMirror cm-s-pma CodeMirror-wrap" translate="no" style="clip-path: inset(0px);"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 1px; left: 17px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 0px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 0px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 16px; margin-bottom: 0px; border-right-width: 50px; min-height: 20px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><span><span>​</span>x</span></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 0px; top: 0px; height: 20px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 20px;"></div><div class="CodeMirror-gutters" style="height: 70px;"><div class="CodeMirror-gutter CodeMirror-lint-markers"></div></div></div></div></span>
+            </div>
+        </div><!-- message end -->
+                <div class="mid_layer"></div>
+                <div class="card ungrouped" id="debug_console">
+            <div class="toolbar ">
+                    <div class="button order order_asc active">
+            
+            <span>ascending</span>
+        </div>
+                            <div class="button order order_desc">
+            
+            <span>descending</span>
+        </div>
+                            <div class="text">
+            
+            <span>Order:</span>
+        </div>
+                            <div class="switch_button">
+            
+            <span>Debug SQL</span>
+        </div>
+                            <div class="button order_by sort_count">
+            
+            <span>Count</span>
+        </div>
+                            <div class="button order_by sort_exec active">
+            
+            <span>Execution order</span>
+        </div>
+                            <div class="button order_by sort_time">
+            
+            <span>Time taken</span>
+        </div>
+                            <div class="text">
+            
+            <span>Order by:</span>
+        </div>
+                            <div class="button group_queries">
+            
+            <span>Group queries</span>
+        </div>
+                            <div class="button ungroup_queries">
+            
+            <span>Ungroup queries</span>
+        </div>
+            </div>
+            <div class="content debug" style="height: 98.6px;">
+                <div class="message welcome binded">Some error occurred while getting SQL debug info.</div>
+                <div class="debugLog"></div>
+            </div> <!-- Content -->
+            <div class="templates">
+                <div class="debug_query action_content">
+                    <span class="action collapse">
+            Collapse
+                    </span>
+                            <span class="action expand">
+            Expand
+                    </span>
+                            <span class="action dbg_show_trace">
+            Show trace
+                    </span>
+                            <span class="action dbg_hide_trace">
+            Hide trace
+                    </span>
+                            <span class="text count hide">
+            Count
+                            : <span></span>
+                    </span>
+                            <span class="text time">
+            Time taken
+                            : <span></span>
+                    </span>
+            </div>
+            </div> <!-- Template -->
+        </div> <!-- Debug SQL card -->
+                        <div class="card" id="pma_console_options">
+            <div class="toolbar ">
+                    <div class="switch_button">
+            
+            <span>Options</span>
+        </div>
+                            <div class="button default">
+            
+            <span>Set default</span>
+        </div>
+            </div>
+            <div class="content" style="height: 101px;">
+                <label>
+                    <input type="checkbox" name="always_expand">Always expand query messages                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="start_history">Show query history at start                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="current_query">Show current browsing query                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="enter_executes">
+                        Execute queries on Enter and insert new line with Shift+Enter. To make this permanent, view settings.                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="dark_theme">Switch to dark theme                </label>
+                <br>
+            </div>
+        </div> <!-- Options card -->
+        <div class="templates">
+                        <div class="query_actions">
+                    <span class="action collapse">
+            Collapse
+                    </span>
+                            <span class="action expand">
+            Expand
+                    </span>
+                            <span class="action requery">
+            Requery
+                    </span>
+                            <span class="action edit">
+            Edit
+                    </span>
+                            <span class="action explain">
+            Explain
+                    </span>
+                            <span class="action profiling">
+            Profiling
+                    </span>
+                            <span class="">
+            
+                    </span>
+                            <span class="text failed">
+            Query failed
+                    </span>
+                            <span class="text targetdb">
+            Database
+                            : <span></span>
+                    </span>
+                            <span class="text query_time">
+            Queried time
+                            : <span></span>
+                    </span>
+            </div>
+        </div>
+    </div> <!-- #console end -->
+</div> <!-- #console_container end -->
+
+
+  <div id="page_content">
+    
+
+    <a class="hide" id="update_recent_tables" href="#" data-demo-off=""></a><div class="modal fade" id="previewSqlModal" tabindex="-1" aria-labelledby="previewSqlModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="previewSqlModalLabel">Loading</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="modal fade" id="enumEditorModal" tabindex="-1" aria-labelledby="enumEditorModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="enumEditorModalLabel">ENUM/SET editor</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="enumEditorGoButton" data-bs-dismiss="modal">Go</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="modal fade" id="createViewModal" tabindex="-1" aria-labelledby="createViewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" id="createViewModalDialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="createViewModalLabel">Create view</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="createViewModalGoButton">Go</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <h2 class="my-3">
+    <img src="themes/dot.gif" title="Export" alt="Export" class="icon ic_b_export">
+          Exporting rows from "products" table
+    </h2>
+
+  
+  <div id="page_settings_modal"><div class="page_settings"><form method="post" action="#" class="config-form disableAjax" data-demo-off="">
+  <input type="hidden" name="tab_hash" value="">
+      <input type="hidden" name="check_page_refresh" id="check_page_refresh" value="">
+    
+  <input type="hidden" name="submit_save" value="Export">
+
+  <ul class="nav nav-tabs" id="configFormDisplayTab" role="tablist">
+          <li class="nav-item" role="presentation">
+        <a class="nav-link active" id="Export_defaults-tab" href="#Export_defaults" data-bs-toggle="tab" role="tab" aria-controls="Export_defaults" aria-selected="true">Export defaults</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Sql-tab" href="#Sql" data-bs-toggle="tab" role="tab" aria-controls="Sql" aria-selected="false" tabindex="-1">SQL</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="CodeGen-tab" href="#CodeGen" data-bs-toggle="tab" role="tab" aria-controls="CodeGen" aria-selected="false" tabindex="-1">CodeGen</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Csv-tab" href="#Csv" data-bs-toggle="tab" role="tab" aria-controls="Csv" aria-selected="false" tabindex="-1">CSV</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Latex-tab" href="#Latex" data-bs-toggle="tab" role="tab" aria-controls="Latex" aria-selected="false" tabindex="-1">LaTeX</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Microsoft_Office-tab" href="#Microsoft_Office" data-bs-toggle="tab" role="tab" aria-controls="Microsoft_Office" aria-selected="false" tabindex="-1">Microsoft Office</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Open_Document-tab" href="#Open_Document" data-bs-toggle="tab" role="tab" aria-controls="Open_Document" aria-selected="false" tabindex="-1">OpenDocument</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Texy-tab" href="#Texy" data-bs-toggle="tab" role="tab" aria-controls="Texy" aria-selected="false" tabindex="-1">Texy! text</a>
+      </li>
+      </ul>
+  <div class="tab-content">
+          <div class="tab-pane fade show active" id="Export_defaults" role="tabpanel" aria-labelledby="Export_defaults-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Export defaults</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default export options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Export defaults</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="Export-method">Export method</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-method" id="Export-method" class="w-75">
+                            <option value="quick" selected="">Quick - display only the minimal options to configure</option>
+                            <option value="custom">Custom - display all possible options to configure</option>
+                            <option value="custom-no-form">Custom - like above, but without the quick/custom choice</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-method" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Quick
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-quick_export_onserver">Save on server</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-quick_export_onserver" id="Export-quick_export_onserver">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-quick_export_onserver" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-quick_export_onserver_overwrite">Overwrite existing file(s)</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-quick_export_onserver_overwrite" id="Export-quick_export_onserver_overwrite">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-quick_export_onserver_overwrite" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Custom
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-format">Format</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-format" id="Export-format" class="w-75">
+                            <option value="codegen">codegen</option>
+                            <option value="csv">csv</option>
+                            <option value="excel">excel</option>
+                            <option value="htmlexcel">htmlexcel</option>
+                            <option value="htmlword">htmlword</option>
+                            <option value="latex">latex</option>
+                            <option value="ods">ods</option>
+                            <option value="odt">odt</option>
+                            <option value="pdf">pdf</option>
+                            <option value="sql" selected="">sql</option>
+                            <option value="texytext">texytext</option>
+                            <option value="xml">xml</option>
+                            <option value="yaml">yaml</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-format" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-compression">Compression</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-compression" id="Export-compression" class="w-75">
+                            <option value="none" selected="">none</option>
+                            <option value="zip">zip</option>
+                            <option value="gzip">gzip</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-compression" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-charset">Character set of the file</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-charset" id="Export-charset" class="w-75">
+                            <option value="" selected=""></option>
+                            <option value="iso-8859-1">iso-8859-1</option>
+                            <option value="iso-8859-2">iso-8859-2</option>
+                            <option value="iso-8859-3">iso-8859-3</option>
+                            <option value="iso-8859-4">iso-8859-4</option>
+                            <option value="iso-8859-5">iso-8859-5</option>
+                            <option value="iso-8859-6">iso-8859-6</option>
+                            <option value="iso-8859-7">iso-8859-7</option>
+                            <option value="iso-8859-8">iso-8859-8</option>
+                            <option value="iso-8859-9">iso-8859-9</option>
+                            <option value="iso-8859-10">iso-8859-10</option>
+                            <option value="iso-8859-11">iso-8859-11</option>
+                            <option value="iso-8859-12">iso-8859-12</option>
+                            <option value="iso-8859-13">iso-8859-13</option>
+                            <option value="iso-8859-14">iso-8859-14</option>
+                            <option value="iso-8859-15">iso-8859-15</option>
+                            <option value="windows-1250">windows-1250</option>
+                            <option value="windows-1251">windows-1251</option>
+                            <option value="windows-1252">windows-1252</option>
+                            <option value="windows-1256">windows-1256</option>
+                            <option value="windows-1257">windows-1257</option>
+                            <option value="koi8-r">koi8-r</option>
+                            <option value="big5">big5</option>
+                            <option value="gb2312">gb2312</option>
+                            <option value="utf-16">utf-16</option>
+                            <option value="utf-8">utf-8</option>
+                            <option value="utf-7">utf-7</option>
+                            <option value="x-user-defined">x-user-defined</option>
+                            <option value="euc-jp">euc-jp</option>
+                            <option value="ks_c_5601-1987">ks_c_5601-1987</option>
+                            <option value="tis-620">tis-620</option>
+                            <option value="SHIFT_JIS">SHIFT_JIS</option>
+                            <option value="SJIS">SJIS</option>
+                            <option value="SJIS-win">SJIS-win</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-charset" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-lock_tables">Use <code>LOCK TABLES</code> statement</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-lock_tables" id="Export-lock_tables">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-lock_tables" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-as_separate_files">Export as separate files</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-as_separate_files" id="Export-as_separate_files">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-as_separate_files" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header-field group-header-2">
+  <th>
+    <label for="Export-asfile">Save as file</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-asfile" id="Export-asfile" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-asfile" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-onserver">Save on server</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-onserver" id="Export-onserver">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-onserver" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-onserver_overwrite">Overwrite existing file(s)</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-onserver_overwrite" id="Export-onserver_overwrite">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-onserver_overwrite" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-file_template_table">Table name template</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-file_template_table" id="Export-file_template_table" value="@TABLE@" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-file_template_table" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-file_template_database">Database name template</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-file_template_database" id="Export-file_template_database" value="@DATABASE@" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-file_template_database" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-file_template_server">Server name template</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-file_template_server" id="Export-file_template_server" value="@SERVER@" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-file_template_server" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Sql" role="tabpanel" aria-labelledby="Sql-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">SQL</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>SQL</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr class="group-header-field group-header-1">
+  <th>
+    <label for="Export-sql_include_comments">Comments</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_include_comments" id="Export-sql_include_comments" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_include_comments" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_dates">Creation/Update/Check dates</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_dates" id="Export-sql_dates">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_dates" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_relation">Relationships</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_relation" id="Export-sql_relation">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_relation" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_mime">Media type</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_mime" id="Export-sql_mime">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_mime" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_use_transaction">Enclose export in a transaction</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_use_transaction" id="Export-sql_use_transaction" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_use_transaction" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_disable_fk">Disable foreign key checks</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_disable_fk" id="Export-sql_disable_fk">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_disable_fk" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_views_as_tables">Export views as tables</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_views_as_tables" id="Export-sql_views_as_tables">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_views_as_tables" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_metadata">Export related metadata from phpMyAdmin configuration storage</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_metadata" id="Export-sql_metadata">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_metadata" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_compatibility">SQL compatibility mode</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-sql_compatibility" id="Export-sql_compatibility" class="w-75">
+                            <option value="NONE" selected="">NONE</option>
+                            <option value="ANSI">ANSI</option>
+                            <option value="DB2">DB2</option>
+                            <option value="MAXDB">MAXDB</option>
+                            <option value="MYSQL323">MYSQL323</option>
+                            <option value="MYSQL40">MYSQL40</option>
+                            <option value="MSSQL">MSSQL</option>
+                            <option value="ORACLE">ORACLE</option>
+                            <option value="TRADITIONAL">TRADITIONAL</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_compatibility" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-sql_structure_or_data">Dump table</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-sql_structure_or_data" id="Export-sql_structure_or_data" class="w-75">
+                            <option value="structure">structure</option>
+                            <option value="data">data</option>
+                            <option value="structure_and_data" selected="">structure and data</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_structure_or_data" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Structure
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_drop_database">Add DROP DATABASE</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_drop_database" id="Export-sql_drop_database">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_drop_database" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_create_database">Add CREATE DATABASE / USE</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_create_database" id="Export-sql_create_database">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_create_database" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_drop_table">Add DROP TABLE / VIEW / PROCEDURE / FUNCTION / EVENT / TRIGGER</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_drop_table" id="Export-sql_drop_table">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_drop_table" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header-field group-header-2">
+  <th>
+    <label for="Export-sql_create_table">Add CREATE TABLE</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_create_table" id="Export-sql_create_table" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_create_table" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-sql_if_not_exists">Add IF NOT EXISTS (less efficient as indexes will be generated during table creation)</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_if_not_exists" id="Export-sql_if_not_exists">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_if_not_exists" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-sql_auto_increment">Add AUTO_INCREMENT value</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_auto_increment" id="Export-sql_auto_increment" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_auto_increment" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header-field group-header-2">
+  <th>
+    <label for="Export-sql_create_view">Add CREATE VIEW</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_create_view" id="Export-sql_create_view" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_create_view" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-sql_view_current_user">Export/sql_view_current_user</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_view_current_user" id="Export-sql_view_current_user">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_view_current_user" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-sql_or_replace_view">OR REPLACE view</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_or_replace_view" id="Export-sql_or_replace_view">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_or_replace_view" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_procedure_function">Add CREATE PROCEDURE / FUNCTION / EVENT</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_procedure_function" id="Export-sql_procedure_function" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_procedure_function" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_create_trigger">Add CREATE TRIGGER</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_create_trigger" id="Export-sql_create_trigger" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_create_trigger" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_backquotes">Enclose table and column names with backquotes</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_backquotes" id="Export-sql_backquotes" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_backquotes" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Data
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_delayed">Use delayed inserts</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_delayed" id="Export-sql_delayed">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_delayed" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_ignore">Use ignore inserts</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_ignore" id="Export-sql_ignore">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_ignore" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_type">Export type</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-sql_type" id="Export-sql_type" class="w-75">
+                            <option value="INSERT" selected="">INSERT</option>
+                            <option value="UPDATE">UPDATE</option>
+                            <option value="REPLACE">REPLACE</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_type" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_insert_syntax">Syntax to use when inserting data</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-sql_insert_syntax" id="Export-sql_insert_syntax" class="w-75">
+                            <option value="complete">complete inserts</option>
+                            <option value="extended">extended inserts</option>
+                            <option value="both" selected="">both of the above</option>
+                            <option value="none">neither of the above</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_insert_syntax" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_max_query_size">Maximal length of created query</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="number" name="Export-sql_max_query_size" id="Export-sql_max_query_size" value="50000" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_max_query_size" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_hex_for_binary">Use hexadecimal for BINARY &amp; BLOB</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_hex_for_binary" id="Export-sql_hex_for_binary" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_hex_for_binary" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-sql_utc_time">Export time in UTC</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-sql_utc_time" id="Export-sql_utc_time" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-sql_utc_time" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="CodeGen" role="tabpanel" aria-labelledby="CodeGen-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">CodeGen</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>CodeGen</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="Export-codegen_format">Format</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-codegen_format" id="Export-codegen_format" class="w-75">
+                            <option value="0" selected="">NHibernate C# DO</option>
+                            <option value="1">NHibernate XML</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-codegen_format" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Csv" role="tabpanel" aria-labelledby="Csv-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">CSV</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>CSV</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr class="group-header group-header-1">
+    <th colspan="2">
+        CSV
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_separator">Columns terminated with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-csv_separator" id="Export-csv_separator" value="," class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_separator" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_enclosed">Columns enclosed with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-csv_enclosed" id="Export-csv_enclosed" value="&quot;" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_enclosed" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_escaped">Columns escaped with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-csv_escaped" id="Export-csv_escaped" value="&quot;" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_escaped" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_terminated">Lines terminated with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-csv_terminated" id="Export-csv_terminated" value="AUTO" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_terminated" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-csv_null" id="Export-csv_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_removeCRLF">Remove CRLF characters within columns</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-csv_removeCRLF" id="Export-csv_removeCRLF">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_removeCRLF" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-csv_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-csv_columns" id="Export-csv_columns" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-csv_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        CSV for MS Excel
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-excel_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-excel_null" id="Export-excel_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-excel_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-excel_removeCRLF">Remove CRLF characters within columns</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-excel_removeCRLF" id="Export-excel_removeCRLF">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-excel_removeCRLF" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-excel_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-excel_columns" id="Export-excel_columns" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-excel_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-excel_edition">Excel edition</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-excel_edition" id="Export-excel_edition" class="w-75">
+                            <option value="win" selected="">Windows</option>
+                            <option value="mac_excel2003">Excel 2003 / Macintosh</option>
+                            <option value="mac_excel2008">Excel 2008 / Macintosh</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-excel_edition" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Latex" role="tabpanel" aria-labelledby="Latex-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">LaTeX</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>LaTeX</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="Export-latex_caption">Include table caption</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-latex_caption" id="Export-latex_caption" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_caption" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Export-latex_structure_or_data">Dump table</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_structure_or_data" id="Export-latex_structure_or_data" value="structure_and_data" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_structure_or_data" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Structure
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_structure_caption">Table caption</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_structure_caption" id="Export-latex_structure_caption" value="strLatexStructure" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_structure_caption" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_structure_continued_caption">Continued table caption</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_structure_continued_caption" id="Export-latex_structure_continued_caption" value="strLatexStructure strLatexContinued" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_structure_continued_caption" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_structure_label">Label key</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_structure_label" id="Export-latex_structure_label" value="tab:@TABLE@-structure" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_structure_label" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_relation">Relationships</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-latex_relation" id="Export-latex_relation" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_relation" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_comments">Comments</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-latex_comments" id="Export-latex_comments" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_comments" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_mime">Media type</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-latex_mime" id="Export-latex_mime" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_mime" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Data
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-latex_columns" id="Export-latex_columns" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_data_caption">Table caption</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_data_caption" id="Export-latex_data_caption" value="strLatexContent" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_data_caption" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_data_continued_caption">Continued table caption</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_data_continued_caption" id="Export-latex_data_continued_caption" value="strLatexContent strLatexContinued" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_data_continued_caption" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_data_label">Label key</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_data_label" id="Export-latex_data_label" value="tab:@TABLE@-data" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_data_label" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-latex_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+          <input type="text" name="Export-latex_null" id="Export-latex_null" value="\textit{NULL}" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-latex_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Microsoft_Office" role="tabpanel" aria-labelledby="Microsoft_Office-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Microsoft Office</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Microsoft Office</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr class="group-header group-header-1">
+    <th colspan="2">
+        Microsoft Word 2000
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-htmlword_structure_or_data">Dump table</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-htmlword_structure_or_data" id="Export-htmlword_structure_or_data" class="w-75">
+                            <option value="structure">structure</option>
+                            <option value="data">data</option>
+                            <option value="structure_and_data" selected="">structure and data</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-htmlword_structure_or_data" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-htmlword_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-htmlword_null" id="Export-htmlword_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-htmlword_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-htmlword_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-htmlword_columns" id="Export-htmlword_columns">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-htmlword_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Open_Document" role="tabpanel" aria-labelledby="Open_Document-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">OpenDocument</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options.</h6>
+            
+            <fieldset class="optbox">
+              <legend>OpenDocument</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr class="group-header group-header-1">
+    <th colspan="2">
+        OpenDocument Spreadsheet
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-ods_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-ods_columns" id="Export-ods_columns">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-ods_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-ods_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-ods_null" id="Export-ods_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-ods_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        OpenDocument Text
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-odt_structure_or_data">Dump table</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-odt_structure_or_data" id="Export-odt_structure_or_data" class="w-75">
+                            <option value="structure">structure</option>
+                            <option value="data">data</option>
+                            <option value="structure_and_data" selected="">structure and data</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_structure_or_data" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-2">
+    <th colspan="2">
+        Structure
+    </th>
+</tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-odt_relation">Relationships</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-odt_relation" id="Export-odt_relation" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_relation" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-odt_comments">Comments</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-odt_comments" id="Export-odt_comments" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_comments" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-odt_mime">Media type</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-odt_mime" id="Export-odt_mime" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_mime" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-2">
+    <th colspan="2">
+        Data
+    </th>
+</tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-odt_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-odt_columns" id="Export-odt_columns" checked="">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-2">
+  <th>
+    <label for="Export-odt_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-odt_null" id="Export-odt_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-odt_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Texy" role="tabpanel" aria-labelledby="Texy-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Texy! text</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Customize default options</h6>
+            
+            <fieldset class="optbox">
+              <legend>Texy! text</legend>
+
+                            
+              <table class="table table-borderless">
+                <tbody><tr>
+  <th>
+    <label for="Export-texytext_structure_or_data">Dump table</label>
+
+    
+    
+      </th>
+
+  <td>
+          <select name="Export-texytext_structure_or_data" id="Export-texytext_structure_or_data" class="w-75">
+                            <option value="structure">structure</option>
+                            <option value="data">data</option>
+                            <option value="structure_and_data" selected="">structure and data</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-texytext_structure_or_data" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-header group-header-1">
+    <th colspan="2">
+        Data
+    </th>
+</tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-texytext_null">Replace NULL with</label>
+
+    
+    
+      </th>
+
+  <td>
+                <input type="text" size="25" name="Export-texytext_null" id="Export-texytext_null" value="NULL" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#Export-texytext_null" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+<tr class="group-field group-field-1">
+  <th>
+    <label for="Export-texytext_columns">Put columns names in the first row</label>
+
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="Export-texytext_columns" id="Export-texytext_columns">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#Export-texytext_columns" title="Restore default value" style="display: inline-block; opacity: 0.25;"><img src="themes/dot.gif" title="Restore default value" alt="Restore default value" class="icon ic_s_reload" style="display: none;"></a>
+    
+          </td>
+
+  </tr>
+
+              </tbody></table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+      </div>
+</form>
+
+
+</div></div>
+
+  
+  
+  
+  <form method="post" action="#" name="dump" class="disableAjax" data-demo-off="">
+    <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products"><input type="hidden" name="export_type" value="table"><input type="hidden" name="export_method" value="quick"><input type="hidden" name="template_id" value="">
+
+          <div class="card mb-3" id="quick_or_custom">
+        <div class="card-header">Export method:</div>
+        <div class="card-body">
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="quick_or_custom" value="quick" id="radio_quick_export" checked="">
+            <label class="form-check-label" for="radio_quick_export">Quick - display only the minimal options</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="quick_or_custom" value="custom" id="radio_custom_export">
+            <label class="form-check-label" for="radio_custom_export">Custom - display all possible options</label>
+          </div>
+        </div>
+      </div>
+    
+    <div class="card mb-3" id="format">
+      <div class="card-header">Format:</div>
+      <div class="card-body">
+        <select class="form-select" id="plugins" name="what" aria-label="File format to export">
+                      <option value="codegen">CodeGen</option>
+                      <option value="csv">CSV</option>
+                      <option value="excel">CSV for MS Excel</option>
+                      <option value="json">JSON</option>
+                      <option value="latex">LaTeX</option>
+                      <option value="mediawiki">MediaWiki Table</option>
+                      <option value="htmlword">Microsoft Word 2000</option>
+                      <option value="ods">OpenDocument Spreadsheet</option>
+                      <option value="odt">OpenDocument Text</option>
+                      <option value="pdf">PDF</option>
+                      <option value="phparray">PHP array</option>
+                      <option value="sql" selected="">SQL</option>
+                      <option value="texytext">Texy! text</option>
+                      <option value="xml">XML</option>
+                      <option value="yaml">YAML</option>
+                  </select>
+
+                  <input type="hidden" id="force_file_codegen" value="false">
+                  <input type="hidden" id="force_file_csv" value="false">
+                  <input type="hidden" id="force_file_excel" value="false">
+                  <input type="hidden" id="force_file_json" value="false">
+                  <input type="hidden" id="force_file_latex" value="false">
+                  <input type="hidden" id="force_file_mediawiki" value="false">
+                  <input type="hidden" id="force_file_htmlword" value="true">
+                  <input type="hidden" id="force_file_ods" value="true">
+                  <input type="hidden" id="force_file_odt" value="true">
+                  <input type="hidden" id="force_file_pdf" value="true">
+                  <input type="hidden" id="force_file_phparray" value="false">
+                  <input type="hidden" id="force_file_sql" value="false">
+                  <input type="hidden" id="force_file_texytext" value="false">
+                  <input type="hidden" id="force_file_xml" value="false">
+                  <input type="hidden" id="force_file_yaml" value="true">
+              </div>
+    </div>
+
+    
+          <div class="card mb-3" id="rows" style="">
+        <div class="card-header">Rows:</div>
+        <div class="card-body">
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="allrows" value="1" id="radio_allrows_1" checked="">
+            <label class="form-check-label" for="radio_allrows_1">Dump all rows</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="allrows" value="0" id="radio_allrows_0">
+            <label class="form-check-label" for="radio_allrows_0">Dump some row(s)</label>
+          </div>
+          <ul class="list-group">
+            <li class="list-group-item">
+              <label class="form-label" for="limit_to" style="opacity: 0.4;">Number of rows:</label>
+              <input class="form-control" type="text" id="limit_to" name="limit_to" size="5" value="80" disabled="">
+            </li>
+            <li class="list-group-item">
+              <label class="form-label" for="limit_from" style="opacity: 0.4;">Row to begin at:</label>
+              <input class="form-control" type="text" id="limit_from" name="limit_from" size="5" value="0" disabled="">
+            </li>
+          </ul>
+        </div>
+      </div>
+    
+    
+    <div class="modal fade" id="renameExportModal" tabindex="-1" aria-labelledby="renameExportModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="renameExportModalLabel">Rename exported databases/tables/columns</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body overflow-auto">
+            <table class="table align-middle mb-3" id="alias_data">
+              <thead>
+                <tr>
+                  <th colspan="4">
+                    Defined aliases                  </th>
+                </tr>
+              </thead>
+
+              <tbody>
+                              </tbody>
+
+                            <tfoot class="hide">
+                <tr>
+                  <th></th>
+                  <td></td>
+                  <td>
+                    <input name="aliases_new" value="" type="text">
+                  </td>
+                  <td>
+                    <button class="alias_remove btn btn-secondary">Remove</button>
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+
+            <table class="table align-middle">
+              <thead>
+                <tr>
+                  <th colspan="4">Define new aliases</th>
+                </tr>
+              </thead>
+              <tbody><tr>
+                <td>
+                  <label>Select database:</label>
+                </td>
+                <td>
+                  <select id="db_alias_select">
+                    <option value=""></option>
+                  </select>
+                </td>
+                <td>
+                  <input id="db_alias_name" placeholder="New database name" disabled="1">
+                </td>
+                <td>
+                  <button id="db_alias_button" class="btn btn-secondary" disabled="1">Add</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <label>Select table:</label>
+                </td>
+                <td>
+                  <select id="table_alias_select">
+                    <option value=""></option>
+                  </select>
+                </td>
+                <td>
+                  <input id="table_alias_name" placeholder="New table name" disabled="1">
+                </td>
+                <td>
+                  <button id="table_alias_button" class="btn btn-secondary" disabled="1">Add</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <label>Select column:</label>
+                </td>
+                <td>
+                  <select id="column_alias_select">
+                    <option value=""></option>
+                  </select>
+                </td>
+                <td>
+                  <input id="column_alias_name" placeholder="New column name" disabled="1">
+                </td>
+                <td>
+                  <button id="column_alias_button" class="btn btn-secondary" disabled="1">Add</button>
+                </td>
+              </tr>
+            </tbody></table>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" id="saveAndCloseBtn" data-bs-dismiss="modal">
+              Save &amp; close            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3" id="output" style="display: none;">
+      <div class="card-header">Output:</div>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" role="switch" id="btn_alias_config">
+            <label class="form-check-label" for="btn_alias_config">Rename exported databases/tables/columns</label>
+          </div>
+        </li>
+
+                  <li class="list-group-item">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" name="lock_tables" value="something" id="checkbox_lock_tables">
+              <label class="form-check-label" for="checkbox_lock_tables">
+                Use <code>LOCK TABLES</code> statement
+              </label>
+            </div>
+          </li>
+        
+        <li class="list-group-item">
+          <div class="form-check">
+            <input class="form-check-input" type="radio" id="radio_view_as_text" name="output_format" value="astext">
+            <label class="form-check-label" for="radio_view_as_text">View output as text</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="output_format" value="sendit" id="radio_dump_asfile" checked="">
+            <label class="form-check-label" for="radio_dump_asfile">Save output to a file</label>
+          </div>
+          <div class="hstack gap-3">
+            <div class="vr"></div>
+            <ul class="list-group" id="ul_save_asfile">
+              
+              <li class="list-group-item" style="opacity: 1;">
+                <div class="row g-3 align-items-center">
+                  <div class="col-auto">
+                    <label for="filename_template" class="col-form-label">
+                      File name template:                      <span class="pma_hint"><img src="themes/dot.gif" title="" alt="" class="icon ic_b_help"><span class="hide">This value is interpreted using the 'strftime' function, so you can use time formatting strings. Additionally the following transformations will happen:   @SERVER@ will become the server name, @DATABASE@ will become the database name and @TABLE@ will become the table name. Other text will be kept as is. See the FAQ 6.27 for details.</span></span>
+                    </label>
+                  </div>
+                  <div class="col-auto">
+                    <input type="text" class="form-control" name="filename_template" id="filename_template" value="@TABLE@">
+                  </div>
+                  <div class="col-auto">
+                    <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" name="remember_template" id="checkbox_remember_template" checked="">
+                      <label class="form-check-label" for="checkbox_remember_template">
+                        Use this for future exports                      </label>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+                              <li class="list-group-item" style="opacity: 1;">
+                  <div class="row">
+                    <div class="col-auto">
+                      <label for="select_charset" class="col-form-label">Character set of the file:</label>
+                    </div>
+                    <div class="col-auto">
+                      <select class="form-select" id="select_charset" name="charset">
+                                                  <option value="iso-8859-1">iso-8859-1</option>
+                                                  <option value="iso-8859-2">iso-8859-2</option>
+                                                  <option value="iso-8859-3">iso-8859-3</option>
+                                                  <option value="iso-8859-4">iso-8859-4</option>
+                                                  <option value="iso-8859-5">iso-8859-5</option>
+                                                  <option value="iso-8859-6">iso-8859-6</option>
+                                                  <option value="iso-8859-7">iso-8859-7</option>
+                                                  <option value="iso-8859-8">iso-8859-8</option>
+                                                  <option value="iso-8859-9">iso-8859-9</option>
+                                                  <option value="iso-8859-10">iso-8859-10</option>
+                                                  <option value="iso-8859-11">iso-8859-11</option>
+                                                  <option value="iso-8859-12">iso-8859-12</option>
+                                                  <option value="iso-8859-13">iso-8859-13</option>
+                                                  <option value="iso-8859-14">iso-8859-14</option>
+                                                  <option value="iso-8859-15">iso-8859-15</option>
+                                                  <option value="windows-1250">windows-1250</option>
+                                                  <option value="windows-1251">windows-1251</option>
+                                                  <option value="windows-1252">windows-1252</option>
+                                                  <option value="windows-1256">windows-1256</option>
+                                                  <option value="windows-1257">windows-1257</option>
+                                                  <option value="koi8-r">koi8-r</option>
+                                                  <option value="big5">big5</option>
+                                                  <option value="gb2312">gb2312</option>
+                                                  <option value="utf-16">utf-16</option>
+                                                  <option value="utf-8" selected="">utf-8</option>
+                                                  <option value="utf-7">utf-7</option>
+                                                  <option value="x-user-defined">x-user-defined</option>
+                                                  <option value="euc-jp">euc-jp</option>
+                                                  <option value="ks_c_5601-1987">ks_c_5601-1987</option>
+                                                  <option value="tis-620">tis-620</option>
+                                                  <option value="SHIFT_JIS">SHIFT_JIS</option>
+                                                  <option value="SJIS">SJIS</option>
+                                                  <option value="SJIS-win">SJIS-win</option>
+                                              </select>
+                    </div>
+                  </div>
+                </li>
+              
+                              <li class="list-group-item" style="opacity: 1;">
+                  <div class="row">
+                    <div class="col-auto">
+                      <label for="compression" class="col-form-label">Compression:</label>
+                    </div>
+                    <div class="col-auto">
+                      <select class="form-select" id="compression" name="compression">
+                        <option value="none">None</option>
+                                                  <option value="zip">
+                            zipped                          </option>
+                                                                          <option value="gzip">
+                            gzipped                          </option>
+                                              </select>
+                    </div>
+                  </div>
+                </li>
+              
+                          </ul>
+          </div>
+        </li>
+
+        <li class="list-group-item">
+          <label for="maxsize" class="form-label">Skip tables larger than:</label>
+          <input class="form-control" type="number" id="maxsize" name="maxsize" aria-describedby="maxsizeHelp">
+          <div id="maxsizeHelp" class="form-text">The size is measured in MiB.</div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card mb-3" id="format_specific_opts" style="display: none;">
+      <div class="card-header">Format-specific options:</div>
+      <div class="card-body">
+        <div id="codegen_options" class="format_specific_options d-none">
+<div id="codegen_general_opts"><ul class="list-group"><li class="list-group-item"><input type="hidden" name="codegen_structure_or_data" value="data"></li><li class="list-group-item">
+<label for="select_codegen_format" class="form-label">Format:</label><select class="form-select" name="codegen_format" id="select_codegen_format"><option value="0" selected="">NHibernate C# DO</option><option value="1">NHibernate XML</option></select></li></ul></div>
+</div><div id="csv_options" class="format_specific_options d-none">
+<div id="csv_general_opts"><ul class="list-group"><li class="list-group-item">
+<label for="text_csv_separator" class="form-label">Columns separated with:</label><input class="form-control" type="text" name="csv_separator" value="," id="text_csv_separator"></li><li class="list-group-item">
+<label for="text_csv_enclosed" class="form-label">Columns enclosed with:</label><input class="form-control" type="text" name="csv_enclosed" value="&quot;" id="text_csv_enclosed"></li><li class="list-group-item">
+<label for="text_csv_escaped" class="form-label">Columns escaped with:</label><input class="form-control" type="text" name="csv_escaped" value="&quot;" id="text_csv_escaped"></li><li class="list-group-item">
+<label for="text_csv_terminated" class="form-label">Lines terminated with:</label><input class="form-control" type="text" name="csv_terminated" value="AUTO" id="text_csv_terminated"></li><li class="list-group-item">
+<label for="text_csv_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="csv_null" value="NULL" id="text_csv_null"></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="csv_removeCRLF" value="something" id="checkbox_csv_removeCRLF"><label class="form-check-label" for="checkbox_csv_removeCRLF">Remove carriage return/line feed characters within columns</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="csv_columns" value="something" id="checkbox_csv_columns" checked="checked"><label class="form-check-label" for="checkbox_csv_columns">Put columns names in the first row</label></div></li><li class="list-group-item"><input type="hidden" name="csv_structure_or_data" value="data"></li></ul></div>
+</div><div id="excel_options" class="format_specific_options d-none">
+<div id="excel_general_opts"><ul class="list-group"><li class="list-group-item">
+<label for="text_excel_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="excel_null" value="NULL" id="text_excel_null"></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="excel_removeCRLF" value="something" id="checkbox_excel_removeCRLF"><label class="form-check-label" for="checkbox_excel_removeCRLF">Remove carriage return/line feed characters within columns</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="excel_columns" value="something" id="checkbox_excel_columns" checked="checked"><label class="form-check-label" for="checkbox_excel_columns">Put columns names in the first row</label></div></li><li class="list-group-item">
+<label for="select_excel_edition" class="form-label">Excel edition:</label><select class="form-select" name="excel_edition" id="select_excel_edition"><option value="win" selected="">Windows</option><option value="mac_excel2003">Excel 2003 / Macintosh</option><option value="mac_excel2008">Excel 2008 / Macintosh</option></select></li><li class="list-group-item"><input type="hidden" name="excel_structure_or_data" value="data"></li></ul></div>
+</div><div id="json_options" class="format_specific_options d-none">
+<div id="json_general_opts"><ul class="list-group"><li class="list-group-item"><input type="hidden" name="json_structure_or_data" value="data"></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="json_pretty_print" value="something" id="checkbox_json_pretty_print"><label class="form-check-label" for="checkbox_json_pretty_print">Output pretty-printed JSON (Use human-readable formatting)</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="json_unicode" value="something" id="checkbox_json_unicode" checked="checked"><label class="form-check-label" for="checkbox_json_unicode">Output unicode characters unescaped</label></div></li></ul></div>
+</div><div id="latex_options" class="format_specific_options d-none">
+<div id="latex_general_opts"><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="latex_caption" value="something" id="checkbox_latex_caption" checked="checked"><label class="form-check-label" for="checkbox_latex_caption">Include table caption</label></div></li></ul></div>
+
+<div id="latex_dump_what"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group"><li class="list-group-item"><div class="form-check"><input type="radio" name="latex_structure_or_data" class="form-check-input" value="structure" id="radio_latex_structure_or_data_structure"><label class="form-check-label" for="radio_latex_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="latex_structure_or_data" class="form-check-input" value="data" id="radio_latex_structure_or_data_data"><label class="form-check-label" for="radio_latex_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="latex_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_latex_structure_or_data_structure_and_data" checked=""><label class="form-check-label" for="radio_latex_structure_or_data_structure_and_data">structure and data</label></div></li></ul></div>
+
+<div id="latex_data"><h5 class="card-title mt-4 mb-2">Data dump options</h5><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="latex_columns" value="something" id="checkbox_latex_columns" checked="checked"><label class="form-check-label" for="checkbox_latex_columns">Put columns names in the first row:</label></div></li><li class="list-group-item">
+<label for="text_latex_data_caption" class="form-label">Table caption:</label><input class="form-control" type="text" name="latex_data_caption" value="Content of table @TABLE@" id="text_latex_data_caption"></li><li class="list-group-item">
+<label for="text_latex_data_continued_caption" class="form-label">Table caption (continued):</label><input class="form-control" type="text" name="latex_data_continued_caption" value="Content of table @TABLE@ (continued)" id="text_latex_data_continued_caption"></li><li class="list-group-item">
+<label for="text_latex_data_label" class="form-label">Label key:</label><input class="form-control" type="text" name="latex_data_label" value="tab:@TABLE@-data" id="text_latex_data_label"></li><li class="list-group-item">
+<label for="text_latex_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="latex_null" value="\textit{NULL}" id="text_latex_null"></li></ul></div>
+</div><div id="mediawiki_options" class="format_specific_options d-none">
+<div id="mediawiki_general_opts"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group">
+<li class="list-group-item"><div class="form-check"><input type="radio" name="mediawiki_structure_or_data" class="form-check-input" value="structure" id="radio_mediawiki_structure_or_data_structure"><label class="form-check-label" for="radio_mediawiki_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="mediawiki_structure_or_data" class="form-check-input" value="data" id="radio_mediawiki_structure_or_data_data" checked=""><label class="form-check-label" for="radio_mediawiki_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="mediawiki_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_mediawiki_structure_or_data_structure_and_data"><label class="form-check-label" for="radio_mediawiki_structure_or_data_structure_and_data">structure and data</label></div></li>
+<li class="list-group-item"><ul class="list-group" id="ul_structure_or_data">
+</ul></li>
+<li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="mediawiki_caption" value="something" id="checkbox_mediawiki_caption" checked="checked"><label class="form-check-label" for="checkbox_mediawiki_caption">Export table names</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="mediawiki_headers" value="something" id="checkbox_mediawiki_headers" checked="checked"><label class="form-check-label" for="checkbox_mediawiki_headers">Export table headers</label></div></li></ul></div>
+</div><div id="htmlword_options" class="format_specific_options d-none">
+<div id="htmlword_dump_what"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group"><li class="list-group-item"><div class="form-check"><input type="radio" name="htmlword_structure_or_data" class="form-check-input" value="structure" id="radio_htmlword_structure_or_data_structure"><label class="form-check-label" for="radio_htmlword_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="htmlword_structure_or_data" class="form-check-input" value="data" id="radio_htmlword_structure_or_data_data"><label class="form-check-label" for="radio_htmlword_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="htmlword_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_htmlword_structure_or_data_structure_and_data" checked=""><label class="form-check-label" for="radio_htmlword_structure_or_data_structure_and_data">structure and data</label></div></li></ul></div>
+
+<div id="htmlword_dump_what"><h5 class="card-title mt-4 mb-2">Data dump options</h5><ul class="list-group"><li class="list-group-item">
+<label for="text_htmlword_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="htmlword_null" value="NULL" id="text_htmlword_null"></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="htmlword_columns" value="something" id="checkbox_htmlword_columns"><label class="form-check-label" for="checkbox_htmlword_columns">Put columns names in the first row</label></div></li></ul></div>
+</div><div id="ods_options" class="format_specific_options d-none">
+<div id="ods_general_opts"><ul class="list-group"><li class="list-group-item">
+<label for="text_ods_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="ods_null" value="NULL" id="text_ods_null"></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="ods_columns" value="something" id="checkbox_ods_columns"><label class="form-check-label" for="checkbox_ods_columns">Put columns names in the first row</label></div></li><li class="list-group-item"><input type="hidden" name="ods_structure_or_data" value="data"></li></ul></div>
+</div><div id="odt_options" class="format_specific_options d-none">
+<div id="odt_general_opts"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group"><li class="list-group-item"><div class="form-check"><input type="radio" name="odt_structure_or_data" class="form-check-input" value="structure" id="radio_odt_structure_or_data_structure"><label class="form-check-label" for="radio_odt_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="odt_structure_or_data" class="form-check-input" value="data" id="radio_odt_structure_or_data_data"><label class="form-check-label" for="radio_odt_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="odt_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_odt_structure_or_data_structure_and_data" checked=""><label class="form-check-label" for="radio_odt_structure_or_data_structure_and_data">structure and data</label></div></li></ul></div>
+
+<div id="odt_data"><h5 class="card-title mt-4 mb-2">Data dump options</h5><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="odt_columns" value="something" id="checkbox_odt_columns" checked="checked"><label class="form-check-label" for="checkbox_odt_columns">Put columns names in the first row</label></div></li><li class="list-group-item">
+<label for="text_odt_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="odt_null" value="NULL" id="text_odt_null"></li></ul></div>
+</div><div id="pdf_options" class="format_specific_options d-none">
+<div id="pdf_general_opts"><ul class="list-group"><li class="list-group-item">
+<label for="text_pdf_report_title" class="form-label">Report title:</label><input class="form-control" type="text" name="pdf_report_title" value="" id="text_pdf_report_title"></li></ul></div>
+
+<div id="pdf_dump_what"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group"><li class="list-group-item"><div class="form-check"><input type="radio" name="pdf_structure_or_data" class="form-check-input" value="structure" id="radio_pdf_structure_or_data_structure"><label class="form-check-label" for="radio_pdf_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="pdf_structure_or_data" class="form-check-input" value="data" id="radio_pdf_structure_or_data_data" checked=""><label class="form-check-label" for="radio_pdf_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="pdf_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_pdf_structure_or_data_structure_and_data"><label class="form-check-label" for="radio_pdf_structure_or_data_structure_and_data">structure and data</label></div></li></ul></div>
+</div><div id="phparray_options" class="format_specific_options d-none">
+<div id="phparray_general_opts"><ul class="list-group"><li class="list-group-item"><input type="hidden" name="phparray_structure_or_data" value="data"></li></ul></div>
+<p class="card-text">This format has no options</p></div><div id="sql_options" class="format_specific_options d-none"><p class="card-text">This format has no options</p></div><div id="texytext_options" class="format_specific_options d-none">
+<div id="texytext_general_opts"><h5 class="card-title mt-4 mb-2">Dump table</h5><ul class="list-group"><li class="list-group-item"><div class="form-check"><input type="radio" name="texytext_structure_or_data" class="form-check-input" value="structure" id="radio_texytext_structure_or_data_structure"><label class="form-check-label" for="radio_texytext_structure_or_data_structure">structure</label></div><div class="form-check"><input type="radio" name="texytext_structure_or_data" class="form-check-input" value="data" id="radio_texytext_structure_or_data_data"><label class="form-check-label" for="radio_texytext_structure_or_data_data">data</label></div><div class="form-check"><input type="radio" name="texytext_structure_or_data" class="form-check-input" value="structure_and_data" id="radio_texytext_structure_or_data_structure_and_data" checked=""><label class="form-check-label" for="radio_texytext_structure_or_data_structure_and_data">structure and data</label></div></li></ul></div>
+
+<div id="texytext_data"><h5 class="card-title mt-4 mb-2">Data dump options</h5><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="texytext_columns" value="something" id="checkbox_texytext_columns"><label class="form-check-label" for="checkbox_texytext_columns">Put columns names in the first row</label></div></li><li class="list-group-item">
+<label for="text_texytext_null" class="form-label">Replace NULL with:</label><input class="form-control" type="text" name="texytext_null" value="NULL" id="text_texytext_null"></li></ul></div>
+</div><div id="xml_options" class="format_specific_options d-none">
+<div id="xml_general_opts"><ul class="list-group"><li class="list-group-item"><input type="hidden" name="xml_structure_or_data" value="data"></li></ul></div>
+
+<div id="xml_structure"><h5 class="card-title mt-4 mb-2">Object creation options (all are recommended)</h5><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_events" value="something" id="checkbox_xml_export_events" checked="checked"><label class="form-check-label" for="checkbox_xml_export_events">Events</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_functions" value="something" id="checkbox_xml_export_functions" checked="checked"><label class="form-check-label" for="checkbox_xml_export_functions">Functions</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_procedures" value="something" id="checkbox_xml_export_procedures" checked="checked"><label class="form-check-label" for="checkbox_xml_export_procedures">Procedures</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_tables" value="something" id="checkbox_xml_export_tables" checked="checked"><label class="form-check-label" for="checkbox_xml_export_tables">Tables</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_triggers" value="something" id="checkbox_xml_export_triggers" checked="checked"><label class="form-check-label" for="checkbox_xml_export_triggers">Triggers</label></div></li><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_views" value="something" id="checkbox_xml_export_views" checked="checked"><label class="form-check-label" for="checkbox_xml_export_views">Views</label></div></li></ul></div>
+
+<div id="xml_data"><h5 class="card-title mt-4 mb-2">Data dump options</h5><ul class="list-group"><li class="list-group-item">
+<div class="form-check form-switch">
+<input class="form-check-input" type="checkbox" role="switch" name="xml_export_contents" value="something" id="checkbox_xml_export_contents" checked="checked"><label class="form-check-label" for="checkbox_xml_export_contents">Export contents</label></div></li></ul></div>
+</div><div id="yaml_options" class="format_specific_options d-none">
+<div id="yaml_general_opts"><ul class="list-group"><li class="list-group-item"><input type="hidden" name="yaml_structure_or_data" value="data"></li></ul></div>
+<p class="card-text">This format has no options</p></div>
+      </div>
+    </div>
+
+    
+    <div id="submit">
+      <input id="buttonGo" class="btn btn-primary" type="submit" value="Export" data-exec-time-limit="600">
+    </div>
+  </form>
+</div>
+  </div>
+      <div id="selflink" class="d-print-none">
+      <a href="export.html" title="Open new phpMyAdmin window" target="_blank" rel="noopener noreferrer">
+                  <img src="themes/dot.gif" title="Open new phpMyAdmin window" alt="Open new phpMyAdmin window" class="icon ic_window-new">
+              </a>
+    </div>
+  
+  <div class="clearfloat d-print-none" id="pma_errors">
+    
+  </div>
+
+  
+
+
+
+  
+  
+  
+
+<div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><a class="pv-demo-badge" href="../">Static demo · Vellum for phpMyAdmin 0.1.1</a>
+<div class="pv-demo-note" role="status"></div>
+<script type="module" src="themes/vellum/js/vellum-pma.js"></script>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

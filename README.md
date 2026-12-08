@@ -1,8 +1,10 @@
 # Vellum theme for phpMyAdmin
 
-A phpMyAdmin 5.2 theme with the Material "paper" look of [Vellum](https://vellum-a48496.gitlab.io/): app bar and
+A phpMyAdmin 5.2 theme with the Material "paper" look of [Vellum](https://github.com/lp177/vellum): app bar and
 tabs, paper cards, underlined fields, paper checkboxes, radios and switches, monochrome icons that follow the text
 color, and a dark scheme by default, with light and auto (the system's choice).
+
+**Demo, screenshots and download: https://lp177.github.io/pma-vellum/**
 
 It has two parts:
 
@@ -29,7 +31,8 @@ so that every upstream rule follows the light, dark and custom Vellum themes.
 
 ## Install
 
-1. Copy `dist/vellum/` to phpMyAdmin's `themes/vellum/` (official Docker image: `/var/www/html/themes/vellum`).
+1. Copy `dist/vellum/` (or the folder of [vellum.zip](https://lp177.github.io/pma-vellum/vellum.zip)) to phpMyAdmin's
+   `themes/vellum/` (official Docker image: `/var/www/html/themes/vellum`).
 2. Optional, the enhancer: copy `enhancer/config.header.inc.php` to phpMyAdmin's root folder
    (Docker image: `/var/www/html/config.header.inc.php`).
 3. Select "Vellum" on the home page, or set `$cfg['ThemeDefault'] = 'vellum';`.
@@ -53,6 +56,19 @@ preview/preview.sh down
 ```
 
 The preview mounts `dist/vellum/` and the enhancer: rebuild and reload the page.
+
+## Demo site
+
+`docs/` is the GitHub Pages site (Settings → Pages → deploy from the branch `main`, folder `/docs`): a landing page on
+Vellum, and `docs/demo/`, pages of the preview frozen without phpMyAdmin's scripts, with the theme and the enhancer.
+The links between the demo pages work; the other links and the forms show a note. To regenerate it after a change:
+
+```sh
+npm run build
+preview/preview.sh up && npm run demo                           # pages, screenshots, docs/vellum.zip
+PMA_AUTH=cookie preview/preview.sh up && npm run demo -- login  # the login page
+preview/preview.sh down
+```
 
 ## Known limits
 

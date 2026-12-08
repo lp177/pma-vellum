@@ -1,0 +1,62 @@
+/* Landing page of Vellum for phpMyAdmin, on Vellum. */
+body { margin: 0; }
+.v-app a:not(.v-button, .shot) { color: var(--v-primary); }
+code { font-family: var(--v-font-mono); font-size: 0.92em; }
+:not(pre) > code { padding: 1px 4px; border-radius: 2px; background: var(--v-hover); }
+
+.site-bar { position: sticky; top: 0; padding: 0 8px 0 16px; }
+.site-bar__link { --_fg: var(--v-on-toolbar); }
+
+main, .site-footer { max-width: 1120px; margin: 0 auto; padding: var(--v-space-6) var(--v-space-4); }
+section + section { margin-top: 56px; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--v-space-6); align-items: center; }
+@media (max-width: 860px) { .hero { grid-template-columns: minmax(0, 1fr); } }
+.hero h1 { margin-bottom: var(--v-space-4); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--v-space-2); margin: var(--v-space-5) 0 var(--v-space-3); }
+.hero .v-caption { color: var(--v-text-2); }
+
+.shot {
+  display: block; overflow: hidden; border-radius: var(--v-radius-surface); box-shadow: var(--v-elevation-2);
+  transition: box-shadow var(--v-dur-medium) var(--v-ease-standard);
+}
+.shot:hover, .shot:focus-visible { box-shadow: var(--v-elevation-4); }
+.shot:focus-visible { outline: 2px solid var(--v-focus); outline-offset: 3px; }
+.shot img { display: block; width: 100%; height: auto; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--v-space-5); }
+.shots figure { margin: 0; }
+.shots figcaption { margin-top: var(--v-space-2); font: var(--v-font-caption); color: var(--v-text-2); }
+.shots__phone .shot { width: min(100%, 200px); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--v-space-4); }
+.cards h3 { margin-bottom: var(--v-space-2); }
+.cards .v-chip { margin: 0 4px 4px 0; }
+
+.steps { padding-inline-start: 1.25em; }
+.steps li + li { margin-top: var(--v-space-5); }
+.code { position: relative; margin: var(--v-space-2) 0; }
+.code pre {
+  margin: 0; padding: 10px 56px 10px 16px; overflow-x: auto;
+  border-radius: var(--v-radius-surface); background: var(--v-surface); box-shadow: var(--v-elevation-1);
+  line-height: 20px;
+}
+.copy { position: absolute; inset-block-start: 0; inset-inline-end: 0; }
+.copy__button { --v-icon-button-size: 40px; color: var(--v-text-2); }
+.copy__button[data-copied] { color: var(--v-success); }
+.copy__button[data-failed] { color: var(--v-error); }
+.copy__tip {
+  position: absolute; inset-block-end: calc(100% + 4px); inset-inline-end: 0;
+  padding: 4px 8px; border-radius: 2px; background: var(--v-inverse); color: var(--v-on-inverse);
+  font: var(--v-font-caption); white-space: nowrap; pointer-events: none;
+  opacity: 0; transition: opacity var(--v-dur-fast) var(--v-ease-standard);
+}
+.copy__tip:not(:empty) { opacity: 1; }
+.v-notice { margin-top: var(--v-space-5); }
+.v-notice p { margin: 0; }
+
+.site-footer { padding-top: var(--v-space-5); border-top: 1px solid var(--v-divider); color: var(--v-text-2); }
+
+@media (prefers-reduced-motion: reduce) {
+  .shot, .copy__tip { transition: none; }
+}
+@media (max-width: 480px) { .site-bar__link { display: none; } }
