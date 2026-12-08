@@ -1,6 +1,6 @@
 /* Landing page of Vellum for phpMyAdmin, on Vellum. */
 body { margin: 0; }
-.v-app a:not(.v-button, .shot) { color: var(--v-primary); }
+.v-app a:not(.v-button, .shot) { color: var(--v-primary-fg); }
 code { font-family: var(--v-font-mono); font-size: 0.92em; }
 :not(pre) > code { padding: 1px 4px; border-radius: 2px; background: var(--v-hover); }
 

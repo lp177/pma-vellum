@@ -1444,11 +1444,11 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
           </li>
                   
                   
-              <li class="nav-item">
+              <li class="nav-item dropdown" style=""><a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-demo-off=""><img alt="" title="" src="themes/dot.gif" class="icon ic_b_more">More</a><ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown"><li class="dropdown-item">
             <a class="nav-link text-nowrap disableAjax" href="operations.html">
               <img src="themes/dot.gif" title="Operations" alt="Operations" class="icon ic_b_tblops">&nbsp;Operations
                           </a>
-          </li><li class="nav-item dropdown" style=""><a href="#" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-demo-off=""><img alt="" title="" src="themes/dot.gif" class="icon ic_b_more">More</a><ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown"><li class="dropdown-item">
+          </li><li class="dropdown-item">
             <a class="nav-link text-nowrap disableAjax" href="#" data-demo-off="">
               <img src="themes/dot.gif" title="Triggers" alt="Triggers" class="icon ic_b_triggers">&nbsp;Triggers
                           </a>
@@ -2134,7 +2134,7 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
     
 <div class="result_query">
 <div class="alert alert-success" role="alert">
-  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_success"> Showing rows 0 - 24 (80 total, Query took 0.0001 seconds.)
+  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_success"> Showing rows 0 - 24 (80 total, Query took 0.0008 seconds.)
 </div>
 <div class="sqlOuter"><code class="sql" dir="ltr"><pre style="display: none;">SELECT * FROM `products`
 </pre><div class="sql-highlight cm-s-default"><span class="cm-keyword"><a target="_blank" class="cm-sql-doc" href="https://dev.mysql.com/doc/refman/8.0/en/select.html" rel="noopener noreferrer">SELECT</a></span> <span class="cm-operator">*</span> <span class="cm-keyword">FROM</span> <span class="cm-variable-2">`products`</span>
@@ -2185,8 +2185,8 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
                   <td>
             <form action="#" method="post" data-demo-off="">
               <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `products`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="session_max_rows" value="all"><input type="hidden" name="pos" value="0">
-              <input type="checkbox" name="navig" id="showAll_1508913421" class="showAllRows" value="all">
-              <label for="showAll_1508913421">Show all</label>
+              <input type="checkbox" name="navig" id="showAll_1510908377" class="showAllRows" value="all">
+              <label for="showAll_1510908377">Show all</label>
             </form>
           </td>
           <td><div class="navigation_separator">|</div></td>
@@ -2220,7 +2220,7 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
         <td class="navigation_separator"></td>
         <td class="largescreenonly">
           <span>Filter rows:</span>
-          <input type="text" class="filter_rows" placeholder="Search this table" data-for="1508913421">
+          <input type="text" class="filter_rows" placeholder="Search this table" data-for="1510908377">
         </td>
         <td class="largescreenonly">
                       <form action="#" method="post" class="d-print-none" data-demo-off="">
@@ -2246,7 +2246,7 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
   <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products">
 </div>
 
-          <input class="table_create_time" type="hidden" value="2026-12-08 14:57:39">
+          <input class="table_create_time" type="hidden" value="2026-12-08 15:35:08">
   
   <form method="post" action="#" name="displayOptionsForm" class="ajax d-print-none" data-demo-off="">
     <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products"><input type="hidden" name="sql_query" value="SELECT * FROM `products`"><input type="hidden" name="goto" value=""><input type="hidden" name="display_options_form" value="1">
@@ -2260,41 +2260,41 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
       <fieldset class="pma-fieldset">
         <div class="formelement">
           <div>
-            <input type="radio" name="pftext" id="partialFulltextRadioP1508913421" value="P" checked="">
-            <label for="partialFulltextRadioP1508913421">Partial texts</label>
+            <input type="radio" name="pftext" id="partialFulltextRadioP1510908377" value="P" checked="">
+            <label for="partialFulltextRadioP1510908377">Partial texts</label>
           </div>
           <div>
-            <input type="radio" name="pftext" id="partialFulltextRadioF1508913421" value="F">
-            <label for="partialFulltextRadioF1508913421">Full texts</label>
+            <input type="radio" name="pftext" id="partialFulltextRadioF1510908377" value="F">
+            <label for="partialFulltextRadioF1510908377">Full texts</label>
           </div>
         </div>
 
         
         <div class="formelement">
-          <input type="checkbox" name="display_binary" id="display_binary_1508913421" checked="">
-          <label for="display_binary_1508913421">Show binary contents</label>
+          <input type="checkbox" name="display_binary" id="display_binary_1510908377" checked="">
+          <label for="display_binary_1510908377">Show binary contents</label>
 
-          <input type="checkbox" name="display_blob" id="display_blob_1508913421">
-          <label for="display_blob_1508913421">Show BLOB contents</label>
+          <input type="checkbox" name="display_blob" id="display_blob_1510908377">
+          <label for="display_blob_1510908377">Show BLOB contents</label>
         </div>
 
                 <div class="formelement">
-          <input type="checkbox" name="hide_transformation" id="hide_transformation_1508913421">
-          <label for="hide_transformation_1508913421">Hide browser transformation</label>
+          <input type="checkbox" name="hide_transformation" id="hide_transformation_1510908377">
+          <label for="hide_transformation_1510908377">Hide browser transformation</label>
         </div>
 
         <div class="formelement">
                       <div>
-              <input type="radio" name="geoOption" id="geoOptionRadioGeom1508913421" value="GEOM" checked="">
-              <label for="geoOptionRadioGeom1508913421">Geometry</label>
+              <input type="radio" name="geoOption" id="geoOptionRadioGeom1510908377" value="GEOM" checked="">
+              <label for="geoOptionRadioGeom1510908377">Geometry</label>
             </div>
                     <div>
-            <input type="radio" name="geoOption" id="geoOptionRadioWkt1508913421" value="WKT">
-            <label for="geoOptionRadioWkt1508913421">Well Known Text</label>
+            <input type="radio" name="geoOption" id="geoOptionRadioWkt1510908377" value="WKT">
+            <label for="geoOptionRadioWkt1510908377">Well Known Text</label>
           </div>
           <div>
-            <input type="radio" name="geoOption" id="geoOptionRadioWkb1508913421" value="WKB">
-            <label for="geoOptionRadioWkb1508913421">Well Known Binary</label>
+            <input type="radio" name="geoOption" id="geoOptionRadioWkb1510908377" value="WKB">
+            <label for="geoOptionRadioWkb1510908377">Well Known Binary</label>
           </div>
         </div>
         <div class="clearfloat"></div>
@@ -2306,15 +2306,15 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
         </div>
       </form>
 
-  <form method="post" name="resultsForm" id="resultsForm_1508913421" class="ajax" action="#" data-demo-off="">
+  <form method="post" name="resultsForm" id="resultsForm_1510908377" class="ajax" action="#" data-demo-off="">
     <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products">
     <input type="hidden" name="goto" value="index.php?route=/sql">
 
   <div class="table-responsive-md">
-    <div style="position: relative;" class="data"><div class="cRsz" style="height: 761.484px;"><div class="colborder" style="left: 278.469px;"></div><div class="colborder" style="left: 365.609px;"></div><div class="colborder" style="left: 570.687px;"></div><div class="colborder" style="left: 651.156px;"></div><div class="colborder" style="left: 708.094px;"></div><div class="colborder" style="left: 766.922px;"></div><div class="colborder" style="left: 829.547px;"></div><div class="colborder" style="left: 1179.61px;"></div></div><table class="table table-striped table-hover table-sm table_results ajax w-auto pma_table" data-uniqueid="1508913421">
+    <div style="position: relative;" class="data"><div class="cRsz" style="height: 761.25px;"><div class="colborder" style="left: 278.969px;"></div><div class="colborder" style="left: 366.109px;"></div><div class="colborder" style="left: 571.687px;"></div><div class="colborder" style="left: 652.156px;"></div><div class="colborder" style="left: 709.094px;"></div><div class="colborder" style="left: 767.922px;"></div><div class="colborder" style="left: 830.547px;"></div><div class="colborder" style="left: 1181.78px;"></div></div><table class="table table-striped table-hover table-sm table_results ajax w-auto pma_table" data-uniqueid="1510908377">
 
       <thead><tr>
-<th class="column_action position-sticky d-print-none" colspan="4"><span><a href="#" data-demo-off=""><img class="fulltext" src="./themes/vellum/img/s_fulltext.png" alt="Full texts" title="Full texts"></a></span><div class="cDrop"><div class="coldrop" style="left: 208.859px; top: 0px;"></div></div><div class="cList" style="display: none;"><div class="lDiv"><div><input type="checkbox" checked="checked">
+<th class="column_action position-sticky d-print-none" colspan="4"><span><a href="#" data-demo-off=""><img class="fulltext" src="./themes/vellum/img/s_fulltext.png" alt="Full texts" title="Full texts"></a></span><div class="cDrop"><div class="coldrop" style="left: 209.359px; top: 0px;"></div></div><div class="cList" style="display: none;"><div class="lDiv"><div><input type="checkbox" checked="checked">
           id
 
         
@@ -2348,43 +2348,43 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
         
   </div></div><div class="showAllColBtn">Show all</div></div></th>
         <th class="draggable position-sticky text-end column_heading marker pointer" data-column="id"><span>
-          <a href="#" class="sortlink" data-demo-off="">id<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60id%60+ASC+&amp;sql_signature=cdc45d0893bc14e91b21b6fe837635744232b2a02341ee8e414d2f049304b4b6&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60id%60+ASC+&amp;sql_signature=cdc45d0893bc14e91b21b6fe837635744232b2a02341ee8e414d2f049304b4b6&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">id<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60id%60+ASC+&amp;sql_signature=7e1b5f6ebeda1b564e69b57bcba009eb7606aaf5947ed8c887c88bcd6dbc6293&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60id%60+ASC+&amp;sql_signature=7e1b5f6ebeda1b564e69b57bcba009eb7606aaf5947ed8c887c88bcd6dbc6293&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky column_heading marker pointer" data-column="sku"><span>
-          <a href="#" class="sortlink" data-demo-off="">sku<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60sku%60+ASC+&amp;sql_signature=db5edc5675d97c7b2a580b7c719490448f8892efc2d566569499617c746a5554&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60sku%60+ASC+&amp;sql_signature=db5edc5675d97c7b2a580b7c719490448f8892efc2d566569499617c746a5554&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">sku<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60sku%60+ASC+&amp;sql_signature=c6195d6c012cbd4c7f35ff3bd6a3e8f5520c2a4bc0c9e1cbc0d374d92bfca735&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60sku%60+ASC+&amp;sql_signature=c6195d6c012cbd4c7f35ff3bd6a3e8f5520c2a4bc0c9e1cbc0d374d92bfca735&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky column_heading marker pointer" data-column="name"><span>
-          <a href="#" class="sortlink" data-demo-off="">name<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60name%60+ASC+&amp;sql_signature=7c79b33d4f512d1f1b0a6199a045c88e4cd31ee8fcc198038988abd47fbc334d&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60name%60+ASC+&amp;sql_signature=7c79b33d4f512d1f1b0a6199a045c88e4cd31ee8fcc198038988abd47fbc334d&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">name<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60name%60+ASC+&amp;sql_signature=5f63517d175158856ba6c76845d1bc2b471017f80fe55bb293af6629ba04cbe2&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60name%60+ASC+&amp;sql_signature=5f63517d175158856ba6c76845d1bc2b471017f80fe55bb293af6629ba04cbe2&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky column_heading marker pointer" data-column="platform"><span>
-          <a href="#" class="sortlink" data-demo-off="">platform<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60platform%60+ASC+&amp;sql_signature=4b354ba3bbbb4435a5cdad9dc7dad77199f28dd7d0bd5907c45ad327116a4496&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60platform%60+ASC+&amp;sql_signature=4b354ba3bbbb4435a5cdad9dc7dad77199f28dd7d0bd5907c45ad327116a4496&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">platform<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60platform%60+ASC+&amp;sql_signature=8bea3d39914ac46926f2dbf68ae34f2f86ea90203336d9043b25ac879df1304a&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60platform%60+ASC+&amp;sql_signature=8bea3d39914ac46926f2dbf68ae34f2f86ea90203336d9043b25ac879df1304a&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky text-end column_heading marker pointer" data-column="price"><span>
-          <a href="#" class="sortlink" data-demo-off="">price<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60price%60+ASC+&amp;sql_signature=11e7d71b226c1e7eeab5f524890948f970694766e58bb237125f2c5869249b04&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60price%60+ASC+&amp;sql_signature=11e7d71b226c1e7eeab5f524890948f970694766e58bb237125f2c5869249b04&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">price<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60price%60+ASC+&amp;sql_signature=69457a4abc4070989d768f1f0626c7cb4548fdcc68a412956252758d56e1a388&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60price%60+ASC+&amp;sql_signature=69457a4abc4070989d768f1f0626c7cb4548fdcc68a412956252758d56e1a388&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky text-end column_heading marker pointer" data-column="stock"><span>
-          <a href="#" class="sortlink" data-demo-off="">stock<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60stock%60+ASC+&amp;sql_signature=78a4c4a49364903ebf7e03ee9d4a43d7b71b1495cacdc63af9a8e88bb37bcd2e&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60stock%60+ASC+&amp;sql_signature=78a4c4a49364903ebf7e03ee9d4a43d7b71b1495cacdc63af9a8e88bb37bcd2e&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">stock<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60stock%60+ASC+&amp;sql_signature=30210ddceb508ae9c014e073d5be13f10c4586c3397b0e532cd712d80e02cc73&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60stock%60+ASC+&amp;sql_signature=30210ddceb508ae9c014e073d5be13f10c4586c3397b0e532cd712d80e02cc73&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky text-end column_heading marker pointer" data-column="active"><span>
-          <a href="#" class="sortlink" data-demo-off="">active<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60active%60+ASC+&amp;sql_signature=a559261c51b5392537156e023f3d736e65fd727ea26b3867924abe4829d6393c&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60active%60+ASC+&amp;sql_signature=a559261c51b5392537156e023f3d736e65fd727ea26b3867924abe4829d6393c&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">active<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60active%60+ASC+&amp;sql_signature=4676286779ec80b59e2c00ca305bc5267544510ad107833407a80455a20752c6&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60active%60+ASC+&amp;sql_signature=4676286779ec80b59e2c00ca305bc5267544510ad107833407a80455a20752c6&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
   <th class="draggable position-sticky column_heading marker pointer" data-column="description"><span>
-          <a href="#" class="sortlink" data-demo-off="">description<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60description%60+ASC+&amp;sql_signature=780a24bd18b1b14081ad4c233aa10bc7422bf7e1d6025f0a81ba707b50575f22&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=a4e86837e8d2d6da86195b952adbe496bea74ab60b4f7949fe332389e94e263a&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
-<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60description%60+ASC+&amp;sql_signature=780a24bd18b1b14081ad4c233aa10bc7422bf7e1d6025f0a81ba707b50575f22&amp;session_max_rows=25&amp;is_browse_distinct=0">
+          <a href="#" class="sortlink" data-demo-off="">description<input type="hidden" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60description%60+ASC+&amp;sql_signature=fe9ad036412d40304df0c86622b83a42cbd1085246ea26453167f949769b92f2&amp;session_max_rows=25&amp;is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60&amp;sql_signature=5d692a03b4a6e7ee75830ad1277a89c883b316defe26b8fad1f0820c93cf8ede&amp;session_max_rows=25&amp;is_browse_distinct=0&amp;discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&amp;db=shop&amp;table=products&amp;sql_query=SELECT+%2A+FROM+%60products%60+%0AORDER+BY+%60products%60.%60description%60+ASC+&amp;sql_signature=fe9ad036412d40304df0c86622b83a42cbd1085246ea26453167f949769b92f2&amp;session_max_rows=25&amp;is_browse_distinct=0">
         
   </span></th>
 
@@ -3264,8 +3264,8 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
 
     <div class="d-print-none">
       <img class="selectallarrow" src="./themes/vellum/img/arrow_ltr.png" width="38" height="22" alt="With selected:">
-      <input type="checkbox" id="resultsForm_1508913421_checkall" class="checkall_box" title="Check all">
-      <label for="resultsForm_1508913421_checkall">Check all</label>
+      <input type="checkbox" id="resultsForm_1510908377_checkall" class="checkall_box" title="Check all">
+      <label for="resultsForm_1510908377_checkall">Check all</label>
       <em class="with-selected">With selected:</em>
 
       <button class="btn btn-link mult_submit" type="submit" name="submit_mult" value="edit" title="Edit">
@@ -3334,8 +3334,8 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
                   <td>
             <form action="#" method="post" data-demo-off="">
               <input type="hidden" name="db" value="shop"><input type="hidden" name="table" value="products"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `products`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="session_max_rows" value="all"><input type="hidden" name="pos" value="0">
-              <input type="checkbox" name="navig" id="showAll_1508913421" class="showAllRows" value="all">
-              <label for="showAll_1508913421">Show all</label>
+              <input type="checkbox" name="navig" id="showAll_1510908377" class="showAllRows" value="all">
+              <label for="showAll_1510908377">Show all</label>
             </form>
           </td>
           <td><div class="navigation_separator">|</div></td>
@@ -3369,7 +3369,7 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
         <td class="navigation_separator"></td>
         <td class="largescreenonly">
           <span>Filter rows:</span>
-          <input type="text" class="filter_rows" placeholder="Search this table" data-for="1508913421">
+          <input type="text" class="filter_rows" placeholder="Search this table" data-for="1510908377">
         </td>
         <td class="largescreenonly">
                       <form action="#" method="post" class="d-print-none" data-demo-off="">
@@ -3444,7 +3444,7 @@ if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
   
   
 
-<div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><a class="pv-demo-badge" href="../">Static demo · Vellum for phpMyAdmin 0.1.3</a>
+<div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div><a class="pv-demo-badge" href="../">Static demo · Vellum for phpMyAdmin 0.1.4</a>
 <div class="pv-demo-note" role="status"></div>
 <script type="module" src="themes/vellum/js/vellum-pma.js"></script>
 <script type="module" src="demo.js"></script>

@@ -8,6 +8,9 @@ $v-inks: (primary: --pv-ink-primary, secondary: --v-text-2, success: --pv-ink-su
   --pv-surface-3: color-mix(in srgb, var(--v-text) 9%, var(--v-surface));
   --pv-stripe: color-mix(in srgb, var(--v-text) 2.5%, transparent);
   --pv-toolbar-2: color-mix(in srgb, var(--v-toolbar) 88%, black);
+  @each $role in (primary, secondary, success, info, warning, error) {
+    --pv-ink-#{$role}: var(--v-#{$role}-fg);
+  }
   --pv-ink-primary-strong: color-mix(in oklab, var(--pv-ink-primary) 75%, var(--v-text));
 
   --bs-body-bg: var(--v-bg);
