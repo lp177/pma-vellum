@@ -1,0 +1,258 @@
+// ---------------------------------------------------------------- result pager bar
+.navigation {
+  margin: var(--v-space-3) 0;
+  border-radius: var(--v-radius-surface);
+  background: var(--v-surface);
+  box-shadow: var(--v-elevation-1);
+
+  td {
+    padding: 4px 2px;
+  }
+
+  input[type=submit], .btn-link, .btn {
+    --_bg: transparent;
+    --_fg: var(--v-text);
+    min-width: 0;
+    margin: 0;
+    padding: 8px 12px;
+    border-radius: var(--v-radius-button);
+    background: transparent;
+    color: var(--v-text);
+    box-shadow: none;
+    text-transform: none;
+    font-weight: 500;
+
+    &:hover, &.edit_mode_active {
+      background: var(--v-hover);
+      color: var(--v-text);
+    }
+  }
+
+  select {
+    margin: 0 8px;
+  }
+}
+
+.navigation_separator {
+  color: var(--v-divider);
+  text-shadow: none;
+}
+
+// ---------------------------------------------------------------- SQL editor and highlighted SQL (CodeMirror 5)
+:root, [data-theme] {
+  --pv-sql-keyword: var(--v-primary);
+  --pv-sql-builtin: var(--v-secondary);
+  --pv-sql-string: color-mix(in srgb, var(--v-success) 80%, var(--v-text));
+  --pv-sql-number: color-mix(in srgb, var(--v-warning) 85%, var(--v-text));
+  --pv-sql-identifier: color-mix(in srgb, var(--v-info) 80%, var(--v-text));
+  --pv-sql-comment: var(--v-text-2);
+}
+
+.CodeMirror {
+  border: 1px solid var(--v-divider);
+  border-radius: var(--v-radius-surface);
+  background: var(--v-surface);
+  color: var(--v-text);
+  font-family: var(--v-font-mono);
+  font-size: 13px;
+}
+
+.CodeMirror-focused {
+  border-color: var(--v-primary);
+  box-shadow: inset 0 0 0 1px var(--v-primary);
+}
+
+.CodeMirror-gutters {
+  border-right: 1px solid var(--v-divider);
+  background: var(--pv-surface-2);
+}
+
+.CodeMirror-linenumber {
+  color: var(--v-text-2);
+}
+
+.CodeMirror-cursor {
+  border-left-color: var(--v-text);
+}
+
+.CodeMirror-selected,
+.CodeMirror-focused .CodeMirror-selected {
+  background: color-mix(in srgb, var(--v-primary) 25%, transparent);
+}
+
+.CodeMirror-hints {
+  background: var(--v-surface-raised);
+  border: 0;
+  border-radius: var(--v-radius-surface);
+  box-shadow: var(--v-elevation-2);
+  font-family: var(--v-font-mono);
+}
+
+.CodeMirror-hint {
+  color: var(--v-text);
+}
+
+li.CodeMirror-hint-active {
+  background: var(--v-primary);
+  color: var(--v-on-primary);
+}
+
+.cm-s-default, .CodeMirror {
+  .cm-keyword { color: var(--pv-sql-keyword); font-weight: 500; }
+  .cm-builtin, .cm-type, .cm-atom { color: var(--pv-sql-builtin); }
+  .cm-string, .cm-string-2 { color: var(--pv-sql-string); }
+  .cm-number { color: var(--pv-sql-number); }
+  .cm-variable-2, .cm-variable-3, .cm-variable, .cm-def { color: var(--pv-sql-identifier); }
+  .cm-comment { color: var(--pv-sql-comment); font-style: italic; }
+  .cm-operator, .cm-punctuation, .cm-bracket { color: var(--v-text); }
+}
+
+.cm-sql-doc {
+  color: inherit;
+  border-bottom-color: color-mix(in srgb, currentColor 50%, transparent);
+}
+
+// ---------------------------------------------------------------- jQuery UI (dialogs, date picker, menus)
+body .ui-widget {
+  font-family: var(--v-font);
+  font-size: 14px;
+}
+
+body .ui-widget-content {
+  border-color: var(--v-divider);
+  background: var(--v-surface);
+  color: var(--v-text);
+}
+
+body .ui-widget-header {
+  border: 0;
+  background: transparent;
+  color: var(--v-heading);
+}
+
+body .ui-dialog {
+  padding: 0;
+  border: 0;
+  border-radius: var(--v-radius-surface);
+  background: var(--v-surface);
+  box-shadow: var(--v-elevation-6);
+
+  .ui-dialog-titlebar {
+    padding: var(--v-space-4) var(--v-space-5) var(--v-space-2);
+    font: var(--v-font-title);
+  }
+
+  .ui-dialog-buttonpane {
+    border-top: 0;
+    background: transparent;
+  }
+}
+
+body .ui-state-default,
+body .ui-widget-content .ui-state-default {
+  border: 0;
+  background: transparent;
+  color: var(--v-text);
+}
+
+body .ui-state-hover,
+body .ui-widget-content .ui-state-hover,
+body .ui-state-focus {
+  border: 0;
+  background: var(--v-hover);
+  color: var(--v-text);
+}
+
+body .ui-state-active,
+body .ui-widget-content .ui-state-active {
+  border: 0;
+  background: var(--v-primary);
+  color: var(--v-on-primary);
+}
+
+body .ui-state-highlight,
+body .ui-widget-content .ui-state-highlight {
+  border: 0;
+  background: var(--v-selected);
+  color: var(--v-primary);
+}
+
+body .ui-widget-overlay {
+  background: rgb(var(--v-shadow-rgb));
+  opacity: var(--v-scrim-alpha);
+}
+
+body .ui-datepicker {
+  padding: var(--v-space-2);
+  border: 0;
+  box-shadow: var(--v-elevation-4);
+}
+
+body .ui-menu, body .ui-autocomplete {
+  border: 0;
+  border-radius: var(--v-radius-surface);
+  background: var(--v-surface-raised);
+  box-shadow: var(--v-elevation-2);
+}
+
+// ---------------------------------------------------------------- tooltips
+.tooltip {
+  --bs-tooltip-bg: var(--v-inverse);
+  --bs-tooltip-color: var(--v-on-inverse);
+  --bs-tooltip-border-radius: var(--v-radius-surface);
+}
+
+body .ui-tooltip {
+  border: 0;
+  border-radius: var(--v-radius-surface);
+  background: var(--v-inverse);
+  color: var(--v-on-inverse);
+  box-shadow: var(--v-elevation-2);
+  font: var(--v-font-caption);
+}
+
+// ---------------------------------------------------------------- enhancer (enhancer/vellum-pma.js)
+.pv-ripple-host {
+  position: fixed;
+  z-index: 2000;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#topmenu .nav-link, .nav-tabs .nav-link, .dropdown-item, .list-group-item-action, .page-link,
+#navipanellinks a, .pma_quick_warp .drop_button, #pma_console .toolbar .button, #pma_console .switch_button {
+  position: relative;
+  overflow: hidden;
+}
+
+.pv-scheme {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -5px 4px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--v-on-toolbar);
+  cursor: pointer;
+  overflow: hidden;
+
+  &:hover {
+    background: color-mix(in srgb, var(--v-on-toolbar) 12%, transparent);
+  }
+
+  svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+}
+
+@media (min-width: 768px) {
+  .table th.position-sticky {
+    top: var(--pv-menubar-h, 84px);
+  }
+}

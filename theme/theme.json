@@ -1,0 +1,8 @@
+{
+    "name": "Vellum",
+    "version": "0.1.0",
+    "description": "Material paper look based on Vellum: dark by default, light and auto, elevation, tinted icons",
+    "author": "lp177",
+    "url": "https://vellum-a48496.gitlab.io/",
+    "supports": ["5.2"]
+}

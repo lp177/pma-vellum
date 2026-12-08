@@ -1,0 +1,63 @@
+# Vellum theme for phpMyAdmin
+
+A phpMyAdmin 5.2 theme with the Material "paper" look of [Vellum](https://vellum-a48496.gitlab.io/): app bar and
+tabs, paper cards, underlined fields, paper checkboxes, radios and switches, monochrome icons that follow the text
+color, and a dark scheme by default, with light and auto (the system's choice).
+
+It has two parts:
+
+- **The theme** (`dist/vellum/`): CSS only, like any phpMyAdmin theme. It works alone.
+- **The enhancer** (optional, `enhancer/config.header.inc.php`): a phpMyAdmin custom header that loads
+  `themes/vellum/js/vellum-pma.js`. It adds the ink ripples (pointer and keyboard), a dark/light/auto switch in the
+  app bar (kept in the browser's localStorage) and keeps sticky table headers under the app bar. It does nothing
+  when another theme is selected.
+
+phpMyAdmin themes cannot change the HTML templates: the theme restyles phpMyAdmin's own markup.
+
+## Build
+
+```sh
+npm ci
+npm run build                       # → dist/vellum/, dark by default
+DEFAULT_SCHEME=auto npm run build   # follows the system's choice by default
+```
+
+`theme/scss/` holds the sources: `bootstrap.scss` (Bootstrap 5.3.8, the version phpMyAdmin 5.2.3 uses),
+`pma.scss` (the upstream phpMyAdmin 5.2.3 "bootstrap" theme, unchanged, in `upstream/`) and `vellum.scss` (Vellum
+tokens and the Vellum look). `scripts/recolor.mjs` replaces the upstream rules' literal colors with Vellum tokens,
+so that every upstream rule follows the light, dark and custom Vellum themes.
+
+## Install
+
+1. Copy `dist/vellum/` to phpMyAdmin's `themes/vellum/` (official Docker image: `/var/www/html/themes/vellum`).
+2. Optional, the enhancer: copy `enhancer/config.header.inc.php` to phpMyAdmin's root folder
+   (Docker image: `/var/www/html/config.header.inc.php`).
+3. Select "Vellum" on the home page, or set `$cfg['ThemeDefault'] = 'vellum';`.
+
+`theme.json` declares `"supports": ["5.2"]`: phpMyAdmin lists a theme only for the versions it declares, and stops
+with an error when `ThemeDefault` names a theme it does not list. Pin the image to `phpmyadmin:5.2`, not `latest`.
+
+To move the users who already chose another theme: `$cfg['ThemePerServer'] = true;` renames the theme cookie
+(`pma_theme-<server>`), so every browser forgets its old choice once; with a phpMyAdmin configuration storage, also
+remove `ThemeDefault` from the users' preferences (`pma__userconfig.config_data`).
+
+## Preview
+
+```sh
+npm run build
+preview/preview.sh up          # phpMyAdmin 5.2.3 + MariaDB with sample data, http://127.0.0.1:8099/
+node preview/shot.mjs          # screenshots in preview/shots/ (--dark, --mobile, --press=selector, --click=selector)
+PMA_AUTH=cookie preview/preview.sh up   # the login page; root password in preview/.db-password
+USER_CONFIG=path/config.user.inc.php preview/preview.sh up   # another phpMyAdmin config
+preview/preview.sh down
+```
+
+The preview mounts `dist/vellum/` and the enhancer: rebuild and reload the page.
+
+## Known limits
+
+- Only phpMyAdmin 5.2 is supported. phpMyAdmin 6.0 (not released yet) adds color modes to `theme.json` and a CSS
+  variable for the navigation width; it will need its own pass.
+- The relation designer, GIS and charts keep most of their upstream look.
+- On phones phpMyAdmin opens the navigation panel full width; the arrow at its top right hides it.
+- The right-to-left CSS (`theme.rtl.css`) is generated but not yet checked.

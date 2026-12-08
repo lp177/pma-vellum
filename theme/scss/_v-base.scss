@@ -1,0 +1,72 @@
+html {
+  background: var(--v-bg);
+}
+
+body {
+  background: var(--v-bg);
+  color: var(--v-text);
+  font: var(--v-font-body1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--v-primary);
+
+  &:hover {
+    color: var(--v-primary-strong);
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--v-heading);
+}
+
+h2 {
+  font: var(--v-font-headline);
+  margin: var(--v-space-4) 0 var(--v-space-3);
+
+  > .icon {
+    width: 20px;
+    height: 20px;
+    vertical-align: -2px;
+  }
+}
+
+h3 {
+  font: var(--v-font-title);
+}
+
+:focus-visible {
+  outline: 2px solid var(--v-focus-ring);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--v-primary) 30%, transparent);
+}
+
+hr {
+  border-color: var(--v-divider);
+  opacity: 1;
+}
+
+code, kbd, pre, samp {
+  font-family: var(--v-font-mono);
+}
+
+.text-muted, .text-secondary {
+  color: var(--v-text-2) !important;
+}
+
+.bg-light {
+  background-color: var(--pv-surface-2) !important;
+}
+
+.icon {
+  vertical-align: -3px;
+}
+
+td.null, .null {
+  color: var(--v-text-2) !important;
+}

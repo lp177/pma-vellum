@@ -1,0 +1,21 @@
+{
+  "name": "pma-theme-vellum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vellum (Material paper) theme for phpMyAdmin 5.2",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "preview": "bash preview/preview.sh up",
+    "shots": "node preview/shot.mjs"
+  },
+  "devDependencies": {
+    "@claude177/vellum": "https://codeload.github.com/lp177/vellum/tar.gz/2bede3c1e2354b9c0180ee652183d7f496c63926",
+    "bootstrap": "5.3.8",
+    "postcss": "8.5.34",
+    "puppeteer-core": "26.0.0",
+    "rtlcss": "4.4.0",
+    "sass": "1.108.2"
+  }
+}

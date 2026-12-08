@@ -1,0 +1,430 @@
+$close-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z'/%3E%3C/svg%3E";
+$text-fields: "input:is([type=text], [type=password], [type=number], [type=email], [type=search], [type=url], [type=tel], [type=date], [type=datetime-local], [type=time], [type=month], [type=week], :not([type]))";
+
+// ---------------------------------------------------------------- buttons (paper-button)
+// The state layer is a background-image gradient: <input type=submit> buttons have no pseudo-elements.
+.btn {
+  --_bg: var(--v-surface-raised);
+  --_fg: var(--v-text);
+  --_state: transparent;
+  --bs-btn-padding-x: 14px;
+  --bs-btn-padding-y: 6px;
+  --bs-btn-font-family: var(--v-font);
+  --bs-btn-font-size: 14px;
+  --bs-btn-font-weight: 500;
+  --bs-btn-line-height: 20px;
+  --bs-btn-border-width: 0;
+  --bs-btn-border-radius: var(--v-radius-button);
+  --bs-btn-bg: var(--_bg);
+  --bs-btn-color: var(--_fg);
+  --bs-btn-hover-bg: var(--_bg);
+  --bs-btn-hover-color: var(--_fg);
+  --bs-btn-active-bg: var(--_bg);
+  --bs-btn-active-color: var(--_fg);
+  --bs-btn-disabled-bg: var(--v-disabled-bg);
+  --bs-btn-disabled-color: var(--v-disabled-fg);
+  --bs-btn-disabled-opacity: 1;
+  --bs-btn-focus-box-shadow: var(--v-elevation-3);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-width: 64px;
+  letter-spacing: var(--v-letter-button);
+  text-transform: uppercase;
+  background-image: linear-gradient(var(--_state), var(--_state));
+  box-shadow: var(--v-elevation-1);
+  transition: box-shadow var(--v-dur-medium) var(--v-ease-standard), background-color var(--v-dur-medium) var(--v-ease-standard);
+
+  &:hover {
+    --_state: color-mix(in srgb, var(--_fg) 8%, transparent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--v-focus-ring);
+    outline-offset: 2px;
+  }
+
+  &:active, &.is-pressed {
+    --_state: color-mix(in srgb, var(--_fg) 14%, transparent);
+    box-shadow: var(--v-elevation-4);
+  }
+
+  &:disabled, &.disabled {
+    box-shadow: none;
+    background-image: none;
+  }
+
+  .icon {
+    margin: 0 4px 0 0;
+  }
+}
+
+.btn-primary { --_bg: var(--v-primary); --_fg: var(--v-on-primary); }
+.btn-danger { --_bg: var(--v-error); --_fg: var(--v-on-error); }
+.btn-success { --_bg: var(--v-success); --_fg: var(--v-on-success); }
+.btn-info { --_bg: var(--v-info); --_fg: var(--v-on-info); }
+.btn-warning { --_bg: var(--v-warning); --_fg: var(--v-on-warning); }
+.btn-light { --_bg: var(--v-surface-raised); --_fg: var(--v-text); }
+.btn-dark { --_bg: var(--v-inverse); --_fg: var(--v-on-inverse); }
+
+[class*="btn-outline-"] {
+  --_bg: transparent;
+  box-shadow: inset 0 0 0 1px var(--v-divider);
+
+  &:active, &.active {
+    box-shadow: inset 0 0 0 1px var(--v-divider);
+  }
+}
+.btn-outline-primary { --_fg: var(--v-primary); }
+.btn-outline-secondary { --_fg: var(--v-text); }
+.btn-outline-danger { --_fg: var(--v-error); }
+.btn-outline-success { --_fg: var(--v-success); }
+
+.btn-link {
+  --_bg: transparent;
+  --_fg: var(--v-primary);
+  --bs-btn-padding-x: 4px;
+  --bs-btn-padding-y: 2px;
+  min-width: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 400;
+  text-decoration: none;
+  box-shadow: none;
+
+  &:active, &.is-pressed {
+    box-shadow: none;
+  }
+
+  &:disabled, &.disabled {
+    background-color: transparent;
+  }
+}
+
+.btn-sm, .btn-group-sm > .btn {
+  --bs-btn-padding-x: 8px;
+  --bs-btn-padding-y: 2px;
+  --bs-btn-font-size: 12px;
+  min-width: 0;
+}
+
+.btn-group > .btn {
+  box-shadow: none;
+}
+
+.btn-group:has(> .btn:not(.btn-link)) {
+  box-shadow: var(--v-elevation-1);
+  border-radius: var(--v-radius-button);
+}
+
+.btn-close {
+  --bs-btn-close-opacity: 1;
+  --bs-btn-close-hover-opacity: 1;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: var(--v-text-2);
+  -webkit-mask: url($close-icon) center / 20px no-repeat;
+  mask: url($close-icon) center / 20px no-repeat;
+
+  &:hover {
+    background: var(--v-text);
+  }
+}
+
+// ---------------------------------------------------------------- text fields (paper-input underline)
+:root :where(#{$text-fields}, .form-control, select, .form-select, .textfield):not(select[multiple], select[size]:not([size="1"]), .CodeMirror *) {
+  box-sizing: border-box;
+  min-height: 32px;
+  padding: 4px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--v-line);
+  border-radius: 0;
+  background-color: transparent;
+  background-image: linear-gradient(var(--v-primary), var(--v-primary));
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 0 2px;
+  color: var(--v-text);
+  font: var(--v-font-body1);
+  caret-color: var(--v-primary);
+  box-shadow: none;
+  transition: background-size var(--v-dur-field) var(--v-ease-standard), border-color var(--v-dur-field) var(--v-ease-standard);
+
+  &:hover:not(:focus, :disabled) {
+    border-bottom-color: var(--v-text-2);
+  }
+
+  &:focus {
+    outline: none;
+    box-shadow: none;
+    background-size: 100% 2px;
+  }
+
+  &:disabled, &[readonly] {
+    border-bottom-style: dashed;
+    color: var(--v-disabled-fg);
+    background-color: transparent;
+  }
+
+  &::placeholder {
+    color: var(--v-text-2);
+    opacity: 0.8;
+  }
+
+  &.invalid_value, &.is-invalid, &:user-invalid {
+    border-bottom-color: var(--v-error);
+    background-image: linear-gradient(var(--v-error), var(--v-error));
+  }
+}
+
+:root :where(select, .form-select):not(select[multiple], select[size]:not([size="1"]), .CodeMirror *) {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 22px;
+  background-image:
+    linear-gradient(var(--v-primary), var(--v-primary)),
+    linear-gradient(45deg, transparent 50%, var(--v-text-2) 50%),
+    linear-gradient(135deg, var(--v-text-2) 50%, transparent 50%);
+  background-position: center bottom, calc(100% - 10px) 55%, calc(100% - 5px) 55%;
+  background-size: 0 2px, 5px 5px, 5px 5px;
+  cursor: pointer;
+
+  &:focus {
+    background-size: 100% 2px, 5px 5px, 5px 5px;
+  }
+}
+
+option, optgroup {
+  background: var(--v-surface-raised);
+  color: var(--v-text);
+}
+
+:root :where(textarea, select[multiple], select[size]:not([size="1"])):not(.CodeMirror *, .CodeMirror) {
+  border: 1px solid var(--v-divider);
+  border-radius: var(--v-radius-surface);
+  background: var(--v-surface);
+  color: var(--v-text);
+  font: var(--v-font-body1);
+  padding: 6px 8px;
+  box-shadow: none;
+  transition: border-color var(--v-dur-field) var(--v-ease-standard), box-shadow var(--v-dur-field) var(--v-ease-standard);
+
+  &:hover:not(:focus, :disabled) {
+    border-color: var(--v-text-2);
+  }
+
+  &:focus {
+    outline: none;
+    border-color: var(--v-primary);
+    box-shadow: inset 0 0 0 1px var(--v-primary);
+  }
+}
+
+textarea {
+  font-family: var(--v-font-mono);
+  font-size: 13px;
+}
+
+.form-label, .col-form-label, .form-check-label {
+  color: var(--v-text);
+}
+
+.form-text {
+  color: var(--v-text-2);
+}
+
+.input-group-text {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--v-line);
+  border-radius: 0;
+  color: var(--v-text-2);
+}
+
+// ---------------------------------------------------------------- checkbox, radio, switch (paper-checkbox, paper-radio-button, paper-toggle-button)
+:root input:is([type=checkbox], [type=radio]):not(.btn-check) {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  display: inline-grid;
+  place-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  margin-block: 0;
+  vertical-align: -4px;
+  border: 2px solid var(--v-control-off);
+  border-radius: var(--v-radius-control);
+  background: transparent;
+  color: var(--v-primary);
+  cursor: pointer;
+  transition: background-color var(--v-dur-control), border-color var(--v-dur-control), box-shadow var(--v-dur-medium) var(--v-ease-standard);
+
+  &::before {
+    content: "";
+    box-sizing: content-box;
+  }
+
+  &:hover:not(:disabled) {
+    box-shadow: 0 0 0 9px var(--v-hover);
+  }
+
+  &:focus {
+    outline: none;
+    box-shadow: none;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 9px var(--v-pressed);
+  }
+
+  &:checked:focus-visible {
+    box-shadow: 0 0 0 9px color-mix(in srgb, var(--v-primary) 22%, transparent);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+}
+
+:root input[type=checkbox]:not(.btn-check, [role=switch], .form-switch *) {
+  &::before {
+    width: 4px;
+    height: 9px;
+    margin-top: -2px;
+    border: solid var(--v-on-primary);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) scale(0);
+    transition: transform var(--v-dur-control) ease-out;
+  }
+
+  &:checked, &:indeterminate {
+    background-color: var(--v-primary);
+    border-color: var(--v-primary);
+  }
+
+  &:checked::before {
+    transform: rotate(45deg) scale(1);
+  }
+
+  &:indeterminate::before {
+    width: 8px;
+    height: 2px;
+    margin: 0;
+    border: 0;
+    background: var(--v-on-primary);
+    transform: none;
+  }
+}
+
+:root input[type=radio]:not(.btn-check) {
+  border-radius: 50%;
+
+  &::before {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--v-primary);
+    transform: scale(0);
+    transition: transform var(--v-dur-medium) ease;
+  }
+
+  &:checked {
+    border-color: var(--v-primary);
+    background: transparent;
+  }
+
+  &:checked::before {
+    transform: scale(1);
+  }
+}
+
+:root :is(.form-switch .form-check-input, input[role=switch]) {
+  width: 36px;
+  height: 14px;
+  margin-top: 0.3em;
+  border: 0;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--v-text) 38%, transparent);
+  overflow: visible;
+
+  &::before {
+    position: absolute;
+    top: -3px;
+    left: -2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--v-surface-raised) 90%, var(--v-text));
+    box-shadow: var(--v-elevation-thumb);
+    transition: transform var(--v-dur-fast) linear, background-color var(--v-dur-fast) linear, box-shadow var(--v-dur-medium);
+  }
+
+  &:checked {
+    background: color-mix(in srgb, var(--v-primary) 50%, transparent);
+  }
+
+  &:checked::before {
+    transform: translateX(20px);
+    background: var(--v-primary);
+  }
+
+  &:hover:not(:disabled), &:focus-visible {
+    box-shadow: none;
+  }
+
+  &:hover:not(:disabled)::before {
+    box-shadow: var(--v-elevation-thumb), 0 0 0 9px var(--v-hover);
+  }
+
+  &:focus-visible::before {
+    box-shadow: var(--v-elevation-thumb), 0 0 0 9px var(--v-pressed);
+  }
+}
+
+[dir=rtl] :is(.form-switch .form-check-input, input[role=switch]):checked::before {
+  transform: translateX(-20px);
+}
+
+.form-check {
+  min-height: 24px;
+  margin-bottom: 4px;
+}
+
+.form-switch {
+  padding-left: 3em;
+
+  .form-check-input {
+    margin-left: -3em;
+  }
+}
+
+input[type=file] {
+  color: var(--v-text-2);
+
+  &::file-selector-button {
+    margin-right: var(--v-space-3);
+    padding: 6px 14px;
+    border: 0;
+    border-radius: var(--v-radius-button);
+    background: var(--v-surface-raised);
+    color: var(--v-text);
+    font: var(--v-font-button);
+    letter-spacing: var(--v-letter-button);
+    text-transform: uppercase;
+    box-shadow: var(--v-elevation-1);
+    cursor: pointer;
+    transition: box-shadow var(--v-dur-medium) var(--v-ease-standard);
+  }
+
+  &:hover::file-selector-button {
+    background-image: linear-gradient(var(--v-hover), var(--v-hover));
+  }
+
+  &:active::file-selector-button {
+    box-shadow: var(--v-elevation-4);
+  }
+}

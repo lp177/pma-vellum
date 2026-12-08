@@ -1,0 +1,48 @@
+// Bootstrap and theme-local variables expressed with the Vellum tokens, so every Vellum theme recolors the page.
+$v-colors: (primary: primary, secondary: text-2, success: success, info: info, warning: warning, danger: error);
+
+:root, [data-theme] {
+  --pv-surface-2: color-mix(in srgb, var(--v-text) 4%, var(--v-surface));
+  --pv-surface-3: color-mix(in srgb, var(--v-text) 9%, var(--v-surface));
+  --pv-stripe: color-mix(in srgb, var(--v-text) 2.5%, transparent);
+  --pv-toolbar-2: color-mix(in srgb, var(--v-toolbar) 88%, black);
+
+  --bs-body-bg: var(--v-bg);
+  --bs-body-color: var(--v-text);
+  --bs-body-font-family: var(--v-font);
+  --bs-font-sans-serif: var(--v-font);
+  --bs-font-monospace: var(--v-font-mono);
+  --bs-emphasis-color: var(--v-heading);
+  --bs-heading-color: var(--v-heading);
+  --bs-secondary-color: var(--v-text-2);
+  --bs-tertiary-color: var(--v-text-2);
+  --bs-secondary-bg: var(--pv-surface-2);
+  --bs-tertiary-bg: var(--pv-surface-2);
+  --bs-border-color: var(--v-divider);
+  --bs-border-color-translucent: var(--v-divider);
+  --bs-link-color: var(--v-primary);
+  --bs-link-hover-color: var(--v-primary-strong);
+  --bs-code-color: var(--v-secondary);
+  --bs-highlight-color: var(--v-text);
+  --bs-highlight-bg: color-mix(in srgb, var(--v-warning) 25%, transparent);
+  --bs-border-radius: var(--v-radius-surface);
+  --bs-border-radius-sm: var(--v-radius-surface);
+  --bs-border-radius-lg: var(--v-radius-surface);
+  --bs-border-radius-xl: var(--v-radius-surface);
+  --bs-border-radius-xxl: var(--v-radius-surface);
+  --bs-box-shadow: var(--v-elevation-2);
+  --bs-box-shadow-sm: var(--v-elevation-1);
+  --bs-box-shadow-lg: var(--v-elevation-5);
+  --bs-focus-ring-color: var(--v-focus-ring);
+  --bs-form-valid-color: var(--v-success);
+  --bs-form-valid-border-color: var(--v-success);
+  --bs-form-invalid-color: var(--v-error);
+  --bs-form-invalid-border-color: var(--v-error);
+
+  @each $name, $token in $v-colors {
+    --bs-#{$name}: var(--v-#{$token});
+    --bs-#{$name}-text-emphasis: color-mix(in srgb, var(--v-#{$token}) 70%, var(--v-text));
+    --bs-#{$name}-bg-subtle: color-mix(in srgb, var(--v-#{$token}) 12%, var(--v-surface));
+    --bs-#{$name}-border-subtle: color-mix(in srgb, var(--v-#{$token}) 35%, var(--v-surface));
+  }
+}

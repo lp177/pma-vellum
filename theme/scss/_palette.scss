@@ -1,0 +1,10 @@
+// Compile-time Bootstrap colors = Vellum light theme; runtime colors come from the --v-* tokens (bridge).
+$primary: #3f51b5;
+$secondary: #757575;
+$success: #43a047;
+$info: #0288d1;
+$warning: #ef6c00;
+$danger: #d32f2f;
+$font-family-sans-serif: 'Roboto', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Ubuntu, Cantarell, sans-serif;
+$font-family-monospace: 'Roboto Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+$font-size-base: 0.875rem;
