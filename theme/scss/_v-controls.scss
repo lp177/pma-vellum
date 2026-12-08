@@ -342,7 +342,8 @@ textarea {
   }
 }
 
-:root :is(.form-switch .form-check-input, input[role=switch]) {
+// input[type=checkbox] outweighs the checkbox rule above, which would keep the 18px box.
+:root input[type=checkbox]:is(.form-switch .form-check-input, [role=switch]) {
   width: 36px;
   height: 14px;
   margin-top: 0.3em;
@@ -385,7 +386,7 @@ textarea {
   }
 }
 
-[dir=rtl] :is(.form-switch .form-check-input, input[role=switch]):checked::before {
+:root[dir=rtl] input[type=checkbox]:is(.form-switch .form-check-input, [role=switch]):checked::before {
   transform: translateX(-20px);
 }
 
@@ -395,10 +396,10 @@ textarea {
 }
 
 .form-switch {
-  padding-left: 3em;
+  padding-left: 52px;
 
   .form-check-input {
-    margin-left: -3em;
+    margin-left: -52px;
   }
 }
 
@@ -426,5 +427,69 @@ input[type=file] {
 
   &:active::file-selector-button {
     box-shadow: var(--v-elevation-4);
+  }
+}
+
+// ---------------------------------------------------------------- navigation fast filter
+// The clear button is an icon inside the field, shown once something is typed.
+li.fast_filter {
+  padding-right: 8px;
+  border-left-color: transparent;
+
+  &.db_fast_filter {
+    padding: 4px 8px 8px 12px;
+  }
+
+  .input-group {
+    position: relative;
+    flex-wrap: nowrap;
+  }
+
+  .searchClause {
+    width: 100%;
+    padding-right: 30px;
+    font-size: 13px;
+  }
+
+  .searchClauseClear {
+    --_bg: transparent;
+    --_fg: var(--v-text-2);
+    --bs-btn-padding-x: 0;
+    --bs-btn-padding-y: 0;
+    position: absolute;
+    top: calc(50% - 14px);
+    right: 0;
+    z-index: 5;
+    width: 28px;
+    min-width: 0;
+    height: 28px;
+    // .input-group squares the left corners of every child but the first.
+    border-radius: 50% !important;
+    box-shadow: none;
+    color: var(--_fg);
+    font-size: 0;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 18px;
+      height: 18px;
+      margin: auto;
+      background: currentColor;
+      -webkit-mask: url($close-icon) center / contain no-repeat;
+      mask: url($close-icon) center / contain no-repeat;
+    }
+
+    &:hover, &:focus-visible {
+      --_fg: var(--v-text);
+    }
+
+    &:active {
+      box-shadow: none;
+    }
+  }
+
+  .searchClause:placeholder-shown + .searchClauseClear {
+    visibility: hidden;
   }
 }

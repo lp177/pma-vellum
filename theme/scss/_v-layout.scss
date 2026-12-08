@@ -143,10 +143,6 @@ $menu-icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBo
   }
 }
 
-li.fast_filter {
-  border-left-color: transparent;
-}
-
 #pma_navigation_resizer {
   background-color: var(--v-divider);
   transition: background-color var(--v-dur-medium);

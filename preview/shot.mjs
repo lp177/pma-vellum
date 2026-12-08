@@ -17,6 +17,7 @@ const PAGES = {
   privileges: 'index.php?route=/server/privileges',
   status: 'index.php?route=/server/status',
   settings: 'index.php?route=/preferences/manage',
+  import: 'index.php?route=/table/import&db=shop&table=products',
 }
 
 const args = process.argv.slice(2)

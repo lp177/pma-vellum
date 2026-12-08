@@ -1,0 +1,20 @@
+// Action colors on the tinted icons, as phpMyAdmin's default theme shows them: destructive in red, creation in green.
+// The masks paint currentColor; icons not listed take the color of their text (the link color in links).
+$v-icon-roles: (
+  error: (b_drop, b_deltbl, b_empty, b_usrdrop, col_drop, db_drop, s_cancel, s_cancel2, s_error, s_really),
+  success: (b_insrow, b_newdb, b_newtbl, b_snewtbl, b_table_add, b_column_add, b_index_add, b_event_add, b_routine_add,
+    b_trigger_add, b_view_add, b_usradd, s_okay, s_success),
+  warning: (s_attention, s_notice, b_favorite, lightbulb),
+  info: (b_help, b_sqlhelp, b_docs, b_docsql, b_sqldoc, b_tipp, s_info),
+  primary: (b_edit, b_inline_edit, b_usredit),
+);
+
+@each $role, $names in $v-icon-roles {
+  $selectors: ();
+  @each $name in $names {
+    $selectors: append($selectors, ".icon.ic_#{$name}", comma);
+  }
+  #{$selectors} {
+    color: var(--v-#{$role});
+  }
+}
