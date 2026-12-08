@@ -312,6 +312,23 @@
   border-radius: var(--v-radius-surface);
 }
 
+// phpMyAdmin lays some tables, fieldsets and notices straight in a Bootstrap .row as its columns (server status,
+// processes, status variables, user groups). A table ignores the column padding, so the row's negative margins pulled
+// these surfaces 12px out of line and two tables touched, one's shadow over the other: the gutter becomes their margin.
+#page_content .row > :is(table, .pma-fieldset, .alert, .card) {
+  margin-inline: calc(var(--bs-gutter-x) * .5);
+}
+#page_content .row > :is(table:not(.w-auto, [class*="col-"]), .pma-fieldset, .alert, .card) {
+  width: calc(100% - var(--bs-gutter-x));
+}
+#page_content .row > .pma-fieldset {
+  padding-inline: var(--v-space-4);
+}
+// A list in a .row lost its indent to the column padding: its bullets hung left of the heading.
+#page_content .row > ul:not(.nav) {
+  padding-inline-start: calc(var(--bs-gutter-x) * .5 + 1.25em);
+}
+
 .table-borderless > :not(caption) > * > * {
   border-bottom-width: 0;
 }

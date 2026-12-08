@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! Vellum for phpMyAdmin 0.1.1, GPL-2.0-or-later, https://github.com/lp177/pma-vellum (see NOTICE). Includes Bootstrap v5.3.8 (https://getbootstrap.com/), Copyright 2011-2025 The Bootstrap Authors, MIT License. */
+/*! Vellum for phpMyAdmin 0.1.2, GPL-2.0-or-later, https://github.com/lp177/pma-vellum (see NOTICE). Includes Bootstrap v5.3.8 (https://getbootstrap.com/), Copyright 2011-2025 The Bootstrap Authors, MIT License. */
 :root,
 [data-bs-theme=light] {
   --bs-blue: #0d6efd;
@@ -17164,6 +17164,22 @@ li.fast_filter .searchClause:placeholder-shown + .searchClauseClear {
   background: var(--v-surface);
   box-shadow: var(--v-elevation-1);
   border-radius: var(--v-radius-surface);
+}
+
+#page_content .row > :is(table, .pma-fieldset, .alert, .card) {
+  margin-inline: calc(var(--bs-gutter-x) * 0.5);
+}
+
+#page_content .row > :is(table:not(.w-auto, [class*=col-]), .pma-fieldset, .alert, .card) {
+  width: calc(100% - var(--bs-gutter-x));
+}
+
+#page_content .row > .pma-fieldset {
+  padding-inline: var(--v-space-4);
+}
+
+#page_content .row > ul:not(.nav) {
+  padding-inline-start: calc(var(--bs-gutter-x) * 0.5 + 1.25em);
 }
 
 .table-borderless > :not(caption) > * > * {
