@@ -2,6 +2,7 @@
 // other, with the theme and the enhancer; the landing page's screenshots; the built theme as a zip.
 // Usage: preview/preview.sh up && node scripts/demo.mjs
 //        PMA_AUTH=cookie preview/preview.sh up && node scripts/demo.mjs login
+//        preview/preview.sh up && node scripts/demo.mjs shots   (the landing page's screenshots only)
 import puppeteer from 'puppeteer-core'
 import { cpSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
@@ -34,11 +35,13 @@ const PAGES = {
     .map((table) => [`browse-${table}`, ['/sql', 'shop', table]])),
 }
 const urlOf = ([route, db, table]) => `index.php?route=${route}${db ? `&db=${db}` : ''}${table ? `&table=${table}${route === '/sql' ? '&pos=0' : ''}` : ''}`
+// [file, page, scheme, phone, theme, scale]: the hero compares the same page under phpMyAdmin's default theme.
 const SHOTS = [
-  ['structure-dark', 'structure', 'dark'], ['structure-light', 'structure', 'light'],
+  ...[1, 2].flatMap((scale) => [['dark', 'vellum'], ['light', 'vellum'], ['default', 'pmahomme']]
+    .map(([look, theme]) => [`structure-${look}${scale > 1 ? '-2x' : ''}`, 'structure', theme === 'vellum' ? look : 'dark', false, theme, scale])),
   ['browse-dark', 'browse', 'dark'], ['insert-light', 'insert', 'light'], ['home-mobile', 'index', 'dark', true],
 ]
-const login = process.argv[2] === 'login'
+const login = process.argv[2] === 'login', shotsOnly = process.argv[2] === 'shots'
 
 // In the page: scripts, handlers and tokens out; links to frozen pages rewritten, the others marked.
 function freeze(keys) {
@@ -128,7 +131,7 @@ try {
   frozen.on('request', (r) => (r.url().endsWith('/vellum-pma.js') ? r.abort() : r.continue()))
   frozen.on('pageerror', (e) => console.error('pageerror:', e.message))
   mkdirSync(out, { recursive: true })
-  for (const [name, spec] of login ? [['login', ['/']]] : Object.entries(PAGES)) {
+  for (const [name, spec] of login ? [['login', ['/']]] : shotsOnly ? [] : Object.entries(PAGES)) {
     await frozen.goto(BASE + urlOf(spec), { waitUntil: 'networkidle0' })
     if (login !== !!(await frozen.$('#login_form'))) throw new Error(`${name}: ${login ? 'no login form: start the preview with PMA_AUTH=cookie' : 'login page: start the preview without PMA_AUTH=cookie'}`)
     const page = await frozen.evaluate(freeze, keys)
@@ -146,8 +149,9 @@ try {
   // Screenshots for the landing page, from the live preview with the enhancer.
   const shot = await browser.newPage()
   mkdirSync(`${docs}img`, { recursive: true })
-  for (const [file, name, scheme, mobile] of login ? [['login-dark', 'login', 'dark']] : SHOTS) {
-    await shot.setViewport(mobile ? { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true } : { width: 1440, height: 900 })
+  for (const [file, name, scheme, mobile, theme = 'vellum', scale = 1] of login ? [['login-dark', 'login', 'dark']] : SHOTS) {
+    await browser.setCookie({ name: 'pma_theme', value: theme, domain: new URL(BASE).hostname, path: '/' })
+    await shot.setViewport(mobile ? { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true } : { width: 1440, height: 900, deviceScaleFactor: scale })
     await shot.evaluateOnNewDocument((s) => (s === 'dark' ? localStorage.removeItem('pv-scheme') : localStorage.setItem('pv-scheme', s)), scheme)
     await shot.goto(BASE + urlOf(PAGES[name] ?? ['/']), { waitUntil: 'networkidle0' })
     await shot.screenshot({ path: `${docs}img/${file}.webp`, type: 'webp', quality: 82 })
@@ -157,7 +161,7 @@ try {
   await browser.close()
 }
 
-if (!login) {
+if (!login && !shotsOnly) {
   // The theme, the landing page's Vellum, and the theme as a zip with fixed dates (same files = same zip).
   rmSync(`${out}themes/vellum`, { recursive: true, force: true })
   cpSync(`${root}dist/vellum`, `${out}themes/vellum`, { recursive: true, filter: (src) => !/theme\.rtl\.css$|screen\.png$/.test(src) })

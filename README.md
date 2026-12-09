@@ -6,9 +6,9 @@ in red, insert in green), and a dark scheme by default, with light and auto (the
 
 **[▶ Try the live demo](https://lp177.github.io/pma-vellum/demo/index.html)**: phpMyAdmin with the theme, in your
 browser, nothing to install. Or [download vellum.zip](https://lp177.github.io/pma-vellum/vellum.zip), or read the
-[landing page](https://lp177.github.io/pma-vellum/).
+[landing page](https://lp177.github.io/pma-vellum/), whose before/after divider follows your pointer or your finger.
 
-[![The same phpMyAdmin page with the default theme, pmahomme (left), and with Vellum's dark scheme (right): open the live demo](docs/img/before-after.webp)](https://lp177.github.io/pma-vellum/demo/index.html)
+[![The same phpMyAdmin page split by a divider: the default theme, pmahomme, on the left, Vellum's dark scheme on the right. Opens the interactive comparison](docs/img/before-after.webp)](https://lp177.github.io/pma-vellum/#compare)
 
 Readable, not only dark: a script measures the contrast of every text on about 55 pages and the main dialogs, in both
 schemes, against WCAG AA (4.5:1). Submitted to phpMyAdmin's official theme catalog

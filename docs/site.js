@@ -66,4 +66,55 @@ if ('CommandEvent' in window) {
   })
 }
 
+// Before/after: the range input holds the divider's position (keyboard, assistive tech). A mouse moves it by
+// hovering the picture; a finger or a pen drags it sideways or taps where it goes, and still scrolls vertically.
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
+for (const compare of document.querySelectorAll('.compare')) {
+  const stage = compare.querySelector('.compare__stage'), range = compare.querySelector('.compare__range')
+  let touch = null // the finger or pen on the picture: where it went down, and whether it moves sideways
+  const set = (percent) => {
+    percent = Math.min(100, Math.max(0, percent))
+    range.value = Math.round(percent)
+    range.setAttribute('aria-valuetext', `${range.value}% default theme, ${100 - range.value}% Vellum`)
+    compare.style.setProperty('--pos', percent / 100)
+  }
+  // The thumb's center travels from half a thumb to the stage's width minus half a thumb, as the divider does.
+  const at = ({ clientX }) => {
+    const rect = stage.getBoundingClientRect(), knob = range.offsetHeight
+    return ((clientX - rect.left - knob / 2) / (rect.width - knob)) * 100
+  }
+  const stopHint = () => compare.classList.remove('is-hinting')
+  stage.addEventListener('pointerdown', (event) => {
+    stopHint()
+    if (event.pointerType === 'mouse' || !event.isPrimary) return
+    touch = { id: event.pointerId, x: event.clientX, y: event.clientY, sideways: false }
+    stage.setPointerCapture(event.pointerId)
+  })
+  stage.addEventListener('pointermove', (event) => {
+    if (event.pointerType === 'mouse') return set(at(event))
+    if (event.pointerId !== touch?.id) return
+    if (!touch.sideways) {
+      // The first 8px decide: sideways moves the divider, anything else is left to the page's vertical scroll.
+      const dx = Math.abs(event.clientX - touch.x), dy = Math.abs(event.clientY - touch.y)
+      if (Math.max(dx, dy) < 8) return
+      if (dy >= dx) return void (touch = null)
+      touch.sideways = true
+      compare.classList.add('is-dragging')
+    }
+    set(at(event))
+  })
+  // A tap moves the divider where it lands.
+  stage.addEventListener('pointerup', (event) => { if (event.pointerId === touch?.id && !touch.sideways) set(at(event)) })
+  // Also after pointercancel, when the browser took the gesture as a scroll.
+  stage.addEventListener('lostpointercapture', () => { touch = null; compare.classList.remove('is-dragging') })
+  stage.addEventListener('pointerenter', stopHint)
+  range.addEventListener('focus', stopHint)
+  range.addEventListener('input', () => set(range.valueAsNumber))
+  // Once, a sweep that shows the picture moves; not with reduced motion, nor where --pos cannot be animated.
+  if (window.CSS?.registerProperty && !reduceMotion.matches) {
+    compare.addEventListener('animationend', stopHint)
+    compare.classList.add('is-hinting')
+  }
+}
+
 init(document)

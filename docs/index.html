@@ -49,10 +49,33 @@ try { const s = localStorage.getItem('pv-scheme'); if (s !== 'auto') document.do
       </p>
       <p class="v-caption">phpMyAdmin 5.2 only · GPL-2.0-or-later · not an official phpMyAdmin project</p>
     </div>
-    <a class="shot shot--hero" href="demo/structure.html">
-      <img src="img/structure-dark.webp" width="1440" height="900" fetchpriority="high"
-           alt="phpMyAdmin with Vellum, dark: the structure of a database, its tables listed in a paper card">
-    </a>
+    <figure class="compare" id="compare">
+      <div class="compare__stage">
+        <img class="compare__after compare__after--dark" src="img/structure-dark.webp"
+             srcset="img/structure-dark.webp 1440w, img/structure-dark-2x.webp 2880w" sizes="(max-width: 600px) 160vw, (min-width: 1152px) 1120px, 100vw"
+             width="1440" height="900" fetchpriority="high" draggable="false"
+             alt="The same page with Vellum, dark scheme: an app bar with tabs, the tables in a paper card, icons in the color of their action">
+        <img class="compare__after compare__after--light" src="img/structure-light.webp"
+             srcset="img/structure-light.webp 1440w, img/structure-light-2x.webp 2880w" sizes="(max-width: 600px) 160vw, (min-width: 1152px) 1120px, 100vw"
+             width="1440" height="900" loading="lazy" draggable="false"
+             alt="The same page with Vellum, light scheme: an app bar with tabs, the tables in a paper card, icons in the color of their action">
+        <span class="compare__label compare__label--after" aria-hidden="true">Vellum</span>
+        <div class="compare__before">
+          <img src="img/structure-default.webp"
+               srcset="img/structure-default.webp 1440w, img/structure-default-2x.webp 2880w" sizes="(max-width: 600px) 160vw, (min-width: 1152px) 1120px, 100vw"
+               width="1440" height="900" draggable="false"
+               alt="phpMyAdmin's default theme, pmahomme: the structure of a database, its tables in a grey grid">
+          <span class="compare__label" aria-hidden="true">phpMyAdmin default</span>
+        </div>
+        <div class="compare__divider" aria-hidden="true"></div>
+        <input class="compare__range" type="range" min="0" max="100" step="1" value="50"
+               aria-label="Divider between phpMyAdmin's default theme, on the left, and Vellum, on the right"
+               aria-valuetext="50% default theme, 50% Vellum">
+      </div>
+      <figcaption>The same page with the same data: phpMyAdmin's default theme on the left, Vellum on the right. Move the
+        pointer over it, drag it sideways on a touch screen, or use the arrow keys. The switch at the top right changes
+        Vellum's scheme. <a href="demo/structure.html">Open this page in the demo</a>.</figcaption>
+    </figure>
   </section>
 
   <section aria-labelledby="screens">
