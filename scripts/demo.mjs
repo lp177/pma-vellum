@@ -88,7 +88,18 @@ function freeze(keys) {
   return { html: '<!DOCTYPE html>\n' + document.documentElement.outerHTML, assets: [...new Set(assets)] }
 }
 
-const HEAD = `<link rel="stylesheet" href="demo.css">
+// Link previews (Open Graph) when a demo page is shared: the landing page's image, absolute URLs.
+const SITE = 'https://lp177.github.io/pma-vellum/'
+const HEAD = `<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vellum for phpMyAdmin">
+<meta property="og:title" content="Vellum for phpMyAdmin: live demo">
+<meta property="og:description" content="A Material theme for phpMyAdmin 5.2: dark by default, light and auto, readable (WCAG AA contrast on every screen). Try it live in your browser, nothing to install.">
+<meta property="og:image" content="${SITE}img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The same phpMyAdmin page with the default theme and with Vellum's dark scheme">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="demo.css">
 <script>
 if (document.querySelector('link[rel=stylesheet][href*="/vellum/css/theme"]')) {
   try { const s = localStorage.getItem('pv-scheme'); if (s) document.documentElement.dataset.theme = s } catch (e) {}

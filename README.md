@@ -1,10 +1,18 @@
 # Vellum theme for phpMyAdmin
 
 A phpMyAdmin 5.2 theme with the Material "paper" look of [Vellum](https://github.com/lp177/vellum): app bar and
-tabs, paper cards, underlined fields, paper checkboxes, radios and switches, monochrome icons that follow the text
-color, and a dark scheme by default, with light and auto (the system's choice).
+tabs, paper cards, underlined fields, paper checkboxes, radios and switches, icons in the color of their action (drop
+in red, insert in green), and a dark scheme by default, with light and auto (the system's choice).
 
-**Demo, screenshots and download: https://lp177.github.io/pma-vellum/**
+**[▶ Try the live demo](https://lp177.github.io/pma-vellum/demo/index.html)**: phpMyAdmin with the theme, in your
+browser, nothing to install. Or [download vellum.zip](https://lp177.github.io/pma-vellum/vellum.zip), or read the
+[landing page](https://lp177.github.io/pma-vellum/).
+
+[![The same phpMyAdmin page with the default theme, pmahomme (left), and with Vellum's dark scheme (right): open the live demo](docs/img/before-after.webp)](https://lp177.github.io/pma-vellum/demo/index.html)
+
+Readable, not only dark: a script measures the contrast of every text on about 55 pages and the main dialogs, in both
+schemes, against WCAG AA (4.5:1). Submitted to phpMyAdmin's official theme catalog
+([phpmyadmin/themes#121](https://github.com/phpmyadmin/themes/pull/121)).
 
 It has two parts:
 
@@ -74,6 +82,6 @@ preview/preview.sh down
 
 - Only phpMyAdmin 5.2 is supported. phpMyAdmin 6.0 (not released yet) adds color modes to `theme.json` and a CSS
   variable for the navigation width; it will need its own pass.
-- The relation designer, GIS and charts keep most of their upstream look.
+- The relation designer and the GIS view keep most of their upstream look; charts follow the scheme since 0.1.3.
 - On phones phpMyAdmin opens the navigation panel full width; the arrow at its top right hides it.
 - The right-to-left CSS (`theme.rtl.css`) is generated but not yet checked.
